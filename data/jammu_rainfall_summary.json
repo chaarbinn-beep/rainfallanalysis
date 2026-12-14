@@ -1,0 +1,6052 @@
+{
+  "metadata": {
+    "location": "Jammu, Jammu & Kashmir, India",
+    "latitude": 32.724075,
+    "longitude": 74.83517,
+    "elevationM": 310,
+    "timezone": "Asia/Kolkata",
+    "source": "Open-Meteo Historical Weather API (ERA5 Reanalysis)",
+    "sourceUrl": "https://open-meteo.com/en/docs/historical-weather-api",
+    "period": "1981-01-01 to 2025-12-31",
+    "yearsCount": 45,
+    "totalDays": 16436,
+    "missingDaysReplacedWithZero": 0,
+    "negativeDaysReplacedWithZero": 0,
+    "rainyDayThresholdMm": 2.5,
+    "generatedAt": "2026-12-06T15:04:56.806Z"
+  },
+  "annual": [
+    {
+      "year": 1981,
+      "annualMm": 1481.4,
+      "winterJF": 272,
+      "preMonsoonMAM": 242.2,
+      "monsoonJJAS": 931.7,
+      "postMonsoonOND": 35.5,
+      "monsoonSharePct": 62.89,
+      "pci": 20.89,
+      "rainyDays": 86,
+      "maxDailyMm": 116.8,
+      "months": [
+        191.9,
+        80.1,
+        158.4,
+        49.1,
+        34.7,
+        60.4,
+        553,
+        271.8,
+        46.5,
+        2.6,
+        32.8,
+        0.1
+      ]
+    },
+    {
+      "year": 1982,
+      "annualMm": 1310.3,
+      "winterJF": 202.2,
+      "preMonsoonMAM": 477.7,
+      "monsoonJJAS": 441.5,
+      "postMonsoonOND": 188.9,
+      "monsoonSharePct": 33.69,
+      "pci": 12.33,
+      "rainyDays": 90,
+      "maxDailyMm": 65.6,
+      "months": [
+        71.8,
+        130.4,
+        222.1,
+        149.1,
+        106.5,
+        8.9,
+        104.5,
+        286.2,
+        41.9,
+        72.8,
+        57.1,
+        59
+      ]
+    },
+    {
+      "year": 1983,
+      "annualMm": 1449.6,
+      "winterJF": 199.5,
+      "preMonsoonMAM": 437.7,
+      "monsoonJJAS": 748.2,
+      "postMonsoonOND": 64.2,
+      "monsoonSharePct": 51.61,
+      "pci": 13.62,
+      "rainyDays": 97,
+      "maxDailyMm": 75.7,
+      "months": [
+        112.2,
+        87.3,
+        204.7,
+        190.8,
+        42.2,
+        53.7,
+        194.1,
+        345.8,
+        154.6,
+        34.3,
+        24.8,
+        5.1
+      ]
+    },
+    {
+      "year": 1984,
+      "annualMm": 1224.8,
+      "winterJF": 160,
+      "preMonsoonMAM": 86.7,
+      "monsoonJJAS": 905.4,
+      "postMonsoonOND": 72.7,
+      "monsoonSharePct": 73.92,
+      "pci": 18.61,
+      "rainyDays": 88,
+      "maxDailyMm": 115.5,
+      "months": [
+        8.9,
+        151.1,
+        56.8,
+        21.3,
+        8.6,
+        136.2,
+        326.8,
+        334.1,
+        108.3,
+        0.6,
+        11.7,
+        60.4
+      ]
+    },
+    {
+      "year": 1985,
+      "annualMm": 1323.5,
+      "winterJF": 56,
+      "preMonsoonMAM": 78.8,
+      "monsoonJJAS": 838.9,
+      "postMonsoonOND": 349.8,
+      "monsoonSharePct": 63.38,
+      "pci": 21.51,
+      "rainyDays": 79,
+      "maxDailyMm": 136,
+      "months": [
+        43.7,
+        12.3,
+        19.9,
+        42.2,
+        16.7,
+        37.9,
+        457.9,
+        286.8,
+        56.3,
+        86.7,
+        1.8,
+        261.3
+      ]
+    },
+    {
+      "year": 1986,
+      "annualMm": 1499.4,
+      "winterJF": 143.7,
+      "preMonsoonMAM": 265.1,
+      "monsoonJJAS": 818.4,
+      "postMonsoonOND": 272.2,
+      "monsoonSharePct": 54.58,
+      "pci": 14.35,
+      "rainyDays": 88,
+      "maxDailyMm": 150.8,
+      "months": [
+        15.7,
+        128,
+        145.2,
+        79.8,
+        40.1,
+        165.5,
+        417.2,
+        211,
+        24.7,
+        29.2,
+        120.1,
+        122.9
+      ]
+    },
+    {
+      "year": 1987,
+      "annualMm": 936.5,
+      "winterJF": 105.8,
+      "preMonsoonMAM": 433.2,
+      "monsoonJJAS": 348,
+      "postMonsoonOND": 49.5,
+      "monsoonSharePct": 37.16,
+      "pci": 14.23,
+      "rainyDays": 64,
+      "maxDailyMm": 92.5,
+      "months": [
+        13.6,
+        92.2,
+        76.1,
+        112.7,
+        244.4,
+        50.5,
+        126.1,
+        120.8,
+        50.6,
+        47.4,
+        0,
+        2.1
+      ]
+    },
+    {
+      "year": 1988,
+      "annualMm": 2126.7,
+      "winterJF": 118.2,
+      "preMonsoonMAM": 285.6,
+      "monsoonJJAS": 1627.2,
+      "postMonsoonOND": 95.7,
+      "monsoonSharePct": 76.51,
+      "pci": 23.39,
+      "rainyDays": 93,
+      "maxDailyMm": 211.4,
+      "months": [
+        20.3,
+        97.9,
+        243.5,
+        22.5,
+        19.6,
+        47,
+        835.1,
+        403,
+        342.1,
+        1.2,
+        0.7,
+        93.8
+      ]
+    },
+    {
+      "year": 1989,
+      "annualMm": 1384,
+      "winterJF": 195.6,
+      "preMonsoonMAM": 147.9,
+      "monsoonJJAS": 983.3,
+      "postMonsoonOND": 57.2,
+      "monsoonSharePct": 71.05,
+      "pci": 33.62,
+      "rainyDays": 72,
+      "maxDailyMm": 425.3,
+      "months": [
+        129,
+        66.6,
+        78,
+        46.4,
+        23.5,
+        17.6,
+        759.3,
+        187.8,
+        18.6,
+        5.7,
+        14.9,
+        36.6
+      ]
+    },
+    {
+      "year": 1990,
+      "annualMm": 1762.3,
+      "winterJF": 228.7,
+      "preMonsoonMAM": 281.5,
+      "monsoonJJAS": 985,
+      "postMonsoonOND": 267.1,
+      "monsoonSharePct": 55.89,
+      "pci": 14.16,
+      "rainyDays": 108,
+      "maxDailyMm": 124.6,
+      "months": [
+        33.3,
+        195.4,
+        237.5,
+        31.1,
+        12.9,
+        80.9,
+        365,
+        276.6,
+        262.5,
+        21.1,
+        6.9,
+        239.1
+      ]
+    },
+    {
+      "year": 1991,
+      "annualMm": 1569,
+      "winterJF": 146.7,
+      "preMonsoonMAM": 413.8,
+      "monsoonJJAS": 936.7,
+      "postMonsoonOND": 71.8,
+      "monsoonSharePct": 59.7,
+      "pci": 16.4,
+      "rainyDays": 84,
+      "maxDailyMm": 128.4,
+      "months": [
+        14.8,
+        131.9,
+        176,
+        195.8,
+        42,
+        69.3,
+        311.1,
+        444,
+        112.3,
+        1.8,
+        8.9,
+        61.1
+      ]
+    },
+    {
+      "year": 1992,
+      "annualMm": 1367.3,
+      "winterJF": 320.7,
+      "preMonsoonMAM": 285.6,
+      "monsoonJJAS": 697.6,
+      "postMonsoonOND": 63.4,
+      "monsoonSharePct": 51.02,
+      "pci": 13.8,
+      "rainyDays": 94,
+      "maxDailyMm": 118.8,
+      "months": [
+        207.8,
+        112.9,
+        198.3,
+        44,
+        43.3,
+        19.4,
+        267.1,
+        187.1,
+        224,
+        6.8,
+        43.5,
+        13.1
+      ]
+    },
+    {
+      "year": 1993,
+      "annualMm": 1725.1,
+      "winterJF": 193.8,
+      "preMonsoonMAM": 364.7,
+      "monsoonJJAS": 1063.9,
+      "postMonsoonOND": 102.7,
+      "monsoonSharePct": 61.67,
+      "pci": 22.84,
+      "rainyDays": 73,
+      "maxDailyMm": 167.1,
+      "months": [
+        86.3,
+        107.5,
+        293,
+        41.5,
+        30.2,
+        180.1,
+        718.6,
+        85.3,
+        79.9,
+        3.5,
+        99.2,
+        0
+      ]
+    },
+    {
+      "year": 1994,
+      "annualMm": 1648.2,
+      "winterJF": 201,
+      "preMonsoonMAM": 278.4,
+      "monsoonJJAS": 999.6,
+      "postMonsoonOND": 169.2,
+      "monsoonSharePct": 60.65,
+      "pci": 18.58,
+      "rainyDays": 108,
+      "maxDailyMm": 217.7,
+      "months": [
+        93.3,
+        107.7,
+        61.4,
+        184.7,
+        32.3,
+        98.5,
+        579.2,
+        265.6,
+        56.3,
+        4.9,
+        1.1,
+        163.2
+      ]
+    },
+    {
+      "year": 1995,
+      "annualMm": 1685.3,
+      "winterJF": 276,
+      "preMonsoonMAM": 237.8,
+      "monsoonJJAS": 1096.6,
+      "postMonsoonOND": 74.9,
+      "monsoonSharePct": 65.07,
+      "pci": 19.12,
+      "rainyDays": 83,
+      "maxDailyMm": 239.5,
+      "months": [
+        83,
+        193,
+        103.6,
+        123,
+        11.2,
+        121.2,
+        567,
+        364.4,
+        44,
+        22.3,
+        37.5,
+        15.1
+      ]
+    },
+    {
+      "year": 1996,
+      "annualMm": 1385.6,
+      "winterJF": 222.7,
+      "preMonsoonMAM": 220.8,
+      "monsoonJJAS": 917.3,
+      "postMonsoonOND": 24.8,
+      "monsoonSharePct": 66.2,
+      "pci": 16.28,
+      "rainyDays": 98,
+      "maxDailyMm": 135.3,
+      "months": [
+        86.9,
+        135.8,
+        162.7,
+        40,
+        18.1,
+        189.6,
+        274.3,
+        374.8,
+        78.6,
+        18.1,
+        6,
+        0.7
+      ]
+    },
+    {
+      "year": 1997,
+      "annualMm": 1503.4,
+      "winterJF": 102.1,
+      "preMonsoonMAM": 301.3,
+      "monsoonJJAS": 904.1,
+      "postMonsoonOND": 195.9,
+      "monsoonSharePct": 60.14,
+      "pci": 15.31,
+      "rainyDays": 91,
+      "maxDailyMm": 114.1,
+      "months": [
+        63.9,
+        38.2,
+        116.1,
+        114.9,
+        70.3,
+        68,
+        367.4,
+        383.9,
+        84.8,
+        51,
+        99.9,
+        45
+      ]
+    },
+    {
+      "year": 1998,
+      "annualMm": 1440.4,
+      "winterJF": 299.8,
+      "preMonsoonMAM": 380.1,
+      "monsoonJJAS": 739.9,
+      "postMonsoonOND": 20.6,
+      "monsoonSharePct": 51.37,
+      "pci": 16.76,
+      "rainyDays": 94,
+      "maxDailyMm": 108.3,
+      "months": [
+        26.9,
+        272.9,
+        174.5,
+        162,
+        43.6,
+        61.4,
+        401.3,
+        210.6,
+        66.6,
+        20.1,
+        0.5,
+        0
+      ]
+    },
+    {
+      "year": 1999,
+      "annualMm": 1136.1,
+      "winterJF": 141.7,
+      "preMonsoonMAM": 61.1,
+      "monsoonJJAS": 907.2,
+      "postMonsoonOND": 26.1,
+      "monsoonSharePct": 79.85,
+      "pci": 22.27,
+      "rainyDays": 72,
+      "maxDailyMm": 152.5,
+      "months": [
+        118.1,
+        23.6,
+        47.9,
+        4.5,
+        8.7,
+        95.8,
+        357.2,
+        349.4,
+        104.8,
+        0.4,
+        25.7,
+        0
+      ]
+    },
+    {
+      "year": 2000,
+      "annualMm": 941.9,
+      "winterJF": 260.1,
+      "preMonsoonMAM": 76.5,
+      "monsoonJJAS": 600.2,
+      "postMonsoonOND": 5.1,
+      "monsoonSharePct": 63.72,
+      "pci": 16.26,
+      "rainyDays": 75,
+      "maxDailyMm": 68.5,
+      "months": [
+        142.8,
+        117.3,
+        45,
+        4.6,
+        26.9,
+        105.8,
+        227.5,
+        199.5,
+        67.4,
+        0.1,
+        0.5,
+        4.5
+      ]
+    },
+    {
+      "year": 2001,
+      "annualMm": 917.7,
+      "winterJF": 44.9,
+      "preMonsoonMAM": 120.3,
+      "monsoonJJAS": 710.5,
+      "postMonsoonOND": 42,
+      "monsoonSharePct": 77.42,
+      "pci": 21.7,
+      "rainyDays": 83,
+      "maxDailyMm": 51.7,
+      "months": [
+        25,
+        19.9,
+        38.7,
+        61,
+        20.6,
+        241.8,
+        321.9,
+        109.2,
+        37.6,
+        8.3,
+        18.7,
+        15
+      ]
+    },
+    {
+      "year": 2002,
+      "annualMm": 1078.4,
+      "winterJF": 121.4,
+      "preMonsoonMAM": 113,
+      "monsoonJJAS": 823.8,
+      "postMonsoonOND": 20.2,
+      "monsoonSharePct": 76.39,
+      "pci": 32.04,
+      "rainyDays": 60,
+      "maxDailyMm": 262.6,
+      "months": [
+        35.8,
+        85.6,
+        42.7,
+        49.8,
+        20.5,
+        61.8,
+        117.4,
+        580.9,
+        63.7,
+        5.1,
+        1.6,
+        13.5
+      ]
+    },
+    {
+      "year": 2003,
+      "annualMm": 1338.4,
+      "winterJF": 258.3,
+      "preMonsoonMAM": 198.6,
+      "monsoonJJAS": 785.2,
+      "postMonsoonOND": 96.3,
+      "monsoonSharePct": 58.67,
+      "pci": 15.87,
+      "rainyDays": 89,
+      "maxDailyMm": 92.4,
+      "months": [
+        26.6,
+        231.7,
+        135.4,
+        46.4,
+        16.8,
+        59.9,
+        318.6,
+        291.8,
+        114.9,
+        2,
+        22.7,
+        71.6
+      ]
+    },
+    {
+      "year": 2004,
+      "annualMm": 934,
+      "winterJF": 159.7,
+      "preMonsoonMAM": 153.7,
+      "monsoonJJAS": 471.3,
+      "postMonsoonOND": 149.3,
+      "monsoonSharePct": 50.46,
+      "pci": 14.07,
+      "rainyDays": 68,
+      "maxDailyMm": 85.4,
+      "months": [
+        121.3,
+        38.4,
+        3.3,
+        135.4,
+        15,
+        53.4,
+        144.9,
+        228.1,
+        44.9,
+        81.5,
+        10.1,
+        57.7
+      ]
+    },
+    {
+      "year": 2005,
+      "annualMm": 1042.6,
+      "winterJF": 435.4,
+      "preMonsoonMAM": 153.6,
+      "monsoonJJAS": 451.4,
+      "postMonsoonOND": 2.2,
+      "monsoonSharePct": 43.3,
+      "pci": 17.28,
+      "rainyDays": 80,
+      "maxDailyMm": 63.8,
+      "months": [
+        125.5,
+        309.9,
+        109.2,
+        24.1,
+        20.3,
+        41.2,
+        192.4,
+        127.6,
+        90.2,
+        1.9,
+        0.3,
+        0
+      ]
+    },
+    {
+      "year": 2006,
+      "annualMm": 1377.7,
+      "winterJF": 139.9,
+      "preMonsoonMAM": 130.7,
+      "monsoonJJAS": 974.1,
+      "postMonsoonOND": 133,
+      "monsoonSharePct": 70.7,
+      "pci": 18.17,
+      "rainyDays": 83,
+      "maxDailyMm": 143.3,
+      "months": [
+        103.1,
+        36.8,
+        64.3,
+        48.4,
+        18,
+        48.3,
+        432.4,
+        299.4,
+        194,
+        25,
+        14.5,
+        93.5
+      ]
+    },
+    {
+      "year": 2007,
+      "annualMm": 989.1,
+      "winterJF": 205.6,
+      "preMonsoonMAM": 227.7,
+      "monsoonJJAS": 545,
+      "postMonsoonOND": 10.8,
+      "monsoonSharePct": 55.1,
+      "pci": 17.49,
+      "rainyDays": 78,
+      "maxDailyMm": 102.7,
+      "months": [
+        1.6,
+        204,
+        207,
+        10,
+        10.7,
+        138.5,
+        194.1,
+        165.2,
+        47.2,
+        1,
+        1.2,
+        8.6
+      ]
+    },
+    {
+      "year": 2008,
+      "annualMm": 1362.3,
+      "winterJF": 253.9,
+      "preMonsoonMAM": 182.7,
+      "monsoonJJAS": 786.8,
+      "postMonsoonOND": 138.9,
+      "monsoonSharePct": 57.76,
+      "pci": 13.24,
+      "rainyDays": 95,
+      "maxDailyMm": 79.6,
+      "months": [
+        156.3,
+        97.6,
+        6.1,
+        148.4,
+        28.2,
+        190.4,
+        264.4,
+        266.8,
+        65.2,
+        22.8,
+        59.6,
+        56.5
+      ]
+    },
+    {
+      "year": 2009,
+      "annualMm": 834.1,
+      "winterJF": 189.3,
+      "preMonsoonMAM": 107.6,
+      "monsoonJJAS": 480.4,
+      "postMonsoonOND": 56.8,
+      "monsoonSharePct": 57.6,
+      "pci": 15.43,
+      "rainyDays": 72,
+      "maxDailyMm": 59.7,
+      "months": [
+        78.6,
+        110.7,
+        33.5,
+        51.5,
+        22.6,
+        13.6,
+        201.3,
+        191.8,
+        73.7,
+        16.5,
+        37.5,
+        2.8
+      ]
+    },
+    {
+      "year": 2010,
+      "annualMm": 1119,
+      "winterJF": 111.7,
+      "preMonsoonMAM": 90.3,
+      "monsoonJJAS": 844.1,
+      "postMonsoonOND": 72.9,
+      "monsoonSharePct": 75.43,
+      "pci": 21.93,
+      "rainyDays": 77,
+      "maxDailyMm": 129.6,
+      "months": [
+        20.7,
+        91,
+        11.4,
+        11.3,
+        67.6,
+        30.8,
+        325.9,
+        370.9,
+        116.5,
+        28.8,
+        0,
+        44.1
+      ]
+    },
+    {
+      "year": 2011,
+      "annualMm": 1281.9,
+      "winterJF": 203.6,
+      "preMonsoonMAM": 257.4,
+      "monsoonJJAS": 776.7,
+      "postMonsoonOND": 44.2,
+      "monsoonSharePct": 60.59,
+      "pci": 13.59,
+      "rainyDays": 93,
+      "maxDailyMm": 62.6,
+      "months": [
+        29.1,
+        174.5,
+        145.9,
+        84.2,
+        27.3,
+        115.3,
+        191.8,
+        263,
+        206.6,
+        12.2,
+        2.9,
+        29.1
+      ]
+    },
+    {
+      "year": 2012,
+      "annualMm": 1064.5,
+      "winterJF": 192.9,
+      "preMonsoonMAM": 99.5,
+      "monsoonJJAS": 654.2,
+      "postMonsoonOND": 117.9,
+      "monsoonSharePct": 61.46,
+      "pci": 15.83,
+      "rainyDays": 82,
+      "maxDailyMm": 143.4,
+      "months": [
+        97.6,
+        95.3,
+        55,
+        36.4,
+        8.1,
+        11.9,
+        172,
+        182.9,
+        287.4,
+        9.1,
+        6.3,
+        102.5
+      ]
+    },
+    {
+      "year": 2013,
+      "annualMm": 1525.9,
+      "winterJF": 276.5,
+      "preMonsoonMAM": 108.2,
+      "monsoonJJAS": 1058.8,
+      "postMonsoonOND": 82.4,
+      "monsoonSharePct": 69.39,
+      "pci": 17.65,
+      "rainyDays": 78,
+      "maxDailyMm": 142.9,
+      "months": [
+        38.2,
+        238.3,
+        71,
+        14.2,
+        23,
+        305.3,
+        277.6,
+        412.4,
+        63.5,
+        29.3,
+        13.8,
+        39.3
+      ]
+    },
+    {
+      "year": 2014,
+      "annualMm": 1297.4,
+      "winterJF": 121.2,
+      "preMonsoonMAM": 303.9,
+      "monsoonJJAS": 822.5,
+      "postMonsoonOND": 49.8,
+      "monsoonSharePct": 63.4,
+      "pci": 16.44,
+      "rainyDays": 65,
+      "maxDailyMm": 118.1,
+      "months": [
+        55,
+        66.2,
+        177.2,
+        51,
+        75.7,
+        38.4,
+        283.2,
+        146.6,
+        354.3,
+        19.9,
+        17.4,
+        12.5
+      ]
+    },
+    {
+      "year": 2015,
+      "annualMm": 1419.6,
+      "winterJF": 195.2,
+      "preMonsoonMAM": 418.1,
+      "monsoonJJAS": 657.6,
+      "postMonsoonOND": 148.7,
+      "monsoonSharePct": 46.32,
+      "pci": 13.56,
+      "rainyDays": 93,
+      "maxDailyMm": 139.5,
+      "months": [
+        30,
+        165.2,
+        302.9,
+        87.7,
+        27.5,
+        70.2,
+        298,
+        137,
+        152.4,
+        67.7,
+        15.3,
+        65.7
+      ]
+    },
+    {
+      "year": 2016,
+      "annualMm": 860,
+      "winterJF": 82.9,
+      "preMonsoonMAM": 243.5,
+      "monsoonJJAS": 514.6,
+      "postMonsoonOND": 19,
+      "monsoonSharePct": 59.84,
+      "pci": 17.74,
+      "rainyDays": 75,
+      "maxDailyMm": 52.3,
+      "months": [
+        22.8,
+        60.1,
+        202,
+        25.8,
+        15.7,
+        64.9,
+        210,
+        183.4,
+        56.3,
+        3.9,
+        0.5,
+        14.6
+      ]
+    },
+    {
+      "year": 2017,
+      "annualMm": 1075.2,
+      "winterJF": 215.5,
+      "preMonsoonMAM": 215.4,
+      "monsoonJJAS": 557,
+      "postMonsoonOND": 87.3,
+      "monsoonSharePct": 51.8,
+      "pci": 13.4,
+      "rainyDays": 80,
+      "maxDailyMm": 80.4,
+      "months": [
+        145.5,
+        70,
+        62.9,
+        131.2,
+        21.3,
+        95.4,
+        188.9,
+        237.7,
+        35,
+        1.2,
+        20.1,
+        66
+      ]
+    },
+    {
+      "year": 2018,
+      "annualMm": 1001.8,
+      "winterJF": 57.7,
+      "preMonsoonMAM": 112.9,
+      "monsoonJJAS": 777.2,
+      "postMonsoonOND": 54,
+      "monsoonSharePct": 77.58,
+      "pci": 18.85,
+      "rainyDays": 81,
+      "maxDailyMm": 69.1,
+      "months": [
+        7.6,
+        50.1,
+        26.9,
+        49.4,
+        36.6,
+        114.7,
+        277,
+        283.8,
+        101.7,
+        1.4,
+        25.7,
+        26.9
+      ]
+    },
+    {
+      "year": 2019,
+      "annualMm": 1256,
+      "winterJF": 290.9,
+      "preMonsoonMAM": 88.7,
+      "monsoonJJAS": 653.9,
+      "postMonsoonOND": 222.5,
+      "monsoonSharePct": 52.06,
+      "pci": 14.46,
+      "rainyDays": 87,
+      "maxDailyMm": 52.9,
+      "months": [
+        113.4,
+        177.5,
+        50.1,
+        21.2,
+        17.4,
+        7.4,
+        282.4,
+        253.2,
+        110.9,
+        20.4,
+        142.9,
+        59.2
+      ]
+    },
+    {
+      "year": 2020,
+      "annualMm": 1071.9,
+      "winterJF": 141.3,
+      "preMonsoonMAM": 271.7,
+      "monsoonJJAS": 595.1,
+      "postMonsoonOND": 63.8,
+      "monsoonSharePct": 55.52,
+      "pci": 19.21,
+      "rainyDays": 76,
+      "maxDailyMm": 60.7,
+      "months": [
+        119.8,
+        21.5,
+        189.9,
+        37.1,
+        44.7,
+        46.4,
+        158.7,
+        369.6,
+        20.4,
+        0,
+        25.9,
+        37.9
+      ]
+    },
+    {
+      "year": 2021,
+      "annualMm": 1002.4,
+      "winterJF": 123.2,
+      "preMonsoonMAM": 93.1,
+      "monsoonJJAS": 614.4,
+      "postMonsoonOND": 171.7,
+      "monsoonSharePct": 61.29,
+      "pci": 19.21,
+      "rainyDays": 63,
+      "maxDailyMm": 81.1,
+      "months": [
+        97.1,
+        26.1,
+        31.3,
+        37.9,
+        23.9,
+        30.6,
+        355.5,
+        107.6,
+        120.7,
+        162.6,
+        1.5,
+        7.6
+      ]
+    },
+    {
+      "year": 2022,
+      "annualMm": 1288.4,
+      "winterJF": 322.5,
+      "preMonsoonMAM": 19.9,
+      "monsoonJJAS": 873.9,
+      "postMonsoonOND": 72.1,
+      "monsoonSharePct": 67.83,
+      "pci": 18.17,
+      "rainyDays": 76,
+      "maxDailyMm": 114.2,
+      "months": [
+        221.7,
+        100.8,
+        9.1,
+        0.5,
+        10.3,
+        160.8,
+        406.6,
+        174.4,
+        132.1,
+        10.4,
+        54.3,
+        7.4
+      ]
+    },
+    {
+      "year": 2023,
+      "annualMm": 1156.8,
+      "winterJF": 111.9,
+      "preMonsoonMAM": 197.9,
+      "monsoonJJAS": 782.4,
+      "postMonsoonOND": 64.6,
+      "monsoonSharePct": 67.63,
+      "pci": 17.42,
+      "rainyDays": 84,
+      "maxDailyMm": 62,
+      "months": [
+        84.2,
+        27.7,
+        82.6,
+        48.3,
+        67,
+        114,
+        369.2,
+        237.8,
+        61.4,
+        32.2,
+        30.2,
+        2.2
+      ]
+    },
+    {
+      "year": 2024,
+      "annualMm": 1106.1,
+      "winterJF": 84.1,
+      "preMonsoonMAM": 223.4,
+      "monsoonJJAS": 783.5,
+      "postMonsoonOND": 15.1,
+      "monsoonSharePct": 70.83,
+      "pci": 21.16,
+      "rainyDays": 78,
+      "maxDailyMm": 102.2,
+      "months": [
+        13.1,
+        71,
+        142.6,
+        73.3,
+        7.5,
+        30.2,
+        257,
+        385.3,
+        111,
+        0,
+        11.2,
+        3.9
+      ]
+    },
+    {
+      "year": 2025,
+      "annualMm": 1317.8,
+      "winterJF": 178,
+      "preMonsoonMAM": 85.4,
+      "monsoonJJAS": 993.2,
+      "postMonsoonOND": 61.2,
+      "monsoonSharePct": 75.37,
+      "pci": 22.34,
+      "rainyDays": 73,
+      "maxDailyMm": 184.7,
+      "months": [
+        28,
+        150,
+        30.1,
+        17.9,
+        37.4,
+        79.7,
+        315.7,
+        492.2,
+        105.6,
+        50.4,
+        3.5,
+        7.3
+      ]
+    }
+  ],
+  "monthly": [
+    {
+      "year": 1981,
+      "month": 1,
+      "monthName": "January",
+      "season": "Winter (JF)",
+      "rainfallMm": 191.9,
+      "rainyDays": 8,
+      "maxDailyMm": 72.5
+    },
+    {
+      "year": 1981,
+      "month": 2,
+      "monthName": "February",
+      "season": "Winter (JF)",
+      "rainfallMm": 80.1,
+      "rainyDays": 7,
+      "maxDailyMm": 25
+    },
+    {
+      "year": 1981,
+      "month": 3,
+      "monthName": "March",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 158.4,
+      "rainyDays": 7,
+      "maxDailyMm": 36.5
+    },
+    {
+      "year": 1981,
+      "month": 4,
+      "monthName": "April",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 49.1,
+      "rainyDays": 3,
+      "maxDailyMm": 23.7
+    },
+    {
+      "year": 1981,
+      "month": 5,
+      "monthName": "May",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 34.7,
+      "rainyDays": 4,
+      "maxDailyMm": 13.5
+    },
+    {
+      "year": 1981,
+      "month": 6,
+      "monthName": "June",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 60.4,
+      "rainyDays": 6,
+      "maxDailyMm": 17.2
+    },
+    {
+      "year": 1981,
+      "month": 7,
+      "monthName": "July",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 553,
+      "rainyDays": 22,
+      "maxDailyMm": 116.8
+    },
+    {
+      "year": 1981,
+      "month": 8,
+      "monthName": "August",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 271.8,
+      "rainyDays": 21,
+      "maxDailyMm": 44.3
+    },
+    {
+      "year": 1981,
+      "month": 9,
+      "monthName": "September",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 46.5,
+      "rainyDays": 5,
+      "maxDailyMm": 18.2
+    },
+    {
+      "year": 1981,
+      "month": 10,
+      "monthName": "October",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 2.6,
+      "rainyDays": 0,
+      "maxDailyMm": 1.8
+    },
+    {
+      "year": 1981,
+      "month": 11,
+      "monthName": "November",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 32.8,
+      "rainyDays": 3,
+      "maxDailyMm": 17.8
+    },
+    {
+      "year": 1981,
+      "month": 12,
+      "monthName": "December",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 0.1,
+      "rainyDays": 0,
+      "maxDailyMm": 0.1
+    },
+    {
+      "year": 1982,
+      "month": 1,
+      "monthName": "January",
+      "season": "Winter (JF)",
+      "rainfallMm": 71.8,
+      "rainyDays": 5,
+      "maxDailyMm": 29.1
+    },
+    {
+      "year": 1982,
+      "month": 2,
+      "monthName": "February",
+      "season": "Winter (JF)",
+      "rainfallMm": 130.4,
+      "rainyDays": 10,
+      "maxDailyMm": 26.1
+    },
+    {
+      "year": 1982,
+      "month": 3,
+      "monthName": "March",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 222.1,
+      "rainyDays": 13,
+      "maxDailyMm": 46.2
+    },
+    {
+      "year": 1982,
+      "month": 4,
+      "monthName": "April",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 149.1,
+      "rainyDays": 7,
+      "maxDailyMm": 65.6
+    },
+    {
+      "year": 1982,
+      "month": 5,
+      "monthName": "May",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 106.5,
+      "rainyDays": 5,
+      "maxDailyMm": 49.1
+    },
+    {
+      "year": 1982,
+      "month": 6,
+      "monthName": "June",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 8.9,
+      "rainyDays": 0,
+      "maxDailyMm": 2.1
+    },
+    {
+      "year": 1982,
+      "month": 7,
+      "monthName": "July",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 104.5,
+      "rainyDays": 9,
+      "maxDailyMm": 24.8
+    },
+    {
+      "year": 1982,
+      "month": 8,
+      "monthName": "August",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 286.2,
+      "rainyDays": 24,
+      "maxDailyMm": 57
+    },
+    {
+      "year": 1982,
+      "month": 9,
+      "monthName": "September",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 41.9,
+      "rainyDays": 3,
+      "maxDailyMm": 21.5
+    },
+    {
+      "year": 1982,
+      "month": 10,
+      "monthName": "October",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 72.8,
+      "rainyDays": 4,
+      "maxDailyMm": 32.8
+    },
+    {
+      "year": 1982,
+      "month": 11,
+      "monthName": "November",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 57.1,
+      "rainyDays": 4,
+      "maxDailyMm": 27.9
+    },
+    {
+      "year": 1982,
+      "month": 12,
+      "monthName": "December",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 59,
+      "rainyDays": 6,
+      "maxDailyMm": 21.4
+    },
+    {
+      "year": 1983,
+      "month": 1,
+      "monthName": "January",
+      "season": "Winter (JF)",
+      "rainfallMm": 112.2,
+      "rainyDays": 6,
+      "maxDailyMm": 31.8
+    },
+    {
+      "year": 1983,
+      "month": 2,
+      "monthName": "February",
+      "season": "Winter (JF)",
+      "rainfallMm": 87.3,
+      "rainyDays": 5,
+      "maxDailyMm": 36.8
+    },
+    {
+      "year": 1983,
+      "month": 3,
+      "monthName": "March",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 204.7,
+      "rainyDays": 9,
+      "maxDailyMm": 75.7
+    },
+    {
+      "year": 1983,
+      "month": 4,
+      "monthName": "April",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 190.8,
+      "rainyDays": 12,
+      "maxDailyMm": 55
+    },
+    {
+      "year": 1983,
+      "month": 5,
+      "monthName": "May",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 42.2,
+      "rainyDays": 5,
+      "maxDailyMm": 11.3
+    },
+    {
+      "year": 1983,
+      "month": 6,
+      "monthName": "June",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 53.7,
+      "rainyDays": 3,
+      "maxDailyMm": 32.2
+    },
+    {
+      "year": 1983,
+      "month": 7,
+      "monthName": "July",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 194.1,
+      "rainyDays": 13,
+      "maxDailyMm": 37.7
+    },
+    {
+      "year": 1983,
+      "month": 8,
+      "monthName": "August",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 345.8,
+      "rainyDays": 27,
+      "maxDailyMm": 67.4
+    },
+    {
+      "year": 1983,
+      "month": 9,
+      "monthName": "September",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 154.6,
+      "rainyDays": 11,
+      "maxDailyMm": 36.2
+    },
+    {
+      "year": 1983,
+      "month": 10,
+      "monthName": "October",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 34.3,
+      "rainyDays": 3,
+      "maxDailyMm": 17.9
+    },
+    {
+      "year": 1983,
+      "month": 11,
+      "monthName": "November",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 24.8,
+      "rainyDays": 2,
+      "maxDailyMm": 15.8
+    },
+    {
+      "year": 1983,
+      "month": 12,
+      "monthName": "December",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 5.1,
+      "rainyDays": 1,
+      "maxDailyMm": 3.6
+    },
+    {
+      "year": 1984,
+      "month": 1,
+      "monthName": "January",
+      "season": "Winter (JF)",
+      "rainfallMm": 8.9,
+      "rainyDays": 0,
+      "maxDailyMm": 2
+    },
+    {
+      "year": 1984,
+      "month": 2,
+      "monthName": "February",
+      "season": "Winter (JF)",
+      "rainfallMm": 151.1,
+      "rainyDays": 6,
+      "maxDailyMm": 90
+    },
+    {
+      "year": 1984,
+      "month": 3,
+      "monthName": "March",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 56.8,
+      "rainyDays": 3,
+      "maxDailyMm": 30.2
+    },
+    {
+      "year": 1984,
+      "month": 4,
+      "monthName": "April",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 21.3,
+      "rainyDays": 1,
+      "maxDailyMm": 10.2
+    },
+    {
+      "year": 1984,
+      "month": 5,
+      "monthName": "May",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 8.6,
+      "rainyDays": 0,
+      "maxDailyMm": 2.1
+    },
+    {
+      "year": 1984,
+      "month": 6,
+      "monthName": "June",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 136.2,
+      "rainyDays": 12,
+      "maxDailyMm": 29.4
+    },
+    {
+      "year": 1984,
+      "month": 7,
+      "monthName": "July",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 326.8,
+      "rainyDays": 25,
+      "maxDailyMm": 115.5
+    },
+    {
+      "year": 1984,
+      "month": 8,
+      "monthName": "August",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 334.1,
+      "rainyDays": 26,
+      "maxDailyMm": 28.4
+    },
+    {
+      "year": 1984,
+      "month": 9,
+      "monthName": "September",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 108.3,
+      "rainyDays": 10,
+      "maxDailyMm": 22.7
+    },
+    {
+      "year": 1984,
+      "month": 10,
+      "monthName": "October",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 0.6,
+      "rainyDays": 0,
+      "maxDailyMm": 0.4
+    },
+    {
+      "year": 1984,
+      "month": 11,
+      "monthName": "November",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 11.7,
+      "rainyDays": 1,
+      "maxDailyMm": 8.3
+    },
+    {
+      "year": 1984,
+      "month": 12,
+      "monthName": "December",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 60.4,
+      "rainyDays": 4,
+      "maxDailyMm": 21.2
+    },
+    {
+      "year": 1985,
+      "month": 1,
+      "monthName": "January",
+      "season": "Winter (JF)",
+      "rainfallMm": 43.7,
+      "rainyDays": 4,
+      "maxDailyMm": 14.9
+    },
+    {
+      "year": 1985,
+      "month": 2,
+      "monthName": "February",
+      "season": "Winter (JF)",
+      "rainfallMm": 12.3,
+      "rainyDays": 3,
+      "maxDailyMm": 4.9
+    },
+    {
+      "year": 1985,
+      "month": 3,
+      "monthName": "March",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 19.9,
+      "rainyDays": 2,
+      "maxDailyMm": 9.4
+    },
+    {
+      "year": 1985,
+      "month": 4,
+      "monthName": "April",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 42.2,
+      "rainyDays": 4,
+      "maxDailyMm": 14.1
+    },
+    {
+      "year": 1985,
+      "month": 5,
+      "monthName": "May",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 16.7,
+      "rainyDays": 2,
+      "maxDailyMm": 5.1
+    },
+    {
+      "year": 1985,
+      "month": 6,
+      "monthName": "June",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 37.9,
+      "rainyDays": 2,
+      "maxDailyMm": 21.6
+    },
+    {
+      "year": 1985,
+      "month": 7,
+      "monthName": "July",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 457.9,
+      "rainyDays": 23,
+      "maxDailyMm": 76.6
+    },
+    {
+      "year": 1985,
+      "month": 8,
+      "monthName": "August",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 286.8,
+      "rainyDays": 22,
+      "maxDailyMm": 136
+    },
+    {
+      "year": 1985,
+      "month": 9,
+      "monthName": "September",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 56.3,
+      "rainyDays": 4,
+      "maxDailyMm": 13.9
+    },
+    {
+      "year": 1985,
+      "month": 10,
+      "monthName": "October",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 86.7,
+      "rainyDays": 5,
+      "maxDailyMm": 65
+    },
+    {
+      "year": 1985,
+      "month": 11,
+      "monthName": "November",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 1.8,
+      "rainyDays": 0,
+      "maxDailyMm": 1.6
+    },
+    {
+      "year": 1985,
+      "month": 12,
+      "monthName": "December",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 261.3,
+      "rainyDays": 8,
+      "maxDailyMm": 86.3
+    },
+    {
+      "year": 1986,
+      "month": 1,
+      "monthName": "January",
+      "season": "Winter (JF)",
+      "rainfallMm": 15.7,
+      "rainyDays": 2,
+      "maxDailyMm": 9
+    },
+    {
+      "year": 1986,
+      "month": 2,
+      "monthName": "February",
+      "season": "Winter (JF)",
+      "rainfallMm": 128,
+      "rainyDays": 8,
+      "maxDailyMm": 37.9
+    },
+    {
+      "year": 1986,
+      "month": 3,
+      "monthName": "March",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 145.2,
+      "rainyDays": 8,
+      "maxDailyMm": 33.9
+    },
+    {
+      "year": 1986,
+      "month": 4,
+      "monthName": "April",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 79.8,
+      "rainyDays": 5,
+      "maxDailyMm": 33
+    },
+    {
+      "year": 1986,
+      "month": 5,
+      "monthName": "May",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 40.1,
+      "rainyDays": 9,
+      "maxDailyMm": 5.5
+    },
+    {
+      "year": 1986,
+      "month": 6,
+      "monthName": "June",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 165.5,
+      "rainyDays": 7,
+      "maxDailyMm": 106.6
+    },
+    {
+      "year": 1986,
+      "month": 7,
+      "monthName": "July",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 417.2,
+      "rainyDays": 22,
+      "maxDailyMm": 150.8
+    },
+    {
+      "year": 1986,
+      "month": 8,
+      "monthName": "August",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 211,
+      "rainyDays": 13,
+      "maxDailyMm": 37
+    },
+    {
+      "year": 1986,
+      "month": 9,
+      "monthName": "September",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 24.7,
+      "rainyDays": 2,
+      "maxDailyMm": 6.5
+    },
+    {
+      "year": 1986,
+      "month": 10,
+      "monthName": "October",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 29.2,
+      "rainyDays": 3,
+      "maxDailyMm": 15.8
+    },
+    {
+      "year": 1986,
+      "month": 11,
+      "monthName": "November",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 120.1,
+      "rainyDays": 5,
+      "maxDailyMm": 76.6
+    },
+    {
+      "year": 1986,
+      "month": 12,
+      "monthName": "December",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 122.9,
+      "rainyDays": 4,
+      "maxDailyMm": 51.8
+    },
+    {
+      "year": 1987,
+      "month": 1,
+      "monthName": "January",
+      "season": "Winter (JF)",
+      "rainfallMm": 13.6,
+      "rainyDays": 2,
+      "maxDailyMm": 7.5
+    },
+    {
+      "year": 1987,
+      "month": 2,
+      "monthName": "February",
+      "season": "Winter (JF)",
+      "rainfallMm": 92.2,
+      "rainyDays": 6,
+      "maxDailyMm": 31.7
+    },
+    {
+      "year": 1987,
+      "month": 3,
+      "monthName": "March",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 76.1,
+      "rainyDays": 9,
+      "maxDailyMm": 28.6
+    },
+    {
+      "year": 1987,
+      "month": 4,
+      "monthName": "April",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 112.7,
+      "rainyDays": 6,
+      "maxDailyMm": 43.3
+    },
+    {
+      "year": 1987,
+      "month": 5,
+      "monthName": "May",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 244.4,
+      "rainyDays": 9,
+      "maxDailyMm": 92.5
+    },
+    {
+      "year": 1987,
+      "month": 6,
+      "monthName": "June",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 50.5,
+      "rainyDays": 4,
+      "maxDailyMm": 14.7
+    },
+    {
+      "year": 1987,
+      "month": 7,
+      "monthName": "July",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 126.1,
+      "rainyDays": 6,
+      "maxDailyMm": 30.9
+    },
+    {
+      "year": 1987,
+      "month": 8,
+      "monthName": "August",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 120.8,
+      "rainyDays": 12,
+      "maxDailyMm": 25.1
+    },
+    {
+      "year": 1987,
+      "month": 9,
+      "monthName": "September",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 50.6,
+      "rainyDays": 5,
+      "maxDailyMm": 14.9
+    },
+    {
+      "year": 1987,
+      "month": 10,
+      "monthName": "October",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 47.4,
+      "rainyDays": 5,
+      "maxDailyMm": 23.8
+    },
+    {
+      "year": 1987,
+      "month": 11,
+      "monthName": "November",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 0,
+      "rainyDays": 0,
+      "maxDailyMm": 0
+    },
+    {
+      "year": 1987,
+      "month": 12,
+      "monthName": "December",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 2.1,
+      "rainyDays": 0,
+      "maxDailyMm": 1.3
+    },
+    {
+      "year": 1988,
+      "month": 1,
+      "monthName": "January",
+      "season": "Winter (JF)",
+      "rainfallMm": 20.3,
+      "rainyDays": 3,
+      "maxDailyMm": 7
+    },
+    {
+      "year": 1988,
+      "month": 2,
+      "monthName": "February",
+      "season": "Winter (JF)",
+      "rainfallMm": 97.9,
+      "rainyDays": 6,
+      "maxDailyMm": 35.9
+    },
+    {
+      "year": 1988,
+      "month": 3,
+      "monthName": "March",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 243.5,
+      "rainyDays": 13,
+      "maxDailyMm": 84
+    },
+    {
+      "year": 1988,
+      "month": 4,
+      "monthName": "April",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 22.5,
+      "rainyDays": 3,
+      "maxDailyMm": 14.3
+    },
+    {
+      "year": 1988,
+      "month": 5,
+      "monthName": "May",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 19.6,
+      "rainyDays": 1,
+      "maxDailyMm": 5.1
+    },
+    {
+      "year": 1988,
+      "month": 6,
+      "monthName": "June",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 47,
+      "rainyDays": 8,
+      "maxDailyMm": 8.5
+    },
+    {
+      "year": 1988,
+      "month": 7,
+      "monthName": "July",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 835.1,
+      "rainyDays": 26,
+      "maxDailyMm": 164.1
+    },
+    {
+      "year": 1988,
+      "month": 8,
+      "monthName": "August",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 403,
+      "rainyDays": 22,
+      "maxDailyMm": 165.5
+    },
+    {
+      "year": 1988,
+      "month": 9,
+      "monthName": "September",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 342.1,
+      "rainyDays": 7,
+      "maxDailyMm": 211.4
+    },
+    {
+      "year": 1988,
+      "month": 10,
+      "monthName": "October",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 1.2,
+      "rainyDays": 0,
+      "maxDailyMm": 0.8
+    },
+    {
+      "year": 1988,
+      "month": 11,
+      "monthName": "November",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 0.7,
+      "rainyDays": 0,
+      "maxDailyMm": 0.5
+    },
+    {
+      "year": 1988,
+      "month": 12,
+      "monthName": "December",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 93.8,
+      "rainyDays": 4,
+      "maxDailyMm": 53.9
+    },
+    {
+      "year": 1989,
+      "month": 1,
+      "monthName": "January",
+      "season": "Winter (JF)",
+      "rainfallMm": 129,
+      "rainyDays": 5,
+      "maxDailyMm": 62.2
+    },
+    {
+      "year": 1989,
+      "month": 2,
+      "monthName": "February",
+      "season": "Winter (JF)",
+      "rainfallMm": 66.6,
+      "rainyDays": 6,
+      "maxDailyMm": 31.9
+    },
+    {
+      "year": 1989,
+      "month": 3,
+      "monthName": "March",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 78,
+      "rainyDays": 10,
+      "maxDailyMm": 18.9
+    },
+    {
+      "year": 1989,
+      "month": 4,
+      "monthName": "April",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 46.4,
+      "rainyDays": 3,
+      "maxDailyMm": 20.5
+    },
+    {
+      "year": 1989,
+      "month": 5,
+      "monthName": "May",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 23.5,
+      "rainyDays": 4,
+      "maxDailyMm": 7.7
+    },
+    {
+      "year": 1989,
+      "month": 6,
+      "monthName": "June",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 17.6,
+      "rainyDays": 3,
+      "maxDailyMm": 2.9
+    },
+    {
+      "year": 1989,
+      "month": 7,
+      "monthName": "July",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 759.3,
+      "rainyDays": 12,
+      "maxDailyMm": 425.3
+    },
+    {
+      "year": 1989,
+      "month": 8,
+      "monthName": "August",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 187.8,
+      "rainyDays": 18,
+      "maxDailyMm": 38.8
+    },
+    {
+      "year": 1989,
+      "month": 9,
+      "monthName": "September",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 18.6,
+      "rainyDays": 3,
+      "maxDailyMm": 4.7
+    },
+    {
+      "year": 1989,
+      "month": 10,
+      "monthName": "October",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 5.7,
+      "rainyDays": 1,
+      "maxDailyMm": 4
+    },
+    {
+      "year": 1989,
+      "month": 11,
+      "monthName": "November",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 14.9,
+      "rainyDays": 3,
+      "maxDailyMm": 4.3
+    },
+    {
+      "year": 1989,
+      "month": 12,
+      "monthName": "December",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 36.6,
+      "rainyDays": 4,
+      "maxDailyMm": 14.8
+    },
+    {
+      "year": 1990,
+      "month": 1,
+      "monthName": "January",
+      "season": "Winter (JF)",
+      "rainfallMm": 33.3,
+      "rainyDays": 4,
+      "maxDailyMm": 15.6
+    },
+    {
+      "year": 1990,
+      "month": 2,
+      "monthName": "February",
+      "season": "Winter (JF)",
+      "rainfallMm": 195.4,
+      "rainyDays": 10,
+      "maxDailyMm": 42.5
+    },
+    {
+      "year": 1990,
+      "month": 3,
+      "monthName": "March",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 237.5,
+      "rainyDays": 11,
+      "maxDailyMm": 66.9
+    },
+    {
+      "year": 1990,
+      "month": 4,
+      "monthName": "April",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 31.1,
+      "rainyDays": 5,
+      "maxDailyMm": 7.2
+    },
+    {
+      "year": 1990,
+      "month": 5,
+      "monthName": "May",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 12.9,
+      "rainyDays": 2,
+      "maxDailyMm": 2.8
+    },
+    {
+      "year": 1990,
+      "month": 6,
+      "monthName": "June",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 80.9,
+      "rainyDays": 7,
+      "maxDailyMm": 18.7
+    },
+    {
+      "year": 1990,
+      "month": 7,
+      "monthName": "July",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 365,
+      "rainyDays": 21,
+      "maxDailyMm": 85.4
+    },
+    {
+      "year": 1990,
+      "month": 8,
+      "monthName": "August",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 276.6,
+      "rainyDays": 25,
+      "maxDailyMm": 29.5
+    },
+    {
+      "year": 1990,
+      "month": 9,
+      "monthName": "September",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 262.5,
+      "rainyDays": 13,
+      "maxDailyMm": 124.6
+    },
+    {
+      "year": 1990,
+      "month": 10,
+      "monthName": "October",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 21.1,
+      "rainyDays": 1,
+      "maxDailyMm": 16.8
+    },
+    {
+      "year": 1990,
+      "month": 11,
+      "monthName": "November",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 6.9,
+      "rainyDays": 2,
+      "maxDailyMm": 3.4
+    },
+    {
+      "year": 1990,
+      "month": 12,
+      "monthName": "December",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 239.1,
+      "rainyDays": 7,
+      "maxDailyMm": 79.7
+    },
+    {
+      "year": 1991,
+      "month": 1,
+      "monthName": "January",
+      "season": "Winter (JF)",
+      "rainfallMm": 14.8,
+      "rainyDays": 2,
+      "maxDailyMm": 7.5
+    },
+    {
+      "year": 1991,
+      "month": 2,
+      "monthName": "February",
+      "season": "Winter (JF)",
+      "rainfallMm": 131.9,
+      "rainyDays": 6,
+      "maxDailyMm": 51
+    },
+    {
+      "year": 1991,
+      "month": 3,
+      "monthName": "March",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 176,
+      "rainyDays": 11,
+      "maxDailyMm": 60.4
+    },
+    {
+      "year": 1991,
+      "month": 4,
+      "monthName": "April",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 195.8,
+      "rainyDays": 8,
+      "maxDailyMm": 65.8
+    },
+    {
+      "year": 1991,
+      "month": 5,
+      "monthName": "May",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 42,
+      "rainyDays": 7,
+      "maxDailyMm": 7.6
+    },
+    {
+      "year": 1991,
+      "month": 6,
+      "monthName": "June",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 69.3,
+      "rainyDays": 4,
+      "maxDailyMm": 43.7
+    },
+    {
+      "year": 1991,
+      "month": 7,
+      "monthName": "July",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 311.1,
+      "rainyDays": 12,
+      "maxDailyMm": 117.6
+    },
+    {
+      "year": 1991,
+      "month": 8,
+      "monthName": "August",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 444,
+      "rainyDays": 18,
+      "maxDailyMm": 128.4
+    },
+    {
+      "year": 1991,
+      "month": 9,
+      "monthName": "September",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 112.3,
+      "rainyDays": 12,
+      "maxDailyMm": 19.6
+    },
+    {
+      "year": 1991,
+      "month": 10,
+      "monthName": "October",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 1.8,
+      "rainyDays": 0,
+      "maxDailyMm": 0.8
+    },
+    {
+      "year": 1991,
+      "month": 11,
+      "monthName": "November",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 8.9,
+      "rainyDays": 1,
+      "maxDailyMm": 7.9
+    },
+    {
+      "year": 1991,
+      "month": 12,
+      "monthName": "December",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 61.1,
+      "rainyDays": 3,
+      "maxDailyMm": 47.2
+    },
+    {
+      "year": 1992,
+      "month": 1,
+      "monthName": "January",
+      "season": "Winter (JF)",
+      "rainfallMm": 207.8,
+      "rainyDays": 10,
+      "maxDailyMm": 77.4
+    },
+    {
+      "year": 1992,
+      "month": 2,
+      "monthName": "February",
+      "season": "Winter (JF)",
+      "rainfallMm": 112.9,
+      "rainyDays": 6,
+      "maxDailyMm": 36.2
+    },
+    {
+      "year": 1992,
+      "month": 3,
+      "monthName": "March",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 198.3,
+      "rainyDays": 11,
+      "maxDailyMm": 50
+    },
+    {
+      "year": 1992,
+      "month": 4,
+      "monthName": "April",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 44,
+      "rainyDays": 3,
+      "maxDailyMm": 17.2
+    },
+    {
+      "year": 1992,
+      "month": 5,
+      "monthName": "May",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 43.3,
+      "rainyDays": 4,
+      "maxDailyMm": 19.7
+    },
+    {
+      "year": 1992,
+      "month": 6,
+      "monthName": "June",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 19.4,
+      "rainyDays": 2,
+      "maxDailyMm": 2.6
+    },
+    {
+      "year": 1992,
+      "month": 7,
+      "monthName": "July",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 267.1,
+      "rainyDays": 22,
+      "maxDailyMm": 26.1
+    },
+    {
+      "year": 1992,
+      "month": 8,
+      "monthName": "August",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 187.1,
+      "rainyDays": 20,
+      "maxDailyMm": 17.5
+    },
+    {
+      "year": 1992,
+      "month": 9,
+      "monthName": "September",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 224,
+      "rainyDays": 9,
+      "maxDailyMm": 118.8
+    },
+    {
+      "year": 1992,
+      "month": 10,
+      "monthName": "October",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 6.8,
+      "rainyDays": 2,
+      "maxDailyMm": 3.3
+    },
+    {
+      "year": 1992,
+      "month": 11,
+      "monthName": "November",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 43.5,
+      "rainyDays": 2,
+      "maxDailyMm": 24.6
+    },
+    {
+      "year": 1992,
+      "month": 12,
+      "monthName": "December",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 13.1,
+      "rainyDays": 3,
+      "maxDailyMm": 4.5
+    },
+    {
+      "year": 1993,
+      "month": 1,
+      "monthName": "January",
+      "season": "Winter (JF)",
+      "rainfallMm": 86.3,
+      "rainyDays": 8,
+      "maxDailyMm": 22.6
+    },
+    {
+      "year": 1993,
+      "month": 2,
+      "monthName": "February",
+      "season": "Winter (JF)",
+      "rainfallMm": 107.5,
+      "rainyDays": 6,
+      "maxDailyMm": 54.1
+    },
+    {
+      "year": 1993,
+      "month": 3,
+      "monthName": "March",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 293,
+      "rainyDays": 9,
+      "maxDailyMm": 97.1
+    },
+    {
+      "year": 1993,
+      "month": 4,
+      "monthName": "April",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 41.5,
+      "rainyDays": 2,
+      "maxDailyMm": 30.1
+    },
+    {
+      "year": 1993,
+      "month": 5,
+      "monthName": "May",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 30.2,
+      "rainyDays": 2,
+      "maxDailyMm": 8.9
+    },
+    {
+      "year": 1993,
+      "month": 6,
+      "monthName": "June",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 180.1,
+      "rainyDays": 4,
+      "maxDailyMm": 82.6
+    },
+    {
+      "year": 1993,
+      "month": 7,
+      "monthName": "July",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 718.6,
+      "rainyDays": 18,
+      "maxDailyMm": 167.1
+    },
+    {
+      "year": 1993,
+      "month": 8,
+      "monthName": "August",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 85.3,
+      "rainyDays": 9,
+      "maxDailyMm": 22.6
+    },
+    {
+      "year": 1993,
+      "month": 9,
+      "monthName": "September",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 79.9,
+      "rainyDays": 11,
+      "maxDailyMm": 19.3
+    },
+    {
+      "year": 1993,
+      "month": 10,
+      "monthName": "October",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 3.5,
+      "rainyDays": 1,
+      "maxDailyMm": 2.5
+    },
+    {
+      "year": 1993,
+      "month": 11,
+      "monthName": "November",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 99.2,
+      "rainyDays": 3,
+      "maxDailyMm": 51.6
+    },
+    {
+      "year": 1993,
+      "month": 12,
+      "monthName": "December",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 0,
+      "rainyDays": 0,
+      "maxDailyMm": 0
+    },
+    {
+      "year": 1994,
+      "month": 1,
+      "monthName": "January",
+      "season": "Winter (JF)",
+      "rainfallMm": 93.3,
+      "rainyDays": 5,
+      "maxDailyMm": 42.9
+    },
+    {
+      "year": 1994,
+      "month": 2,
+      "monthName": "February",
+      "season": "Winter (JF)",
+      "rainfallMm": 107.7,
+      "rainyDays": 10,
+      "maxDailyMm": 39
+    },
+    {
+      "year": 1994,
+      "month": 3,
+      "monthName": "March",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 61.4,
+      "rainyDays": 8,
+      "maxDailyMm": 17.4
+    },
+    {
+      "year": 1994,
+      "month": 4,
+      "monthName": "April",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 184.7,
+      "rainyDays": 6,
+      "maxDailyMm": 116.4
+    },
+    {
+      "year": 1994,
+      "month": 5,
+      "monthName": "May",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 32.3,
+      "rainyDays": 4,
+      "maxDailyMm": 7.5
+    },
+    {
+      "year": 1994,
+      "month": 6,
+      "monthName": "June",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 98.5,
+      "rainyDays": 7,
+      "maxDailyMm": 29.7
+    },
+    {
+      "year": 1994,
+      "month": 7,
+      "monthName": "July",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 579.2,
+      "rainyDays": 27,
+      "maxDailyMm": 217.7
+    },
+    {
+      "year": 1994,
+      "month": 8,
+      "monthName": "August",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 265.6,
+      "rainyDays": 24,
+      "maxDailyMm": 35.2
+    },
+    {
+      "year": 1994,
+      "month": 9,
+      "monthName": "September",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 56.3,
+      "rainyDays": 8,
+      "maxDailyMm": 11.8
+    },
+    {
+      "year": 1994,
+      "month": 10,
+      "monthName": "October",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 4.9,
+      "rainyDays": 0,
+      "maxDailyMm": 2.1
+    },
+    {
+      "year": 1994,
+      "month": 11,
+      "monthName": "November",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 1.1,
+      "rainyDays": 0,
+      "maxDailyMm": 1.1
+    },
+    {
+      "year": 1994,
+      "month": 12,
+      "monthName": "December",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 163.2,
+      "rainyDays": 9,
+      "maxDailyMm": 43.5
+    },
+    {
+      "year": 1995,
+      "month": 1,
+      "monthName": "January",
+      "season": "Winter (JF)",
+      "rainfallMm": 83,
+      "rainyDays": 4,
+      "maxDailyMm": 38.4
+    },
+    {
+      "year": 1995,
+      "month": 2,
+      "monthName": "February",
+      "season": "Winter (JF)",
+      "rainfallMm": 193,
+      "rainyDays": 8,
+      "maxDailyMm": 80
+    },
+    {
+      "year": 1995,
+      "month": 3,
+      "monthName": "March",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 103.6,
+      "rainyDays": 5,
+      "maxDailyMm": 32.6
+    },
+    {
+      "year": 1995,
+      "month": 4,
+      "monthName": "April",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 123,
+      "rainyDays": 8,
+      "maxDailyMm": 28.3
+    },
+    {
+      "year": 1995,
+      "month": 5,
+      "monthName": "May",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 11.2,
+      "rainyDays": 0,
+      "maxDailyMm": 2.3
+    },
+    {
+      "year": 1995,
+      "month": 6,
+      "monthName": "June",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 121.2,
+      "rainyDays": 2,
+      "maxDailyMm": 83
+    },
+    {
+      "year": 1995,
+      "month": 7,
+      "monthName": "July",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 567,
+      "rainyDays": 21,
+      "maxDailyMm": 239.5
+    },
+    {
+      "year": 1995,
+      "month": 8,
+      "monthName": "August",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 364.4,
+      "rainyDays": 24,
+      "maxDailyMm": 50.8
+    },
+    {
+      "year": 1995,
+      "month": 9,
+      "monthName": "September",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 44,
+      "rainyDays": 3,
+      "maxDailyMm": 24.2
+    },
+    {
+      "year": 1995,
+      "month": 10,
+      "monthName": "October",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 22.3,
+      "rainyDays": 2,
+      "maxDailyMm": 12.1
+    },
+    {
+      "year": 1995,
+      "month": 11,
+      "monthName": "November",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 37.5,
+      "rainyDays": 3,
+      "maxDailyMm": 28.5
+    },
+    {
+      "year": 1995,
+      "month": 12,
+      "monthName": "December",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 15.1,
+      "rainyDays": 3,
+      "maxDailyMm": 5.1
+    },
+    {
+      "year": 1996,
+      "month": 1,
+      "monthName": "January",
+      "season": "Winter (JF)",
+      "rainfallMm": 86.9,
+      "rainyDays": 7,
+      "maxDailyMm": 45.7
+    },
+    {
+      "year": 1996,
+      "month": 2,
+      "monthName": "February",
+      "season": "Winter (JF)",
+      "rainfallMm": 135.8,
+      "rainyDays": 8,
+      "maxDailyMm": 37
+    },
+    {
+      "year": 1996,
+      "month": 3,
+      "monthName": "March",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 162.7,
+      "rainyDays": 10,
+      "maxDailyMm": 63.3
+    },
+    {
+      "year": 1996,
+      "month": 4,
+      "monthName": "April",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 40,
+      "rainyDays": 4,
+      "maxDailyMm": 14.8
+    },
+    {
+      "year": 1996,
+      "month": 5,
+      "monthName": "May",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 18.1,
+      "rainyDays": 1,
+      "maxDailyMm": 2.8
+    },
+    {
+      "year": 1996,
+      "month": 6,
+      "monthName": "June",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 189.6,
+      "rainyDays": 13,
+      "maxDailyMm": 56.7
+    },
+    {
+      "year": 1996,
+      "month": 7,
+      "monthName": "July",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 274.3,
+      "rainyDays": 18,
+      "maxDailyMm": 135.3
+    },
+    {
+      "year": 1996,
+      "month": 8,
+      "monthName": "August",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 374.8,
+      "rainyDays": 24,
+      "maxDailyMm": 52.8
+    },
+    {
+      "year": 1996,
+      "month": 9,
+      "monthName": "September",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 78.6,
+      "rainyDays": 10,
+      "maxDailyMm": 15.2
+    },
+    {
+      "year": 1996,
+      "month": 10,
+      "monthName": "October",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 18.1,
+      "rainyDays": 2,
+      "maxDailyMm": 11.6
+    },
+    {
+      "year": 1996,
+      "month": 11,
+      "monthName": "November",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 6,
+      "rainyDays": 1,
+      "maxDailyMm": 5.4
+    },
+    {
+      "year": 1996,
+      "month": 12,
+      "monthName": "December",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 0.7,
+      "rainyDays": 0,
+      "maxDailyMm": 0.6
+    },
+    {
+      "year": 1997,
+      "month": 1,
+      "monthName": "January",
+      "season": "Winter (JF)",
+      "rainfallMm": 63.9,
+      "rainyDays": 3,
+      "maxDailyMm": 45.9
+    },
+    {
+      "year": 1997,
+      "month": 2,
+      "monthName": "February",
+      "season": "Winter (JF)",
+      "rainfallMm": 38.2,
+      "rainyDays": 4,
+      "maxDailyMm": 14.8
+    },
+    {
+      "year": 1997,
+      "month": 3,
+      "monthName": "March",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 116.1,
+      "rainyDays": 6,
+      "maxDailyMm": 39.2
+    },
+    {
+      "year": 1997,
+      "month": 4,
+      "monthName": "April",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 114.9,
+      "rainyDays": 9,
+      "maxDailyMm": 24.2
+    },
+    {
+      "year": 1997,
+      "month": 5,
+      "monthName": "May",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 70.3,
+      "rainyDays": 6,
+      "maxDailyMm": 35.7
+    },
+    {
+      "year": 1997,
+      "month": 6,
+      "monthName": "June",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 68,
+      "rainyDays": 6,
+      "maxDailyMm": 29.2
+    },
+    {
+      "year": 1997,
+      "month": 7,
+      "monthName": "July",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 367.4,
+      "rainyDays": 20,
+      "maxDailyMm": 48.6
+    },
+    {
+      "year": 1997,
+      "month": 8,
+      "monthName": "August",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 383.9,
+      "rainyDays": 17,
+      "maxDailyMm": 114.1
+    },
+    {
+      "year": 1997,
+      "month": 9,
+      "monthName": "September",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 84.8,
+      "rainyDays": 8,
+      "maxDailyMm": 17.3
+    },
+    {
+      "year": 1997,
+      "month": 10,
+      "monthName": "October",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 51,
+      "rainyDays": 3,
+      "maxDailyMm": 26.8
+    },
+    {
+      "year": 1997,
+      "month": 11,
+      "monthName": "November",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 99.9,
+      "rainyDays": 4,
+      "maxDailyMm": 48
+    },
+    {
+      "year": 1997,
+      "month": 12,
+      "monthName": "December",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 45,
+      "rainyDays": 5,
+      "maxDailyMm": 13.6
+    },
+    {
+      "year": 1998,
+      "month": 1,
+      "monthName": "January",
+      "season": "Winter (JF)",
+      "rainfallMm": 26.9,
+      "rainyDays": 4,
+      "maxDailyMm": 14.3
+    },
+    {
+      "year": 1998,
+      "month": 2,
+      "monthName": "February",
+      "season": "Winter (JF)",
+      "rainfallMm": 272.9,
+      "rainyDays": 10,
+      "maxDailyMm": 73
+    },
+    {
+      "year": 1998,
+      "month": 3,
+      "monthName": "March",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 174.5,
+      "rainyDays": 9,
+      "maxDailyMm": 74.2
+    },
+    {
+      "year": 1998,
+      "month": 4,
+      "monthName": "April",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 162,
+      "rainyDays": 6,
+      "maxDailyMm": 58.2
+    },
+    {
+      "year": 1998,
+      "month": 5,
+      "monthName": "May",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 43.6,
+      "rainyDays": 5,
+      "maxDailyMm": 12.1
+    },
+    {
+      "year": 1998,
+      "month": 6,
+      "monthName": "June",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 61.4,
+      "rainyDays": 4,
+      "maxDailyMm": 24.6
+    },
+    {
+      "year": 1998,
+      "month": 7,
+      "monthName": "July",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 401.3,
+      "rainyDays": 24,
+      "maxDailyMm": 108.3
+    },
+    {
+      "year": 1998,
+      "month": 8,
+      "monthName": "August",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 210.6,
+      "rainyDays": 22,
+      "maxDailyMm": 49.7
+    },
+    {
+      "year": 1998,
+      "month": 9,
+      "monthName": "September",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 66.6,
+      "rainyDays": 7,
+      "maxDailyMm": 25
+    },
+    {
+      "year": 1998,
+      "month": 10,
+      "monthName": "October",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 20.1,
+      "rainyDays": 3,
+      "maxDailyMm": 7.4
+    },
+    {
+      "year": 1998,
+      "month": 11,
+      "monthName": "November",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 0.5,
+      "rainyDays": 0,
+      "maxDailyMm": 0.5
+    },
+    {
+      "year": 1998,
+      "month": 12,
+      "monthName": "December",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 0,
+      "rainyDays": 0,
+      "maxDailyMm": 0
+    },
+    {
+      "year": 1999,
+      "month": 1,
+      "monthName": "January",
+      "season": "Winter (JF)",
+      "rainfallMm": 118.1,
+      "rainyDays": 8,
+      "maxDailyMm": 33.1
+    },
+    {
+      "year": 1999,
+      "month": 2,
+      "monthName": "February",
+      "season": "Winter (JF)",
+      "rainfallMm": 23.6,
+      "rainyDays": 2,
+      "maxDailyMm": 11.9
+    },
+    {
+      "year": 1999,
+      "month": 3,
+      "monthName": "March",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 47.9,
+      "rainyDays": 3,
+      "maxDailyMm": 27.4
+    },
+    {
+      "year": 1999,
+      "month": 4,
+      "monthName": "April",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 4.5,
+      "rainyDays": 0,
+      "maxDailyMm": 2.2
+    },
+    {
+      "year": 1999,
+      "month": 5,
+      "monthName": "May",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 8.7,
+      "rainyDays": 1,
+      "maxDailyMm": 2.6
+    },
+    {
+      "year": 1999,
+      "month": 6,
+      "monthName": "June",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 95.8,
+      "rainyDays": 8,
+      "maxDailyMm": 45
+    },
+    {
+      "year": 1999,
+      "month": 7,
+      "monthName": "July",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 357.2,
+      "rainyDays": 19,
+      "maxDailyMm": 56.3
+    },
+    {
+      "year": 1999,
+      "month": 8,
+      "monthName": "August",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 349.4,
+      "rainyDays": 17,
+      "maxDailyMm": 152.5
+    },
+    {
+      "year": 1999,
+      "month": 9,
+      "monthName": "September",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 104.8,
+      "rainyDays": 11,
+      "maxDailyMm": 17.1
+    },
+    {
+      "year": 1999,
+      "month": 10,
+      "monthName": "October",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 0.4,
+      "rainyDays": 0,
+      "maxDailyMm": 0.4
+    },
+    {
+      "year": 1999,
+      "month": 11,
+      "monthName": "November",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 25.7,
+      "rainyDays": 3,
+      "maxDailyMm": 9.7
+    },
+    {
+      "year": 1999,
+      "month": 12,
+      "monthName": "December",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 0,
+      "rainyDays": 0,
+      "maxDailyMm": 0
+    },
+    {
+      "year": 2000,
+      "month": 1,
+      "monthName": "January",
+      "season": "Winter (JF)",
+      "rainfallMm": 142.8,
+      "rainyDays": 7,
+      "maxDailyMm": 68.5
+    },
+    {
+      "year": 2000,
+      "month": 2,
+      "monthName": "February",
+      "season": "Winter (JF)",
+      "rainfallMm": 117.3,
+      "rainyDays": 6,
+      "maxDailyMm": 53.1
+    },
+    {
+      "year": 2000,
+      "month": 3,
+      "monthName": "March",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 45,
+      "rainyDays": 5,
+      "maxDailyMm": 26.4
+    },
+    {
+      "year": 2000,
+      "month": 4,
+      "monthName": "April",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 4.6,
+      "rainyDays": 0,
+      "maxDailyMm": 1.6
+    },
+    {
+      "year": 2000,
+      "month": 5,
+      "monthName": "May",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 26.9,
+      "rainyDays": 5,
+      "maxDailyMm": 8.6
+    },
+    {
+      "year": 2000,
+      "month": 6,
+      "monthName": "June",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 105.8,
+      "rainyDays": 7,
+      "maxDailyMm": 25.3
+    },
+    {
+      "year": 2000,
+      "month": 7,
+      "monthName": "July",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 227.5,
+      "rainyDays": 19,
+      "maxDailyMm": 60.2
+    },
+    {
+      "year": 2000,
+      "month": 8,
+      "monthName": "August",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 199.5,
+      "rainyDays": 18,
+      "maxDailyMm": 35.3
+    },
+    {
+      "year": 2000,
+      "month": 9,
+      "monthName": "September",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 67.4,
+      "rainyDays": 7,
+      "maxDailyMm": 14.8
+    },
+    {
+      "year": 2000,
+      "month": 10,
+      "monthName": "October",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 0.1,
+      "rainyDays": 0,
+      "maxDailyMm": 0.1
+    },
+    {
+      "year": 2000,
+      "month": 11,
+      "monthName": "November",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 0.5,
+      "rainyDays": 0,
+      "maxDailyMm": 0.3
+    },
+    {
+      "year": 2000,
+      "month": 12,
+      "monthName": "December",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 4.5,
+      "rainyDays": 1,
+      "maxDailyMm": 3.2
+    },
+    {
+      "year": 2001,
+      "month": 1,
+      "monthName": "January",
+      "season": "Winter (JF)",
+      "rainfallMm": 25,
+      "rainyDays": 3,
+      "maxDailyMm": 17.5
+    },
+    {
+      "year": 2001,
+      "month": 2,
+      "monthName": "February",
+      "season": "Winter (JF)",
+      "rainfallMm": 19.9,
+      "rainyDays": 2,
+      "maxDailyMm": 8.2
+    },
+    {
+      "year": 2001,
+      "month": 3,
+      "monthName": "March",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 38.7,
+      "rainyDays": 5,
+      "maxDailyMm": 13.1
+    },
+    {
+      "year": 2001,
+      "month": 4,
+      "monthName": "April",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 61,
+      "rainyDays": 7,
+      "maxDailyMm": 13.9
+    },
+    {
+      "year": 2001,
+      "month": 5,
+      "monthName": "May",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 20.6,
+      "rainyDays": 2,
+      "maxDailyMm": 3.8
+    },
+    {
+      "year": 2001,
+      "month": 6,
+      "monthName": "June",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 241.8,
+      "rainyDays": 17,
+      "maxDailyMm": 51.7
+    },
+    {
+      "year": 2001,
+      "month": 7,
+      "monthName": "July",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 321.9,
+      "rainyDays": 22,
+      "maxDailyMm": 46.8
+    },
+    {
+      "year": 2001,
+      "month": 8,
+      "monthName": "August",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 109.2,
+      "rainyDays": 15,
+      "maxDailyMm": 18.6
+    },
+    {
+      "year": 2001,
+      "month": 9,
+      "monthName": "September",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 37.6,
+      "rainyDays": 4,
+      "maxDailyMm": 16.1
+    },
+    {
+      "year": 2001,
+      "month": 10,
+      "monthName": "October",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 8.3,
+      "rainyDays": 2,
+      "maxDailyMm": 4.4
+    },
+    {
+      "year": 2001,
+      "month": 11,
+      "monthName": "November",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 18.7,
+      "rainyDays": 1,
+      "maxDailyMm": 17.7
+    },
+    {
+      "year": 2001,
+      "month": 12,
+      "monthName": "December",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 15,
+      "rainyDays": 3,
+      "maxDailyMm": 4.3
+    },
+    {
+      "year": 2002,
+      "month": 1,
+      "monthName": "January",
+      "season": "Winter (JF)",
+      "rainfallMm": 35.8,
+      "rainyDays": 3,
+      "maxDailyMm": 21.7
+    },
+    {
+      "year": 2002,
+      "month": 2,
+      "monthName": "February",
+      "season": "Winter (JF)",
+      "rainfallMm": 85.6,
+      "rainyDays": 5,
+      "maxDailyMm": 38.4
+    },
+    {
+      "year": 2002,
+      "month": 3,
+      "monthName": "March",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 42.7,
+      "rainyDays": 4,
+      "maxDailyMm": 16.6
+    },
+    {
+      "year": 2002,
+      "month": 4,
+      "monthName": "April",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 49.8,
+      "rainyDays": 2,
+      "maxDailyMm": 35.1
+    },
+    {
+      "year": 2002,
+      "month": 5,
+      "monthName": "May",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 20.5,
+      "rainyDays": 3,
+      "maxDailyMm": 9.5
+    },
+    {
+      "year": 2002,
+      "month": 6,
+      "monthName": "June",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 61.8,
+      "rainyDays": 6,
+      "maxDailyMm": 14.3
+    },
+    {
+      "year": 2002,
+      "month": 7,
+      "monthName": "July",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 117.4,
+      "rainyDays": 11,
+      "maxDailyMm": 31.6
+    },
+    {
+      "year": 2002,
+      "month": 8,
+      "monthName": "August",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 580.9,
+      "rainyDays": 15,
+      "maxDailyMm": 262.6
+    },
+    {
+      "year": 2002,
+      "month": 9,
+      "monthName": "September",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 63.7,
+      "rainyDays": 8,
+      "maxDailyMm": 15.7
+    },
+    {
+      "year": 2002,
+      "month": 10,
+      "monthName": "October",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 5.1,
+      "rainyDays": 1,
+      "maxDailyMm": 4.5
+    },
+    {
+      "year": 2002,
+      "month": 11,
+      "monthName": "November",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 1.6,
+      "rainyDays": 0,
+      "maxDailyMm": 0.6
+    },
+    {
+      "year": 2002,
+      "month": 12,
+      "monthName": "December",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 13.5,
+      "rainyDays": 2,
+      "maxDailyMm": 6.7
+    },
+    {
+      "year": 2003,
+      "month": 1,
+      "monthName": "January",
+      "season": "Winter (JF)",
+      "rainfallMm": 26.6,
+      "rainyDays": 3,
+      "maxDailyMm": 15
+    },
+    {
+      "year": 2003,
+      "month": 2,
+      "monthName": "February",
+      "season": "Winter (JF)",
+      "rainfallMm": 231.7,
+      "rainyDays": 7,
+      "maxDailyMm": 92.4
+    },
+    {
+      "year": 2003,
+      "month": 3,
+      "monthName": "March",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 135.4,
+      "rainyDays": 6,
+      "maxDailyMm": 61.8
+    },
+    {
+      "year": 2003,
+      "month": 4,
+      "monthName": "April",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 46.4,
+      "rainyDays": 4,
+      "maxDailyMm": 19.6
+    },
+    {
+      "year": 2003,
+      "month": 5,
+      "monthName": "May",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 16.8,
+      "rainyDays": 2,
+      "maxDailyMm": 2.9
+    },
+    {
+      "year": 2003,
+      "month": 6,
+      "monthName": "June",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 59.9,
+      "rainyDays": 7,
+      "maxDailyMm": 14.2
+    },
+    {
+      "year": 2003,
+      "month": 7,
+      "monthName": "July",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 318.6,
+      "rainyDays": 25,
+      "maxDailyMm": 68.8
+    },
+    {
+      "year": 2003,
+      "month": 8,
+      "monthName": "August",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 291.8,
+      "rainyDays": 20,
+      "maxDailyMm": 70.3
+    },
+    {
+      "year": 2003,
+      "month": 9,
+      "monthName": "September",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 114.9,
+      "rainyDays": 11,
+      "maxDailyMm": 27
+    },
+    {
+      "year": 2003,
+      "month": 10,
+      "monthName": "October",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 2,
+      "rainyDays": 0,
+      "maxDailyMm": 2
+    },
+    {
+      "year": 2003,
+      "month": 11,
+      "monthName": "November",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 22.7,
+      "rainyDays": 2,
+      "maxDailyMm": 16.9
+    },
+    {
+      "year": 2003,
+      "month": 12,
+      "monthName": "December",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 71.6,
+      "rainyDays": 2,
+      "maxDailyMm": 45.4
+    },
+    {
+      "year": 2004,
+      "month": 1,
+      "monthName": "January",
+      "season": "Winter (JF)",
+      "rainfallMm": 121.3,
+      "rainyDays": 8,
+      "maxDailyMm": 26.2
+    },
+    {
+      "year": 2004,
+      "month": 2,
+      "monthName": "February",
+      "season": "Winter (JF)",
+      "rainfallMm": 38.4,
+      "rainyDays": 4,
+      "maxDailyMm": 21.4
+    },
+    {
+      "year": 2004,
+      "month": 3,
+      "monthName": "March",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 3.3,
+      "rainyDays": 0,
+      "maxDailyMm": 1
+    },
+    {
+      "year": 2004,
+      "month": 4,
+      "monthName": "April",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 135.4,
+      "rainyDays": 6,
+      "maxDailyMm": 85.4
+    },
+    {
+      "year": 2004,
+      "month": 5,
+      "monthName": "May",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 15,
+      "rainyDays": 2,
+      "maxDailyMm": 5.1
+    },
+    {
+      "year": 2004,
+      "month": 6,
+      "monthName": "June",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 53.4,
+      "rainyDays": 5,
+      "maxDailyMm": 14.8
+    },
+    {
+      "year": 2004,
+      "month": 7,
+      "monthName": "July",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 144.9,
+      "rainyDays": 13,
+      "maxDailyMm": 22
+    },
+    {
+      "year": 2004,
+      "month": 8,
+      "monthName": "August",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 228.1,
+      "rainyDays": 17,
+      "maxDailyMm": 60.9
+    },
+    {
+      "year": 2004,
+      "month": 9,
+      "monthName": "September",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 44.9,
+      "rainyDays": 4,
+      "maxDailyMm": 17.1
+    },
+    {
+      "year": 2004,
+      "month": 10,
+      "monthName": "October",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 81.5,
+      "rainyDays": 4,
+      "maxDailyMm": 34.7
+    },
+    {
+      "year": 2004,
+      "month": 11,
+      "monthName": "November",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 10.1,
+      "rainyDays": 1,
+      "maxDailyMm": 9.2
+    },
+    {
+      "year": 2004,
+      "month": 12,
+      "monthName": "December",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 57.7,
+      "rainyDays": 4,
+      "maxDailyMm": 23
+    },
+    {
+      "year": 2005,
+      "month": 1,
+      "monthName": "January",
+      "season": "Winter (JF)",
+      "rainfallMm": 125.5,
+      "rainyDays": 5,
+      "maxDailyMm": 52.4
+    },
+    {
+      "year": 2005,
+      "month": 2,
+      "monthName": "February",
+      "season": "Winter (JF)",
+      "rainfallMm": 309.9,
+      "rainyDays": 11,
+      "maxDailyMm": 63.8
+    },
+    {
+      "year": 2005,
+      "month": 3,
+      "monthName": "March",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 109.2,
+      "rainyDays": 10,
+      "maxDailyMm": 43.1
+    },
+    {
+      "year": 2005,
+      "month": 4,
+      "monthName": "April",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 24.1,
+      "rainyDays": 4,
+      "maxDailyMm": 5.4
+    },
+    {
+      "year": 2005,
+      "month": 5,
+      "monthName": "May",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 20.3,
+      "rainyDays": 3,
+      "maxDailyMm": 8.7
+    },
+    {
+      "year": 2005,
+      "month": 6,
+      "monthName": "June",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 41.2,
+      "rainyDays": 4,
+      "maxDailyMm": 21.1
+    },
+    {
+      "year": 2005,
+      "month": 7,
+      "monthName": "July",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 192.4,
+      "rainyDays": 20,
+      "maxDailyMm": 37.7
+    },
+    {
+      "year": 2005,
+      "month": 8,
+      "monthName": "August",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 127.6,
+      "rainyDays": 15,
+      "maxDailyMm": 18.1
+    },
+    {
+      "year": 2005,
+      "month": 9,
+      "monthName": "September",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 90.2,
+      "rainyDays": 8,
+      "maxDailyMm": 17.4
+    },
+    {
+      "year": 2005,
+      "month": 10,
+      "monthName": "October",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 1.9,
+      "rainyDays": 0,
+      "maxDailyMm": 0.9
+    },
+    {
+      "year": 2005,
+      "month": 11,
+      "monthName": "November",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 0.3,
+      "rainyDays": 0,
+      "maxDailyMm": 0.2
+    },
+    {
+      "year": 2005,
+      "month": 12,
+      "monthName": "December",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 0,
+      "rainyDays": 0,
+      "maxDailyMm": 0
+    },
+    {
+      "year": 2006,
+      "month": 1,
+      "monthName": "January",
+      "season": "Winter (JF)",
+      "rainfallMm": 103.1,
+      "rainyDays": 5,
+      "maxDailyMm": 34
+    },
+    {
+      "year": 2006,
+      "month": 2,
+      "monthName": "February",
+      "season": "Winter (JF)",
+      "rainfallMm": 36.8,
+      "rainyDays": 4,
+      "maxDailyMm": 13.5
+    },
+    {
+      "year": 2006,
+      "month": 3,
+      "monthName": "March",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 64.3,
+      "rainyDays": 5,
+      "maxDailyMm": 23.1
+    },
+    {
+      "year": 2006,
+      "month": 4,
+      "monthName": "April",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 48.4,
+      "rainyDays": 2,
+      "maxDailyMm": 28.2
+    },
+    {
+      "year": 2006,
+      "month": 5,
+      "monthName": "May",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 18,
+      "rainyDays": 2,
+      "maxDailyMm": 3.2
+    },
+    {
+      "year": 2006,
+      "month": 6,
+      "monthName": "June",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 48.3,
+      "rainyDays": 6,
+      "maxDailyMm": 13.6
+    },
+    {
+      "year": 2006,
+      "month": 7,
+      "monthName": "July",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 432.4,
+      "rainyDays": 19,
+      "maxDailyMm": 143.3
+    },
+    {
+      "year": 2006,
+      "month": 8,
+      "monthName": "August",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 299.4,
+      "rainyDays": 20,
+      "maxDailyMm": 45.7
+    },
+    {
+      "year": 2006,
+      "month": 9,
+      "monthName": "September",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 194,
+      "rainyDays": 11,
+      "maxDailyMm": 97.2
+    },
+    {
+      "year": 2006,
+      "month": 10,
+      "monthName": "October",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 25,
+      "rainyDays": 1,
+      "maxDailyMm": 17.4
+    },
+    {
+      "year": 2006,
+      "month": 11,
+      "monthName": "November",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 14.5,
+      "rainyDays": 2,
+      "maxDailyMm": 7.5
+    },
+    {
+      "year": 2006,
+      "month": 12,
+      "monthName": "December",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 93.5,
+      "rainyDays": 6,
+      "maxDailyMm": 43.3
+    },
+    {
+      "year": 2007,
+      "month": 1,
+      "monthName": "January",
+      "season": "Winter (JF)",
+      "rainfallMm": 1.6,
+      "rainyDays": 0,
+      "maxDailyMm": 1.2
+    },
+    {
+      "year": 2007,
+      "month": 2,
+      "monthName": "February",
+      "season": "Winter (JF)",
+      "rainfallMm": 204,
+      "rainyDays": 11,
+      "maxDailyMm": 64
+    },
+    {
+      "year": 2007,
+      "month": 3,
+      "monthName": "March",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 207,
+      "rainyDays": 7,
+      "maxDailyMm": 102.7
+    },
+    {
+      "year": 2007,
+      "month": 4,
+      "monthName": "April",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 10,
+      "rainyDays": 1,
+      "maxDailyMm": 3.1
+    },
+    {
+      "year": 2007,
+      "month": 5,
+      "monthName": "May",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 10.7,
+      "rainyDays": 0,
+      "maxDailyMm": 1.8
+    },
+    {
+      "year": 2007,
+      "month": 6,
+      "monthName": "June",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 138.5,
+      "rainyDays": 8,
+      "maxDailyMm": 34.1
+    },
+    {
+      "year": 2007,
+      "month": 7,
+      "monthName": "July",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 194.1,
+      "rainyDays": 21,
+      "maxDailyMm": 34.1
+    },
+    {
+      "year": 2007,
+      "month": 8,
+      "monthName": "August",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 165.2,
+      "rainyDays": 19,
+      "maxDailyMm": 18.1
+    },
+    {
+      "year": 2007,
+      "month": 9,
+      "monthName": "September",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 47.2,
+      "rainyDays": 10,
+      "maxDailyMm": 8.3
+    },
+    {
+      "year": 2007,
+      "month": 10,
+      "monthName": "October",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 1,
+      "rainyDays": 0,
+      "maxDailyMm": 0.6
+    },
+    {
+      "year": 2007,
+      "month": 11,
+      "monthName": "November",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 1.2,
+      "rainyDays": 0,
+      "maxDailyMm": 1
+    },
+    {
+      "year": 2007,
+      "month": 12,
+      "monthName": "December",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 8.6,
+      "rainyDays": 1,
+      "maxDailyMm": 3.1
+    },
+    {
+      "year": 2008,
+      "month": 1,
+      "monthName": "January",
+      "season": "Winter (JF)",
+      "rainfallMm": 156.3,
+      "rainyDays": 6,
+      "maxDailyMm": 45.4
+    },
+    {
+      "year": 2008,
+      "month": 2,
+      "monthName": "February",
+      "season": "Winter (JF)",
+      "rainfallMm": 97.6,
+      "rainyDays": 7,
+      "maxDailyMm": 31.7
+    },
+    {
+      "year": 2008,
+      "month": 3,
+      "monthName": "March",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 6.1,
+      "rainyDays": 0,
+      "maxDailyMm": 2.4
+    },
+    {
+      "year": 2008,
+      "month": 4,
+      "monthName": "April",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 148.4,
+      "rainyDays": 4,
+      "maxDailyMm": 79.6
+    },
+    {
+      "year": 2008,
+      "month": 5,
+      "monthName": "May",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 28.2,
+      "rainyDays": 4,
+      "maxDailyMm": 8.9
+    },
+    {
+      "year": 2008,
+      "month": 6,
+      "monthName": "June",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 190.4,
+      "rainyDays": 17,
+      "maxDailyMm": 58
+    },
+    {
+      "year": 2008,
+      "month": 7,
+      "monthName": "July",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 264.4,
+      "rainyDays": 22,
+      "maxDailyMm": 53.8
+    },
+    {
+      "year": 2008,
+      "month": 8,
+      "monthName": "August",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 266.8,
+      "rainyDays": 19,
+      "maxDailyMm": 43.7
+    },
+    {
+      "year": 2008,
+      "month": 9,
+      "monthName": "September",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 65.2,
+      "rainyDays": 5,
+      "maxDailyMm": 38.2
+    },
+    {
+      "year": 2008,
+      "month": 10,
+      "monthName": "October",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 22.8,
+      "rainyDays": 4,
+      "maxDailyMm": 7.5
+    },
+    {
+      "year": 2008,
+      "month": 11,
+      "monthName": "November",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 59.6,
+      "rainyDays": 3,
+      "maxDailyMm": 44.1
+    },
+    {
+      "year": 2008,
+      "month": 12,
+      "monthName": "December",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 56.5,
+      "rainyDays": 4,
+      "maxDailyMm": 19.1
+    },
+    {
+      "year": 2009,
+      "month": 1,
+      "monthName": "January",
+      "season": "Winter (JF)",
+      "rainfallMm": 78.6,
+      "rainyDays": 7,
+      "maxDailyMm": 29.2
+    },
+    {
+      "year": 2009,
+      "month": 2,
+      "monthName": "February",
+      "season": "Winter (JF)",
+      "rainfallMm": 110.7,
+      "rainyDays": 8,
+      "maxDailyMm": 32.2
+    },
+    {
+      "year": 2009,
+      "month": 3,
+      "monthName": "March",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 33.5,
+      "rainyDays": 5,
+      "maxDailyMm": 12.4
+    },
+    {
+      "year": 2009,
+      "month": 4,
+      "monthName": "April",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 51.5,
+      "rainyDays": 6,
+      "maxDailyMm": 14.3
+    },
+    {
+      "year": 2009,
+      "month": 5,
+      "monthName": "May",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 22.6,
+      "rainyDays": 3,
+      "maxDailyMm": 7.7
+    },
+    {
+      "year": 2009,
+      "month": 6,
+      "monthName": "June",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 13.6,
+      "rainyDays": 2,
+      "maxDailyMm": 4.1
+    },
+    {
+      "year": 2009,
+      "month": 7,
+      "monthName": "July",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 201.3,
+      "rainyDays": 15,
+      "maxDailyMm": 40.7
+    },
+    {
+      "year": 2009,
+      "month": 8,
+      "monthName": "August",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 191.8,
+      "rainyDays": 19,
+      "maxDailyMm": 33
+    },
+    {
+      "year": 2009,
+      "month": 9,
+      "monthName": "September",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 73.7,
+      "rainyDays": 3,
+      "maxDailyMm": 59.7
+    },
+    {
+      "year": 2009,
+      "month": 10,
+      "monthName": "October",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 16.5,
+      "rainyDays": 2,
+      "maxDailyMm": 12.7
+    },
+    {
+      "year": 2009,
+      "month": 11,
+      "monthName": "November",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 37.5,
+      "rainyDays": 1,
+      "maxDailyMm": 32.7
+    },
+    {
+      "year": 2009,
+      "month": 12,
+      "monthName": "December",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 2.8,
+      "rainyDays": 1,
+      "maxDailyMm": 2.5
+    },
+    {
+      "year": 2010,
+      "month": 1,
+      "monthName": "January",
+      "season": "Winter (JF)",
+      "rainfallMm": 20.7,
+      "rainyDays": 2,
+      "maxDailyMm": 13.2
+    },
+    {
+      "year": 2010,
+      "month": 2,
+      "monthName": "February",
+      "season": "Winter (JF)",
+      "rainfallMm": 91,
+      "rainyDays": 4,
+      "maxDailyMm": 47.7
+    },
+    {
+      "year": 2010,
+      "month": 3,
+      "monthName": "March",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 11.4,
+      "rainyDays": 1,
+      "maxDailyMm": 4.5
+    },
+    {
+      "year": 2010,
+      "month": 4,
+      "monthName": "April",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 11.3,
+      "rainyDays": 1,
+      "maxDailyMm": 2.5
+    },
+    {
+      "year": 2010,
+      "month": 5,
+      "monthName": "May",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 67.6,
+      "rainyDays": 4,
+      "maxDailyMm": 45.2
+    },
+    {
+      "year": 2010,
+      "month": 6,
+      "monthName": "June",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 30.8,
+      "rainyDays": 5,
+      "maxDailyMm": 5.1
+    },
+    {
+      "year": 2010,
+      "month": 7,
+      "monthName": "July",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 325.9,
+      "rainyDays": 18,
+      "maxDailyMm": 59.3
+    },
+    {
+      "year": 2010,
+      "month": 8,
+      "monthName": "August",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 370.9,
+      "rainyDays": 26,
+      "maxDailyMm": 129.6
+    },
+    {
+      "year": 2010,
+      "month": 9,
+      "monthName": "September",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 116.5,
+      "rainyDays": 13,
+      "maxDailyMm": 23.2
+    },
+    {
+      "year": 2010,
+      "month": 10,
+      "monthName": "October",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 28.8,
+      "rainyDays": 1,
+      "maxDailyMm": 23.1
+    },
+    {
+      "year": 2010,
+      "month": 11,
+      "monthName": "November",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 0,
+      "rainyDays": 0,
+      "maxDailyMm": 0
+    },
+    {
+      "year": 2010,
+      "month": 12,
+      "monthName": "December",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 44.1,
+      "rainyDays": 2,
+      "maxDailyMm": 36.7
+    },
+    {
+      "year": 2011,
+      "month": 1,
+      "monthName": "January",
+      "season": "Winter (JF)",
+      "rainfallMm": 29.1,
+      "rainyDays": 2,
+      "maxDailyMm": 18.6
+    },
+    {
+      "year": 2011,
+      "month": 2,
+      "monthName": "February",
+      "season": "Winter (JF)",
+      "rainfallMm": 174.5,
+      "rainyDays": 10,
+      "maxDailyMm": 53.3
+    },
+    {
+      "year": 2011,
+      "month": 3,
+      "monthName": "March",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 145.9,
+      "rainyDays": 7,
+      "maxDailyMm": 62.6
+    },
+    {
+      "year": 2011,
+      "month": 4,
+      "monthName": "April",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 84.2,
+      "rainyDays": 6,
+      "maxDailyMm": 38.3
+    },
+    {
+      "year": 2011,
+      "month": 5,
+      "monthName": "May",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 27.3,
+      "rainyDays": 3,
+      "maxDailyMm": 6.3
+    },
+    {
+      "year": 2011,
+      "month": 6,
+      "monthName": "June",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 115.3,
+      "rainyDays": 12,
+      "maxDailyMm": 33.5
+    },
+    {
+      "year": 2011,
+      "month": 7,
+      "monthName": "July",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 191.8,
+      "rainyDays": 16,
+      "maxDailyMm": 41
+    },
+    {
+      "year": 2011,
+      "month": 8,
+      "monthName": "August",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 263,
+      "rainyDays": 23,
+      "maxDailyMm": 61.2
+    },
+    {
+      "year": 2011,
+      "month": 9,
+      "monthName": "September",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 206.6,
+      "rainyDays": 10,
+      "maxDailyMm": 49.8
+    },
+    {
+      "year": 2011,
+      "month": 10,
+      "monthName": "October",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 12.2,
+      "rainyDays": 1,
+      "maxDailyMm": 6.5
+    },
+    {
+      "year": 2011,
+      "month": 11,
+      "monthName": "November",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 2.9,
+      "rainyDays": 1,
+      "maxDailyMm": 2.8
+    },
+    {
+      "year": 2011,
+      "month": 12,
+      "monthName": "December",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 29.1,
+      "rainyDays": 2,
+      "maxDailyMm": 23.1
+    },
+    {
+      "year": 2012,
+      "month": 1,
+      "monthName": "January",
+      "season": "Winter (JF)",
+      "rainfallMm": 97.6,
+      "rainyDays": 7,
+      "maxDailyMm": 27.6
+    },
+    {
+      "year": 2012,
+      "month": 2,
+      "monthName": "February",
+      "season": "Winter (JF)",
+      "rainfallMm": 95.3,
+      "rainyDays": 7,
+      "maxDailyMm": 27
+    },
+    {
+      "year": 2012,
+      "month": 3,
+      "monthName": "March",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 55,
+      "rainyDays": 2,
+      "maxDailyMm": 43.4
+    },
+    {
+      "year": 2012,
+      "month": 4,
+      "monthName": "April",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 36.4,
+      "rainyDays": 8,
+      "maxDailyMm": 7.1
+    },
+    {
+      "year": 2012,
+      "month": 5,
+      "monthName": "May",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 8.1,
+      "rainyDays": 0,
+      "maxDailyMm": 1.8
+    },
+    {
+      "year": 2012,
+      "month": 6,
+      "monthName": "June",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 11.9,
+      "rainyDays": 2,
+      "maxDailyMm": 4.8
+    },
+    {
+      "year": 2012,
+      "month": 7,
+      "monthName": "July",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 172,
+      "rainyDays": 19,
+      "maxDailyMm": 36.2
+    },
+    {
+      "year": 2012,
+      "month": 8,
+      "monthName": "August",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 182.9,
+      "rainyDays": 19,
+      "maxDailyMm": 22.5
+    },
+    {
+      "year": 2012,
+      "month": 9,
+      "monthName": "September",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 287.4,
+      "rainyDays": 12,
+      "maxDailyMm": 143.4
+    },
+    {
+      "year": 2012,
+      "month": 10,
+      "monthName": "October",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 9.1,
+      "rainyDays": 1,
+      "maxDailyMm": 4.6
+    },
+    {
+      "year": 2012,
+      "month": 11,
+      "monthName": "November",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 6.3,
+      "rainyDays": 1,
+      "maxDailyMm": 5.9
+    },
+    {
+      "year": 2012,
+      "month": 12,
+      "monthName": "December",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 102.5,
+      "rainyDays": 4,
+      "maxDailyMm": 29.5
+    },
+    {
+      "year": 2013,
+      "month": 1,
+      "monthName": "January",
+      "season": "Winter (JF)",
+      "rainfallMm": 38.2,
+      "rainyDays": 3,
+      "maxDailyMm": 25.2
+    },
+    {
+      "year": 2013,
+      "month": 2,
+      "monthName": "February",
+      "season": "Winter (JF)",
+      "rainfallMm": 238.3,
+      "rainyDays": 9,
+      "maxDailyMm": 57.3
+    },
+    {
+      "year": 2013,
+      "month": 3,
+      "monthName": "March",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 71,
+      "rainyDays": 3,
+      "maxDailyMm": 43.8
+    },
+    {
+      "year": 2013,
+      "month": 4,
+      "monthName": "April",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 14.2,
+      "rainyDays": 2,
+      "maxDailyMm": 2.8
+    },
+    {
+      "year": 2013,
+      "month": 5,
+      "monthName": "May",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 23,
+      "rainyDays": 2,
+      "maxDailyMm": 8.9
+    },
+    {
+      "year": 2013,
+      "month": 6,
+      "monthName": "June",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 305.3,
+      "rainyDays": 9,
+      "maxDailyMm": 132.5
+    },
+    {
+      "year": 2013,
+      "month": 7,
+      "monthName": "July",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 277.6,
+      "rainyDays": 17,
+      "maxDailyMm": 70.7
+    },
+    {
+      "year": 2013,
+      "month": 8,
+      "monthName": "August",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 412.4,
+      "rainyDays": 18,
+      "maxDailyMm": 142.9
+    },
+    {
+      "year": 2013,
+      "month": 9,
+      "monthName": "September",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 63.5,
+      "rainyDays": 7,
+      "maxDailyMm": 15
+    },
+    {
+      "year": 2013,
+      "month": 10,
+      "monthName": "October",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 29.3,
+      "rainyDays": 4,
+      "maxDailyMm": 8.8
+    },
+    {
+      "year": 2013,
+      "month": 11,
+      "monthName": "November",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 13.8,
+      "rainyDays": 1,
+      "maxDailyMm": 11.2
+    },
+    {
+      "year": 2013,
+      "month": 12,
+      "monthName": "December",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 39.3,
+      "rainyDays": 3,
+      "maxDailyMm": 17.4
+    },
+    {
+      "year": 2014,
+      "month": 1,
+      "monthName": "January",
+      "season": "Winter (JF)",
+      "rainfallMm": 55,
+      "rainyDays": 2,
+      "maxDailyMm": 46.2
+    },
+    {
+      "year": 2014,
+      "month": 2,
+      "monthName": "February",
+      "season": "Winter (JF)",
+      "rainfallMm": 66.2,
+      "rainyDays": 7,
+      "maxDailyMm": 19.1
+    },
+    {
+      "year": 2014,
+      "month": 3,
+      "monthName": "March",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 177.2,
+      "rainyDays": 9,
+      "maxDailyMm": 63.5
+    },
+    {
+      "year": 2014,
+      "month": 4,
+      "monthName": "April",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 51,
+      "rainyDays": 5,
+      "maxDailyMm": 14.3
+    },
+    {
+      "year": 2014,
+      "month": 5,
+      "monthName": "May",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 75.7,
+      "rainyDays": 2,
+      "maxDailyMm": 46.5
+    },
+    {
+      "year": 2014,
+      "month": 6,
+      "monthName": "June",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 38.4,
+      "rainyDays": 4,
+      "maxDailyMm": 13.6
+    },
+    {
+      "year": 2014,
+      "month": 7,
+      "monthName": "July",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 283.2,
+      "rainyDays": 13,
+      "maxDailyMm": 73.9
+    },
+    {
+      "year": 2014,
+      "month": 8,
+      "monthName": "August",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 146.6,
+      "rainyDays": 10,
+      "maxDailyMm": 62.4
+    },
+    {
+      "year": 2014,
+      "month": 9,
+      "monthName": "September",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 354.3,
+      "rainyDays": 7,
+      "maxDailyMm": 118.1
+    },
+    {
+      "year": 2014,
+      "month": 10,
+      "monthName": "October",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 19.9,
+      "rainyDays": 2,
+      "maxDailyMm": 8.4
+    },
+    {
+      "year": 2014,
+      "month": 11,
+      "monthName": "November",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 17.4,
+      "rainyDays": 2,
+      "maxDailyMm": 9.2
+    },
+    {
+      "year": 2014,
+      "month": 12,
+      "monthName": "December",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 12.5,
+      "rainyDays": 2,
+      "maxDailyMm": 9.4
+    },
+    {
+      "year": 2015,
+      "month": 1,
+      "monthName": "January",
+      "season": "Winter (JF)",
+      "rainfallMm": 30,
+      "rainyDays": 2,
+      "maxDailyMm": 11.4
+    },
+    {
+      "year": 2015,
+      "month": 2,
+      "monthName": "February",
+      "season": "Winter (JF)",
+      "rainfallMm": 165.2,
+      "rainyDays": 10,
+      "maxDailyMm": 66.9
+    },
+    {
+      "year": 2015,
+      "month": 3,
+      "monthName": "March",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 302.9,
+      "rainyDays": 12,
+      "maxDailyMm": 69.7
+    },
+    {
+      "year": 2015,
+      "month": 4,
+      "monthName": "April",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 87.7,
+      "rainyDays": 9,
+      "maxDailyMm": 27.9
+    },
+    {
+      "year": 2015,
+      "month": 5,
+      "monthName": "May",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 27.5,
+      "rainyDays": 3,
+      "maxDailyMm": 12.7
+    },
+    {
+      "year": 2015,
+      "month": 6,
+      "monthName": "June",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 70.2,
+      "rainyDays": 8,
+      "maxDailyMm": 20.1
+    },
+    {
+      "year": 2015,
+      "month": 7,
+      "monthName": "July",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 298,
+      "rainyDays": 21,
+      "maxDailyMm": 44
+    },
+    {
+      "year": 2015,
+      "month": 8,
+      "monthName": "August",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 137,
+      "rainyDays": 16,
+      "maxDailyMm": 27.7
+    },
+    {
+      "year": 2015,
+      "month": 9,
+      "monthName": "September",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 152.4,
+      "rainyDays": 2,
+      "maxDailyMm": 139.5
+    },
+    {
+      "year": 2015,
+      "month": 10,
+      "monthName": "October",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 67.7,
+      "rainyDays": 6,
+      "maxDailyMm": 21.4
+    },
+    {
+      "year": 2015,
+      "month": 11,
+      "monthName": "November",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 15.3,
+      "rainyDays": 1,
+      "maxDailyMm": 8.7
+    },
+    {
+      "year": 2015,
+      "month": 12,
+      "monthName": "December",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 65.7,
+      "rainyDays": 3,
+      "maxDailyMm": 30.8
+    },
+    {
+      "year": 2016,
+      "month": 1,
+      "monthName": "January",
+      "season": "Winter (JF)",
+      "rainfallMm": 22.8,
+      "rainyDays": 2,
+      "maxDailyMm": 9.5
+    },
+    {
+      "year": 2016,
+      "month": 2,
+      "monthName": "February",
+      "season": "Winter (JF)",
+      "rainfallMm": 60.1,
+      "rainyDays": 4,
+      "maxDailyMm": 27.6
+    },
+    {
+      "year": 2016,
+      "month": 3,
+      "monthName": "March",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 202,
+      "rainyDays": 11,
+      "maxDailyMm": 52.3
+    },
+    {
+      "year": 2016,
+      "month": 4,
+      "monthName": "April",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 25.8,
+      "rainyDays": 2,
+      "maxDailyMm": 13.6
+    },
+    {
+      "year": 2016,
+      "month": 5,
+      "monthName": "May",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 15.7,
+      "rainyDays": 2,
+      "maxDailyMm": 3.7
+    },
+    {
+      "year": 2016,
+      "month": 6,
+      "monthName": "June",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 64.9,
+      "rainyDays": 8,
+      "maxDailyMm": 23
+    },
+    {
+      "year": 2016,
+      "month": 7,
+      "monthName": "July",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 210,
+      "rainyDays": 22,
+      "maxDailyMm": 35.9
+    },
+    {
+      "year": 2016,
+      "month": 8,
+      "monthName": "August",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 183.4,
+      "rainyDays": 16,
+      "maxDailyMm": 49.6
+    },
+    {
+      "year": 2016,
+      "month": 9,
+      "monthName": "September",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 56.3,
+      "rainyDays": 6,
+      "maxDailyMm": 15.7
+    },
+    {
+      "year": 2016,
+      "month": 10,
+      "monthName": "October",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 3.9,
+      "rainyDays": 0,
+      "maxDailyMm": 1.8
+    },
+    {
+      "year": 2016,
+      "month": 11,
+      "monthName": "November",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 0.5,
+      "rainyDays": 0,
+      "maxDailyMm": 0.3
+    },
+    {
+      "year": 2016,
+      "month": 12,
+      "monthName": "December",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 14.6,
+      "rainyDays": 2,
+      "maxDailyMm": 9.2
+    },
+    {
+      "year": 2017,
+      "month": 1,
+      "monthName": "January",
+      "season": "Winter (JF)",
+      "rainfallMm": 145.5,
+      "rainyDays": 8,
+      "maxDailyMm": 61.3
+    },
+    {
+      "year": 2017,
+      "month": 2,
+      "monthName": "February",
+      "season": "Winter (JF)",
+      "rainfallMm": 70,
+      "rainyDays": 5,
+      "maxDailyMm": 31.7
+    },
+    {
+      "year": 2017,
+      "month": 3,
+      "monthName": "March",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 62.9,
+      "rainyDays": 6,
+      "maxDailyMm": 26.3
+    },
+    {
+      "year": 2017,
+      "month": 4,
+      "monthName": "April",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 131.2,
+      "rainyDays": 4,
+      "maxDailyMm": 80.4
+    },
+    {
+      "year": 2017,
+      "month": 5,
+      "monthName": "May",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 21.3,
+      "rainyDays": 1,
+      "maxDailyMm": 5.7
+    },
+    {
+      "year": 2017,
+      "month": 6,
+      "monthName": "June",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 95.4,
+      "rainyDays": 8,
+      "maxDailyMm": 21.3
+    },
+    {
+      "year": 2017,
+      "month": 7,
+      "monthName": "July",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 188.9,
+      "rainyDays": 16,
+      "maxDailyMm": 42.9
+    },
+    {
+      "year": 2017,
+      "month": 8,
+      "monthName": "August",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 237.7,
+      "rainyDays": 21,
+      "maxDailyMm": 66.8
+    },
+    {
+      "year": 2017,
+      "month": 9,
+      "monthName": "September",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 35,
+      "rainyDays": 7,
+      "maxDailyMm": 10.5
+    },
+    {
+      "year": 2017,
+      "month": 10,
+      "monthName": "October",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 1.2,
+      "rainyDays": 0,
+      "maxDailyMm": 1.1
+    },
+    {
+      "year": 2017,
+      "month": 11,
+      "monthName": "November",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 20.1,
+      "rainyDays": 2,
+      "maxDailyMm": 10.9
+    },
+    {
+      "year": 2017,
+      "month": 12,
+      "monthName": "December",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 66,
+      "rainyDays": 2,
+      "maxDailyMm": 37.3
+    },
+    {
+      "year": 2018,
+      "month": 1,
+      "monthName": "January",
+      "season": "Winter (JF)",
+      "rainfallMm": 7.6,
+      "rainyDays": 1,
+      "maxDailyMm": 6.9
+    },
+    {
+      "year": 2018,
+      "month": 2,
+      "monthName": "February",
+      "season": "Winter (JF)",
+      "rainfallMm": 50.1,
+      "rainyDays": 2,
+      "maxDailyMm": 37.1
+    },
+    {
+      "year": 2018,
+      "month": 3,
+      "monthName": "March",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 26.9,
+      "rainyDays": 4,
+      "maxDailyMm": 11.3
+    },
+    {
+      "year": 2018,
+      "month": 4,
+      "monthName": "April",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 49.4,
+      "rainyDays": 7,
+      "maxDailyMm": 13.6
+    },
+    {
+      "year": 2018,
+      "month": 5,
+      "monthName": "May",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 36.6,
+      "rainyDays": 5,
+      "maxDailyMm": 9.5
+    },
+    {
+      "year": 2018,
+      "month": 6,
+      "monthName": "June",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 114.7,
+      "rainyDays": 6,
+      "maxDailyMm": 47.1
+    },
+    {
+      "year": 2018,
+      "month": 7,
+      "monthName": "July",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 277,
+      "rainyDays": 22,
+      "maxDailyMm": 34.4
+    },
+    {
+      "year": 2018,
+      "month": 8,
+      "monthName": "August",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 283.8,
+      "rainyDays": 20,
+      "maxDailyMm": 69.1
+    },
+    {
+      "year": 2018,
+      "month": 9,
+      "monthName": "September",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 101.7,
+      "rainyDays": 10,
+      "maxDailyMm": 32.8
+    },
+    {
+      "year": 2018,
+      "month": 10,
+      "monthName": "October",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 1.4,
+      "rainyDays": 0,
+      "maxDailyMm": 0.9
+    },
+    {
+      "year": 2018,
+      "month": 11,
+      "monthName": "November",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 25.7,
+      "rainyDays": 2,
+      "maxDailyMm": 14.7
+    },
+    {
+      "year": 2018,
+      "month": 12,
+      "monthName": "December",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 26.9,
+      "rainyDays": 2,
+      "maxDailyMm": 16.9
+    },
+    {
+      "year": 2019,
+      "month": 1,
+      "monthName": "January",
+      "season": "Winter (JF)",
+      "rainfallMm": 113.4,
+      "rainyDays": 8,
+      "maxDailyMm": 33.3
+    },
+    {
+      "year": 2019,
+      "month": 2,
+      "monthName": "February",
+      "season": "Winter (JF)",
+      "rainfallMm": 177.5,
+      "rainyDays": 9,
+      "maxDailyMm": 50.9
+    },
+    {
+      "year": 2019,
+      "month": 3,
+      "monthName": "March",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 50.1,
+      "rainyDays": 4,
+      "maxDailyMm": 16.7
+    },
+    {
+      "year": 2019,
+      "month": 4,
+      "monthName": "April",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 21.2,
+      "rainyDays": 1,
+      "maxDailyMm": 17.7
+    },
+    {
+      "year": 2019,
+      "month": 5,
+      "monthName": "May",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 17.4,
+      "rainyDays": 2,
+      "maxDailyMm": 8.4
+    },
+    {
+      "year": 2019,
+      "month": 6,
+      "monthName": "June",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 7.4,
+      "rainyDays": 1,
+      "maxDailyMm": 4.2
+    },
+    {
+      "year": 2019,
+      "month": 7,
+      "monthName": "July",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 282.4,
+      "rainyDays": 20,
+      "maxDailyMm": 52.9
+    },
+    {
+      "year": 2019,
+      "month": 8,
+      "monthName": "August",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 253.2,
+      "rainyDays": 16,
+      "maxDailyMm": 48.7
+    },
+    {
+      "year": 2019,
+      "month": 9,
+      "monthName": "September",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 110.9,
+      "rainyDays": 15,
+      "maxDailyMm": 17.3
+    },
+    {
+      "year": 2019,
+      "month": 10,
+      "monthName": "October",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 20.4,
+      "rainyDays": 2,
+      "maxDailyMm": 13.1
+    },
+    {
+      "year": 2019,
+      "month": 11,
+      "monthName": "November",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 142.9,
+      "rainyDays": 6,
+      "maxDailyMm": 50.2
+    },
+    {
+      "year": 2019,
+      "month": 12,
+      "monthName": "December",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 59.2,
+      "rainyDays": 3,
+      "maxDailyMm": 37.1
+    },
+    {
+      "year": 2020,
+      "month": 1,
+      "monthName": "January",
+      "season": "Winter (JF)",
+      "rainfallMm": 119.8,
+      "rainyDays": 7,
+      "maxDailyMm": 38.9
+    },
+    {
+      "year": 2020,
+      "month": 2,
+      "monthName": "February",
+      "season": "Winter (JF)",
+      "rainfallMm": 21.5,
+      "rainyDays": 2,
+      "maxDailyMm": 14.3
+    },
+    {
+      "year": 2020,
+      "month": 3,
+      "monthName": "March",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 189.9,
+      "rainyDays": 12,
+      "maxDailyMm": 38
+    },
+    {
+      "year": 2020,
+      "month": 4,
+      "monthName": "April",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 37.1,
+      "rainyDays": 3,
+      "maxDailyMm": 16.4
+    },
+    {
+      "year": 2020,
+      "month": 5,
+      "monthName": "May",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 44.7,
+      "rainyDays": 5,
+      "maxDailyMm": 18
+    },
+    {
+      "year": 2020,
+      "month": 6,
+      "monthName": "June",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 46.4,
+      "rainyDays": 3,
+      "maxDailyMm": 27.1
+    },
+    {
+      "year": 2020,
+      "month": 7,
+      "monthName": "July",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 158.7,
+      "rainyDays": 15,
+      "maxDailyMm": 42
+    },
+    {
+      "year": 2020,
+      "month": 8,
+      "monthName": "August",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 369.6,
+      "rainyDays": 21,
+      "maxDailyMm": 60.7
+    },
+    {
+      "year": 2020,
+      "month": 9,
+      "monthName": "September",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 20.4,
+      "rainyDays": 3,
+      "maxDailyMm": 7.3
+    },
+    {
+      "year": 2020,
+      "month": 10,
+      "monthName": "October",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 0,
+      "rainyDays": 0,
+      "maxDailyMm": 0
+    },
+    {
+      "year": 2020,
+      "month": 11,
+      "monthName": "November",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 25.9,
+      "rainyDays": 2,
+      "maxDailyMm": 16.3
+    },
+    {
+      "year": 2020,
+      "month": 12,
+      "monthName": "December",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 37.9,
+      "rainyDays": 3,
+      "maxDailyMm": 24.5
+    },
+    {
+      "year": 2021,
+      "month": 1,
+      "monthName": "January",
+      "season": "Winter (JF)",
+      "rainfallMm": 97.1,
+      "rainyDays": 5,
+      "maxDailyMm": 37.5
+    },
+    {
+      "year": 2021,
+      "month": 2,
+      "monthName": "February",
+      "season": "Winter (JF)",
+      "rainfallMm": 26.1,
+      "rainyDays": 1,
+      "maxDailyMm": 21.5
+    },
+    {
+      "year": 2021,
+      "month": 3,
+      "monthName": "March",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 31.3,
+      "rainyDays": 4,
+      "maxDailyMm": 14.6
+    },
+    {
+      "year": 2021,
+      "month": 4,
+      "monthName": "April",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 37.9,
+      "rainyDays": 4,
+      "maxDailyMm": 12.3
+    },
+    {
+      "year": 2021,
+      "month": 5,
+      "monthName": "May",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 23.9,
+      "rainyDays": 3,
+      "maxDailyMm": 8.3
+    },
+    {
+      "year": 2021,
+      "month": 6,
+      "monthName": "June",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 30.6,
+      "rainyDays": 1,
+      "maxDailyMm": 20.2
+    },
+    {
+      "year": 2021,
+      "month": 7,
+      "monthName": "July",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 355.5,
+      "rainyDays": 10,
+      "maxDailyMm": 70.4
+    },
+    {
+      "year": 2021,
+      "month": 8,
+      "monthName": "August",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 107.6,
+      "rainyDays": 13,
+      "maxDailyMm": 11.4
+    },
+    {
+      "year": 2021,
+      "month": 9,
+      "monthName": "September",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 120.7,
+      "rainyDays": 13,
+      "maxDailyMm": 18.1
+    },
+    {
+      "year": 2021,
+      "month": 10,
+      "monthName": "October",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 162.6,
+      "rainyDays": 8,
+      "maxDailyMm": 81.1
+    },
+    {
+      "year": 2021,
+      "month": 11,
+      "monthName": "November",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 1.5,
+      "rainyDays": 0,
+      "maxDailyMm": 1.5
+    },
+    {
+      "year": 2021,
+      "month": 12,
+      "monthName": "December",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 7.6,
+      "rainyDays": 1,
+      "maxDailyMm": 5.7
+    },
+    {
+      "year": 2022,
+      "month": 1,
+      "monthName": "January",
+      "season": "Winter (JF)",
+      "rainfallMm": 221.7,
+      "rainyDays": 10,
+      "maxDailyMm": 60.7
+    },
+    {
+      "year": 2022,
+      "month": 2,
+      "monthName": "February",
+      "season": "Winter (JF)",
+      "rainfallMm": 100.8,
+      "rainyDays": 7,
+      "maxDailyMm": 50.2
+    },
+    {
+      "year": 2022,
+      "month": 3,
+      "monthName": "March",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 9.1,
+      "rainyDays": 1,
+      "maxDailyMm": 8.4
+    },
+    {
+      "year": 2022,
+      "month": 4,
+      "monthName": "April",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 0.5,
+      "rainyDays": 0,
+      "maxDailyMm": 0.3
+    },
+    {
+      "year": 2022,
+      "month": 5,
+      "monthName": "May",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 10.3,
+      "rainyDays": 1,
+      "maxDailyMm": 6.3
+    },
+    {
+      "year": 2022,
+      "month": 6,
+      "monthName": "June",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 160.8,
+      "rainyDays": 4,
+      "maxDailyMm": 114.2
+    },
+    {
+      "year": 2022,
+      "month": 7,
+      "monthName": "July",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 406.6,
+      "rainyDays": 19,
+      "maxDailyMm": 56.5
+    },
+    {
+      "year": 2022,
+      "month": 8,
+      "monthName": "August",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 174.4,
+      "rainyDays": 16,
+      "maxDailyMm": 30.6
+    },
+    {
+      "year": 2022,
+      "month": 9,
+      "monthName": "September",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 132.1,
+      "rainyDays": 11,
+      "maxDailyMm": 29.2
+    },
+    {
+      "year": 2022,
+      "month": 10,
+      "monthName": "October",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 10.4,
+      "rainyDays": 2,
+      "maxDailyMm": 7
+    },
+    {
+      "year": 2022,
+      "month": 11,
+      "monthName": "November",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 54.3,
+      "rainyDays": 4,
+      "maxDailyMm": 21.9
+    },
+    {
+      "year": 2022,
+      "month": 12,
+      "monthName": "December",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 7.4,
+      "rainyDays": 1,
+      "maxDailyMm": 4.5
+    },
+    {
+      "year": 2023,
+      "month": 1,
+      "monthName": "January",
+      "season": "Winter (JF)",
+      "rainfallMm": 84.2,
+      "rainyDays": 6,
+      "maxDailyMm": 32
+    },
+    {
+      "year": 2023,
+      "month": 2,
+      "monthName": "February",
+      "season": "Winter (JF)",
+      "rainfallMm": 27.7,
+      "rainyDays": 4,
+      "maxDailyMm": 6.8
+    },
+    {
+      "year": 2023,
+      "month": 3,
+      "monthName": "March",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 82.6,
+      "rainyDays": 6,
+      "maxDailyMm": 39.6
+    },
+    {
+      "year": 2023,
+      "month": 4,
+      "monthName": "April",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 48.3,
+      "rainyDays": 5,
+      "maxDailyMm": 24
+    },
+    {
+      "year": 2023,
+      "month": 5,
+      "monthName": "May",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 67,
+      "rainyDays": 5,
+      "maxDailyMm": 23
+    },
+    {
+      "year": 2023,
+      "month": 6,
+      "monthName": "June",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 114,
+      "rainyDays": 9,
+      "maxDailyMm": 33.5
+    },
+    {
+      "year": 2023,
+      "month": 7,
+      "monthName": "July",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 369.2,
+      "rainyDays": 19,
+      "maxDailyMm": 62
+    },
+    {
+      "year": 2023,
+      "month": 8,
+      "monthName": "August",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 237.8,
+      "rainyDays": 16,
+      "maxDailyMm": 54.3
+    },
+    {
+      "year": 2023,
+      "month": 9,
+      "monthName": "September",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 61.4,
+      "rainyDays": 9,
+      "maxDailyMm": 13.2
+    },
+    {
+      "year": 2023,
+      "month": 10,
+      "monthName": "October",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 32.2,
+      "rainyDays": 3,
+      "maxDailyMm": 18.3
+    },
+    {
+      "year": 2023,
+      "month": 11,
+      "monthName": "November",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 30.2,
+      "rainyDays": 2,
+      "maxDailyMm": 18.6
+    },
+    {
+      "year": 2023,
+      "month": 12,
+      "monthName": "December",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 2.2,
+      "rainyDays": 0,
+      "maxDailyMm": 1.3
+    },
+    {
+      "year": 2024,
+      "month": 1,
+      "monthName": "January",
+      "season": "Winter (JF)",
+      "rainfallMm": 13.1,
+      "rainyDays": 2,
+      "maxDailyMm": 9.6
+    },
+    {
+      "year": 2024,
+      "month": 2,
+      "monthName": "February",
+      "season": "Winter (JF)",
+      "rainfallMm": 71,
+      "rainyDays": 3,
+      "maxDailyMm": 26
+    },
+    {
+      "year": 2024,
+      "month": 3,
+      "monthName": "March",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 142.6,
+      "rainyDays": 5,
+      "maxDailyMm": 102.2
+    },
+    {
+      "year": 2024,
+      "month": 4,
+      "monthName": "April",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 73.3,
+      "rainyDays": 6,
+      "maxDailyMm": 25.8
+    },
+    {
+      "year": 2024,
+      "month": 5,
+      "monthName": "May",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 7.5,
+      "rainyDays": 1,
+      "maxDailyMm": 7.2
+    },
+    {
+      "year": 2024,
+      "month": 6,
+      "monthName": "June",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 30.2,
+      "rainyDays": 3,
+      "maxDailyMm": 12
+    },
+    {
+      "year": 2024,
+      "month": 7,
+      "monthName": "July",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 257,
+      "rainyDays": 24,
+      "maxDailyMm": 36.9
+    },
+    {
+      "year": 2024,
+      "month": 8,
+      "monthName": "August",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 385.3,
+      "rainyDays": 20,
+      "maxDailyMm": 61.4
+    },
+    {
+      "year": 2024,
+      "month": 9,
+      "monthName": "September",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 111,
+      "rainyDays": 12,
+      "maxDailyMm": 43.6
+    },
+    {
+      "year": 2024,
+      "month": 10,
+      "monthName": "October",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 0,
+      "rainyDays": 0,
+      "maxDailyMm": 0
+    },
+    {
+      "year": 2024,
+      "month": 11,
+      "monthName": "November",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 11.2,
+      "rainyDays": 1,
+      "maxDailyMm": 9.3
+    },
+    {
+      "year": 2024,
+      "month": 12,
+      "monthName": "December",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 3.9,
+      "rainyDays": 1,
+      "maxDailyMm": 3.1
+    },
+    {
+      "year": 2025,
+      "month": 1,
+      "monthName": "January",
+      "season": "Winter (JF)",
+      "rainfallMm": 28,
+      "rainyDays": 2,
+      "maxDailyMm": 23
+    },
+    {
+      "year": 2025,
+      "month": 2,
+      "monthName": "February",
+      "season": "Winter (JF)",
+      "rainfallMm": 150,
+      "rainyDays": 4,
+      "maxDailyMm": 53.6
+    },
+    {
+      "year": 2025,
+      "month": 3,
+      "monthName": "March",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 30.1,
+      "rainyDays": 3,
+      "maxDailyMm": 13
+    },
+    {
+      "year": 2025,
+      "month": 4,
+      "monthName": "April",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 17.9,
+      "rainyDays": 2,
+      "maxDailyMm": 8.7
+    },
+    {
+      "year": 2025,
+      "month": 5,
+      "monthName": "May",
+      "season": "Pre-Monsoon (MAM)",
+      "rainfallMm": 37.4,
+      "rainyDays": 5,
+      "maxDailyMm": 13.7
+    },
+    {
+      "year": 2025,
+      "month": 6,
+      "monthName": "June",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 79.7,
+      "rainyDays": 8,
+      "maxDailyMm": 23.1
+    },
+    {
+      "year": 2025,
+      "month": 7,
+      "monthName": "July",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 315.7,
+      "rainyDays": 18,
+      "maxDailyMm": 44.9
+    },
+    {
+      "year": 2025,
+      "month": 8,
+      "monthName": "August",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 492.2,
+      "rainyDays": 18,
+      "maxDailyMm": 184.7
+    },
+    {
+      "year": 2025,
+      "month": 9,
+      "monthName": "September",
+      "season": "Monsoon (JJAS)",
+      "rainfallMm": 105.6,
+      "rainyDays": 7,
+      "maxDailyMm": 29.8
+    },
+    {
+      "year": 2025,
+      "month": 10,
+      "monthName": "October",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 50.4,
+      "rainyDays": 4,
+      "maxDailyMm": 27.5
+    },
+    {
+      "year": 2025,
+      "month": 11,
+      "monthName": "November",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 3.5,
+      "rainyDays": 1,
+      "maxDailyMm": 3.5
+    },
+    {
+      "year": 2025,
+      "month": 12,
+      "monthName": "December",
+      "season": "Post-Monsoon (OND)",
+      "rainfallMm": 7.3,
+      "rainyDays": 1,
+      "maxDailyMm": 6.5
+    }
+  ]
+}

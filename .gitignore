@@ -1,0 +1,13 @@
+# LaTeX build artifacts
+*.aux
+*.lof
+*.log
+*.lot
+*.out
+*.synctex.gz
+*.toc
+
+# Node / OS / Editor
+node_modules/
+.DS_Store
+Thumbs.db
