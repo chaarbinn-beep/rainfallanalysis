@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Jammu Rainfall Analytics — UFDDPC102: Mathematics Without Phobia</title>
+  <title>Jammu Rainfall Analytics — Mathematical Analysis & Decision Support</title>
   <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
@@ -20,22 +20,21 @@
   <nav class="nav-tabs">
     <div class="nav-tabs-inner">
       <button class="tab-btn active" data-tab="tab-math-core">1. Math Formulas &amp; Polya Method</button>
-      <button class="tab-btn" data-tab="tab-logic-venn">2. Logic, Venn &amp; Switching Circuits</button>
-      <button class="tab-btn" data-tab="tab-scheduling-tsp">3. Scheduling &amp; Path Finding (TSP)</button>
-      <button class="tab-btn" data-tab="tab-bases-rsa">4. Bases, Modular Math &amp; RSA</button>
-      <button class="tab-btn" data-tab="tab-trends-explore">5. Trends, "What Changed?" &amp; Explorer</button>
-      <button class="tab-btn" data-tab="tab-checker-bib">6. Observation Checker, CSV &amp; Bibliography</button>
+      <button class="tab-btn" data-tab="tab-trends-venn">2. Trends, Anomalies &amp; Set Overlap</button>
+      <button class="tab-btn" data-tab="tab-explorer-schedule">3. Explorer &amp; Water Schedule</button>
+      <button class="tab-btn" data-tab="tab-compare">4. "What Changed?" Comparison</button>
+      <button class="tab-btn" data-tab="tab-checker-bib">5. Observation Checker, CSV &amp; Bibliography</button>
     </div>
   </nav>
 
   <main class="container">
-    <!-- TAB 1: MATH FORMULAS & POLYA METHOD (UNIT 1 + CORE DERIVATIONS) -->
+    <!-- TAB 1: MATH FORMULAS & POLYA METHOD -->
     <section id="tab-math-core" class="tab-panel active">
       <div id="overview-kpis" class="grid-kpis"></div>
 
       <div class="card">
         <div class="card-header">
-          <h2 class="card-title">Polya's Four-Step Problem-Solving Framework (UFDDPC102 Unit 1)</h2>
+          <h2 class="card-title">Polya's Four-Step Problem-Solving Framework</h2>
           <span class="card-subtitle">Applied directly to Jammu's rainfall variability problem (1981–2025)</span>
         </div>
         <div class="polya-grid">
@@ -45,7 +44,7 @@
           </div>
           <div class="polya-step">
             <h4>Step 2: Devise a Plan</h4>
-            <p>Combine descriptive dispersion (SD, CV, PCI), trend equations (OLS &amp; Mann–Kendall), set/logic classification (Venn &amp; switching circuits), scheduling matrices, and modular/RSA verification.</p>
+            <p>Combine descriptive dispersion (SD, CV, PCI), trend equations (OLS &amp; Mann–Kendall), IMD anomaly classification, rainfall set-overlap analysis (Venn), and seasonal water scheduling.</p>
           </div>
           <div class="polya-step">
             <h4>Step 3: Carry Out the Plan</h4>
@@ -53,7 +52,7 @@
           </div>
           <div class="polya-step">
             <h4>Step 4: Look Back &amp; Check</h4>
-            <p>Cross-check outputs against exact textbook test cases (<code>tests/verify_math.mjs</code>), verify De Morgan's Law and RSA round-trip identities, and spot-check CSV totals in Excel.</p>
+            <p>Cross-check outputs against exact textbook test cases (<code>tests/verify_math.mjs</code>), verify Venn set sums, and spot-check CSV totals in Excel.</p>
           </div>
         </div>
       </div>
@@ -78,8 +77,8 @@
       <div class="two-col">
         <div class="card">
           <div class="card-header">
-            <h2 class="card-title">Art of Estimation &amp; Error Analysis (UFDDPC102 Unit 1)</h2>
-            <span class="card-subtitle">Approximations vs. exact mathematical totals</span>
+            <h2 class="card-title">Art of Estimation &amp; Error Analysis</h2>
+            <span class="card-subtitle">Quick hydrological approximations vs. exact mathematical totals</span>
           </div>
           <div id="estimation-panel"></div>
         </div>
@@ -87,207 +86,15 @@
         <div class="card">
           <div class="card-header">
             <h2 class="card-title">Inductive vs. Deductive Reasoning</h2>
-            <span class="card-subtitle">How mathematical conclusions are justified from data</span>
+            <span class="card-subtitle">How mathematical rainfall conclusions are justified from data</span>
           </div>
           <div id="reasoning-panel"></div>
         </div>
       </div>
     </section>
 
-    <!-- TAB 2: LOGIC, VENN DIAGRAMS & SWITCHING CIRCUITS (UNIT 2) -->
-    <section id="tab-logic-venn" class="tab-panel">
-      <div class="two-col">
-        <div class="card">
-          <div class="card-header">
-            <h2 class="card-title">Set Theory &amp; 3-Set Venn Diagram (45 Years)</h2>
-            <span class="card-subtitle">Hover over any region to see the exact years</span>
-          </div>
-          <div id="venn-svg-container"></div>
-          <div id="venn-definitions" style="margin-top:12px;"></div>
-        </div>
-
-        <div class="card">
-          <div class="card-header">
-            <h2 class="card-title">De Morgan's Law &amp; Syllogistic Proofs</h2>
-            <span class="card-subtitle">Verified directly on Jammu's 1981–2025 rainfall sets</span>
-          </div>
-          <div id="venn-proof-panel"></div>
-        </div>
-      </div>
-
-      <div class="card">
-        <div class="card-header">
-          <h2 class="card-title">Boolean Switching Circuit for Rainfall Decision Rules (UFDDPC102 Unit 2)</h2>
-          <span class="card-subtitle">Switches open (0) or close (1) dynamically for the selected year</span>
-        </div>
-        <div class="controls-row">
-          <div class="control-group">
-            <label for="logic-year-select">Test Switching Circuit for Year</label>
-            <select id="logic-year-select"></select>
-          </div>
-          <div id="logic-input-chips" style="display:flex;gap:8px;flex-wrap:wrap;"></div>
-        </div>
-        <div id="circuit-svg-container"></div>
-      </div>
-
-      <div class="card">
-        <div class="card-header">
-          <h2 class="card-title">Complete Boolean Truth Table (2³ = 8 States)</h2>
-          <span class="card-subtitle">Highlighted row matches the currently selected year</span>
-        </div>
-        <div style="overflow-x:auto;">
-          <table>
-            <thead>
-              <tr>
-                <th>P (Deficient ≤−20%)</th>
-                <th>Q (Excess ≥+20%)</th>
-                <th>R (Monsoon ≥65%)</th>
-                <th>S₁ = P ∧ ¬Q (Drought)</th>
-                <th>S₂ = Q ∨ (R ∧ ¬P) (Flood Watch)</th>
-                <th>S₃ = ¬P ∧ ¬Q (Normal)</th>
-                <th>Real-World Status</th>
-              </tr>
-            </thead>
-            <tbody id="truth-table-body"></tbody>
-          </table>
-        </div>
-      </div>
-    </section>
-
-    <!-- TAB 3: SCHEDULING & PATH FINDING (UNIT 3) -->
-    <section id="tab-scheduling-tsp" class="tab-panel">
-      <div class="two-col">
-        <div class="card">
-          <div class="card-header">
-            <h2 class="card-title">Crew &amp; Task Scheduling via Graph Coloring (UFDDPC102 Unit 3)</h2>
-            <span class="card-subtitle">Resolving overlapping maintenance &amp; water-operation conflicts</span>
-          </div>
-          <div id="scheduling-coloring-panel"></div>
-        </div>
-
-        <div class="card">
-          <div class="card-header">
-            <h2 class="card-title">Travelling Salesman Problem (TSP) — Jammu Gauge Tour</h2>
-            <span class="card-subtitle">Illustrative routing across 5 Jammu inspection stations</span>
-          </div>
-          <div class="controls-row">
-            <div class="control-group">
-              <label for="tsp-start-select">Start / Return Station</label>
-              <select id="tsp-start-select"></select>
-            </div>
-            <div class="control-group">
-              <label for="tsp-algo-select">Algorithm Comparison</label>
-              <select id="tsp-algo-select">
-                <option value="optimal">Exact Optimal Tour (All 24 Permutations)</option>
-                <option value="nn">Nearest-Neighbor Greedy Heuristic</option>
-              </select>
-            </div>
-          </div>
-          <div id="tsp-svg-container"></div>
-          <div id="tsp-summary-panel" style="margin-top:10px;"></div>
-        </div>
-      </div>
-
-      <div class="card">
-        <div class="card-header">
-          <h2 class="card-title">12-Month Jammu Water &amp; Drain Scheduling Matrix</h2>
-          <span class="card-subtitle">Derived mathematically from monthly mean rainfall &amp; CV (1981–2025)</span>
-        </div>
-        <div style="overflow-x:auto;">
-          <table>
-            <thead>
-              <tr>
-                <th>Month</th>
-                <th class="num">Mean (mm)</th>
-                <th class="num">CV (%)</th>
-                <th>Hydrological Phase</th>
-                <th>Drainage Schedule</th>
-                <th>Storage / Harvesting</th>
-                <th>Irrigation Schedule</th>
-              </tr>
-            </thead>
-            <tbody id="schedule-month-table"></tbody>
-          </table>
-        </div>
-      </div>
-
-      <div class="card">
-        <div class="card-header">
-          <h2 class="card-title">Symmetric Road Distance Matrix (km) for TSP Routing</h2>
-        </div>
-        <div style="overflow-x:auto;">
-          <table>
-            <thead id="tsp-matrix-head"></thead>
-            <tbody id="tsp-matrix-body"></tbody>
-          </table>
-        </div>
-      </div>
-    </section>
-
-    <!-- TAB 4: BASES, MODULAR ARITHMETIC & RSA (UNIT 4) -->
-    <section id="tab-bases-rsa" class="tab-panel">
-      <div class="two-col">
-        <div class="card">
-          <div class="card-header">
-            <h2 class="card-title">Number System Conversion (Base 2, Base 8, Base 16)</h2>
-            <span class="card-subtitle">Step-by-step division-remainder &amp; positional expansion proof</span>
-          </div>
-          <div class="controls-row">
-            <div class="control-group">
-              <label for="base-int-input">Integer Value (e.g., Year Rainfall mm)</label>
-              <input id="base-int-input" type="number" min="0" max="99999" value="1280" />
-            </div>
-            <button id="btn-convert-bases" class="btn">Convert Bases</button>
-          </div>
-          <div id="base-conversion-results"></div>
-        </div>
-
-        <div class="card">
-          <div class="card-header">
-            <h2 class="card-title">Cyclic Modular Arithmetic (mod 12) for Season Cycles</h2>
-            <span class="card-subtitle">Calendar month wrap-around formula</span>
-          </div>
-          <div class="controls-row">
-            <div class="control-group">
-              <label for="mod-start-month">Start Month</label>
-              <select id="mod-start-month"></select>
-            </div>
-            <div class="control-group">
-              <label for="mod-offset-input">Add Months (+k)</label>
-              <input id="mod-offset-input" type="number" value="4" />
-            </div>
-            <button id="btn-calc-mod" class="btn">Compute mod 12</button>
-          </div>
-          <div id="mod-month-result"></div>
-        </div>
-      </div>
-
-      <div class="card">
-        <div class="card-header">
-          <h2 class="card-title">Art of Encryption: Step-by-Step RSA Alert Security (UFDDPC102 Unit 4)</h2>
-          <span class="card-subtitle">Demonstrates prime selection, Euler's totient φ(n), modular inverse d, and C = Mᵉ mod n</span>
-        </div>
-        <div class="controls-row">
-          <div class="control-group">
-            <label for="rsa-p-input">Prime p</label>
-            <input id="rsa-p-input" type="number" value="61" min="3" />
-          </div>
-          <div class="control-group">
-            <label for="rsa-q-input">Prime q</label>
-            <input id="rsa-q-input" type="number" value="53" min="3" />
-          </div>
-          <div class="control-group">
-            <label for="rsa-m-input">Alert Code M (Integer &lt; p·q, e.g., Rainfall mm)</label>
-            <input id="rsa-m-input" type="number" value="1420" min="0" />
-          </div>
-          <button id="btn-run-rsa" class="btn">Run RSA Proof</button>
-        </div>
-        <div id="rsa-proof-panel"></div>
-      </div>
-    </section>
-
-    <!-- TAB 5: STATISTICAL TRENDS, WHAT CHANGED & EXPLORER -->
-    <section id="tab-trends-explore" class="tab-panel">
+    <!-- TAB 2: TRENDS, ANOMALIES & RAINFALL VENN SETS -->
+    <section id="tab-trends-venn" class="tab-panel">
       <div class="card">
         <div class="card-header">
           <h2 class="card-title">Core Research Questions — Computed Answers (1981–2025)</h2>
@@ -325,9 +132,32 @@
         </div>
       </div>
 
+      <div class="two-col">
+        <div class="card">
+          <div class="card-header">
+            <h2 class="card-title">3-Set Venn Overlap of Jammu Rainfall Years (1981–2025)</h2>
+            <span class="card-subtitle">Hover over any region to see the exact years</span>
+          </div>
+          <div id="venn-svg-container"></div>
+          <div id="venn-definitions" style="margin-top:12px;"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <h2 class="card-title">What the Rainfall Set Overlaps Reveal</h2>
+            <span class="card-subtitle">Comparing abnormal years, recent decades, and rainy-day counts</span>
+          </div>
+          <div id="venn-insight-panel"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: EXPLORER & RAINFALL-DRIVEN WATER SCHEDULE -->
+    <section id="tab-explorer-schedule" class="tab-panel">
       <div class="card">
         <div class="card-header">
           <h2 class="card-title">Year / Season / Month Explorer &amp; Decision Support</h2>
+          <span class="card-subtitle">Inspect exact mathematical departures and transparent water/agricultural guidance</span>
         </div>
         <div class="controls-row">
           <div class="control-group">
@@ -374,7 +204,34 @@
 
       <div class="card">
         <div class="card-header">
-          <h2 class="card-title">"What Changed?" — Period A vs. Period B Comparison</h2>
+          <h2 class="card-title">12-Month Jammu Water, Drainage &amp; Irrigation Schedule</h2>
+          <span class="card-subtitle">Derived mathematically from monthly mean rainfall &amp; CV (1981–2025)</span>
+        </div>
+        <div style="overflow-x:auto;">
+          <table>
+            <thead>
+              <tr>
+                <th>Month</th>
+                <th class="num">Mean (mm)</th>
+                <th class="num">CV (%)</th>
+                <th>Hydrological Phase</th>
+                <th>Drainage Schedule</th>
+                <th>Storage / Harvesting</th>
+                <th>Irrigation Schedule</th>
+              </tr>
+            </thead>
+            <tbody id="schedule-month-table"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 4: WHAT CHANGED? -->
+    <section id="tab-compare" class="tab-panel">
+      <div class="card">
+        <div class="card-header">
+          <h2 class="card-title">"What Changed?" — Period A vs. Period B Mathematical Investigation</h2>
+          <span class="card-subtitle">Compare any two multi-year periods across central tendency, variability, and extremes</span>
         </div>
         <div class="controls-row">
           <div class="control-group"><label for="cmp-a-start">Period A Start</label><select id="cmp-a-start"></select></div>
@@ -406,7 +263,7 @@
       </div>
     </section>
 
-    <!-- TAB 6: OBSERVATION CHECKER, CSV & BIBLIOGRAPHY -->
+    <!-- TAB 5: OBSERVATION CHECKER, CSV & BIBLIOGRAPHY -->
     <section id="tab-checker-bib" class="tab-panel">
       <div class="two-col">
         <div class="card">
@@ -461,10 +318,10 @@
             <h2 class="card-title">Verified Bibliography (Syllabus + Data Sources)</h2>
           </div>
           <ol style="font-size:0.88rem;padding-left:18px;margin-top:0;">
-            <li style="margin-bottom:7px;"><strong>Angel, A. R., Abbott, C. D., &amp; Runde, C. D. (2021)</strong> — <em>A Survey of Mathematics with Applications</em>, 11th Ed., Pearson. (UFDDPC102 Reference).</li>
-            <li style="margin-bottom:7px;"><strong>Blitzer, R. (2022)</strong> — <em>Thinking Mathematically</em>, 8th Ed., Pearson. (UFDDPC102 Reference: Logic, Sets, Number Systems, Graph Theory).</li>
-            <li style="margin-bottom:7px;"><strong>Bagai, S., Habib, A., &amp; Venkataraman, G. (2017)</strong> — <em>A Bridge to Mathematics</em>, Sage Publications India. (UFDDPC102 Reference).</li>
-            <li style="margin-bottom:7px;"><strong>Tannenbaum, P. (2021)</strong> — <em>Excursions in Modern Mathematics</em>, 10th Ed., Pearson. (UFDDPC102 Reference: Routing, Scheduling &amp; Polya).</li>
+            <li style="margin-bottom:7px;"><strong>Angel, A. R., Abbott, C. D., &amp; Runde, C. D. (2021)</strong> — <em>A Survey of Mathematics with Applications</em>, 11th Ed., Pearson.</li>
+            <li style="margin-bottom:7px;"><strong>Blitzer, R. (2022)</strong> — <em>Thinking Mathematically</em>, 8th Ed., Pearson.</li>
+            <li style="margin-bottom:7px;"><strong>Bagai, S., Habib, A., &amp; Venkataraman, G. (2017)</strong> — <em>A Bridge to Mathematics</em>, Sage Publications India.</li>
+            <li style="margin-bottom:7px;"><strong>Tannenbaum, P. (2021)</strong> — <em>Excursions in Modern Mathematics</em>, 10th Ed., Pearson.</li>
             <li style="margin-bottom:7px;"><strong>Open-Meteo Historical Weather API (ERA5 Reanalysis)</strong> — Daily precipitation (1981–2025) for Jammu (32.7266°N, 74.8570°E).</li>
             <li style="margin-bottom:7px;"><strong>India Meteorological Department (IMD)</strong> — Departure categories, seasons (JF, MAM, JJAS, OND), rainy-day rule (≥ 2.5 mm/day).</li>
             <li style="margin-bottom:7px;"><strong>Oliver, J. E. (1980)</strong> — Precipitation Concentration Index (PCI); <strong>Mann (1945), Kendall (1975), Sen (1968)</strong> — Trend tests.</li>

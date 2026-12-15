@@ -1,7 +1,7 @@
 % !TEX program = pdflatex
 % University of Jammu -- FYUGP (Design Your Degree) Semester I
 % Course: UFDDPC102 (Mathematics Without Phobia)
-% Compile with MiKTeX (pdflatex) in TeXstudio (run twice for Table of Contents & cross-references).
+% Compile with MiKTeX (pdflatex) in TeXworks or TeXstudio (run twice for Table of Contents).
 
 \documentclass[12pt,a4paper]{report}
 
@@ -57,7 +57,7 @@
   \rule{\textwidth}{1.5pt}\\[0.5cm]
   {\huge\bfseries\color{navy} Mathematical Analysis and Decision Modeling for Rainfall Variability in Jammu \par}
   \vspace{0.3cm}
-  {\large\itshape A Transdisciplinary Mathematical Investigation Using Polya's Method, Dispersion \& Trend Equations, Set Logic, Switching Circuits, Graph Scheduling, TSP Routing, and RSA Encryption (1981--2025) \par}
+  {\large\itshape A Mathematical Investigation Using Polya's Problem-Solving Method, Dispersion \& Trend Equations, Estimation Analysis, IMD Anomalies, Venn Set Overlap, and Seasonal Water Scheduling (1981--2025) \par}
   \rule{\textwidth}{1.5pt}\\[1.2cm]
 
   \begin{flushleft}
@@ -66,11 +66,11 @@
     \toprule
     \textbf{Name} & \textbf{Roll No.} & \textbf{Primary Module Ownership} \\
     \midrule
-    Rassika & \texttt{[Roll No.]} & Unit 1, Polya's Method, Dispersion, PCI \& Trend Equations \\
-    Sanvi & \texttt{[Roll No.]} & Unit 2 \& 4, Venn Diagrams, Switching Logic, IMD Anomalies \& RSA \\
-    \texttt{[Your Name]} & \texttt{[Roll No.]} & Unit 3 (TSP/Scheduling), Data Pipeline \& Automated Verification \\
-    Kesar & \texttt{[Roll No.]} & Interactive Mathematical Workbench \& SVG Visualizations \\
-    \texttt{[Member 5 Name]} & \texttt{[Roll No.]} & Base Conversions, Data Curation \& Spreadsheet Verification \\
+    Rassika & \texttt{[Roll No.]} & Polya's Method, Dispersion (SD, CV, PCI) \& Trend Equations \\
+    Sanvi & \texttt{[Roll No.]} & IMD Anomalies, Venn Set Overlap \& ``What Changed?'' Math \\
+    \texttt{[Your Name]} & \texttt{[Roll No.]} & Data Pipeline, Scheduling Model \& Automated Verification \\
+    Kesar & \texttt{[Roll No.]} & Interactive Mathematical Dashboard \& SVG Visualizations \\
+    \texttt{[Member 5 Name]} & \texttt{[Roll No.]} & Data Curation, Observation Checker \& Excel Verification \\
     \texttt{[Member 6 Name]} & \texttt{[Roll No.]} & Jammu Context, Final Report Compilation \& Bibliography \\
     \bottomrule
   \end{tabular}
@@ -95,7 +95,7 @@
 \textbf{Abstract:}
 Jammu relies heavily on seasonal rainfall for agriculture and water availability while also facing flood and waterlogging risks during intense monsoon spells. Historical records indicate that planning around a single average annual rainfall figure ($1,280.44\text{ mm/year}$) fails to reflect extreme year-to-year swings ($834.1\text{ mm}$ in 2009 to $2,126.7\text{ mm}$ in 1988), strong seasonal concentration ($61.57\%$ during June--September), and multi-decade shifts ($-17.27\%$ decline between 1981--2002 and 2003--2025).
 
-This project analyzes $45$ full years ($16,436$ daily observations from $1981$ to $2025$) of verified precipitation data for Jammu ($32.7266^\circ\text{N}, 74.8570^\circ\text{E}$) through all four units of \textbf{UFDDPC102 (Mathematics Without Phobia)}. We structure the investigation using \textbf{Polya's four-step problem-solving framework}, apply \textbf{estimation error analysis} and \textbf{inductive/deductive reasoning}, compute exact \textbf{descriptive dispersion, Oliver's PCI, IMD anomalies, OLS linear regression, and Mann--Kendall / Sen's slope}, formalize alert rules using \textbf{3-set Venn diagrams, De Morgan's Law, truth tables, and Boolean switching circuits}, solve \textbf{graph-coloring maintenance scheduling and a 5-station Travelling Salesman Problem (TSP)}, and demonstrate \textbf{base conversions, cyclic modular arithmetic ($\bmod 12$), and RSA encryption} to protect alert values. An offline interactive web workbench accompanies this report to display live formula substitutions.
+This project analyzes $45$ full years ($16,436$ daily observations from $1981$ to $2025$) of verified precipitation data for Jammu ($32.7266^\circ\text{N}, 74.8570^\circ\text{E}$). Using \textbf{Polya's four-step problem-solving framework}, \textbf{estimation error analysis}, and \textbf{inductive/deductive reasoning}, we compute exact \textbf{descriptive dispersion, Oliver's PCI, IMD anomalies, OLS linear regression, and Mann--Kendall / Sen's slope}, inspect historical overlaps using a \textbf{3-set Venn partition}, and derive a \textbf{12-month water, drainage, and irrigation schedule}. An offline interactive web workbench accompanies this report to display live formula substitutions and decision-support guidance.
 
 \tableofcontents
 \listoftables
@@ -124,31 +124,31 @@ This project investigates three concrete mathematical questions:
 \begin{enumerate}[leftmargin=1.5em]
   \item \textbf{Long-Term Trend:} Have rainfall totals in Jammu changed significantly over $1981$--$2025$?
   \item \textbf{Variability \& Concentration:} How unstable is annual and monthly rainfall ($\text{CV}$, $\text{PCI}$), and did variability shift between periods?
-  \item \textbf{Anomalies, Logic \& Operational Planning:} How frequently do IMD-classified wet/dry extremes occur, and how can we model alert rules, seasonal schedules, inspection routes, and secure alert transmission mathematically?
+  \item \textbf{Anomalies \& Planning Support:} How frequently do IMD-classified wet/dry extremes occur, and how can historical rainfall mathematics guide seasonal drainage, storage, and irrigation planning?
 \end{enumerate}
 
-\section{Polya's Four-Step Framework (UFDDPC102 Unit 1)}
-Following George Polya's problem-solving methodology prescribed in \textbf{UFDDPC102}:
+\section{Polya's Four-Step Framework}
+Following George Polya's problem-solving methodology:
 \begin{enumerate}[leftmargin=1.5em]
-  \item \textbf{Step 1 --- Understand the Problem:} Identify inputs (daily rainfall in mm for Jammu, $1981$--$2025$), unknowns (trends, anomalies, logical alert triggers, optimal schedule/route), and constraints (IMD thresholds, non-overlapping seasons, conflicting field crews).
-  \item \textbf{Step 2 --- Devise a Plan:} Combine statistical formulas (Mean, SD, CV, PCI, OLS, Mann--Kendall), set theory \& Boolean switching circuits, graph coloring \& TSP routing, and base-$b$/modular/RSA arithmetic.
+  \item \textbf{Step 1 --- Understand the Problem:} Identify inputs (daily rainfall in mm for Jammu, $1981$--$2025$), unknowns (trends, anomalies, period shifts, seasonal schedules), and standards (IMD thresholds, non-overlapping seasons).
+  \item \textbf{Step 2 --- Devise a Plan:} Combine statistical formulas (Mean, SD, CV, PCI, OLS, Mann--Kendall), IMD departure rules, Venn set-overlap analysis, and monthly scheduling matrices.
   \item \textbf{Step 3 --- Carry Out the Plan:} Validate $16,436$ daily observations, evaluate every formula transparently with live numerical substitutions, and verify outcomes across $45$ years.
-  \item \textbf{Step 4 --- Look Back and Check:} Test every equation against textbook identities (e.g., uniform $\text{PCI} = 8.33$, exact line $y = 2x+5$, De Morgan's identity $13 = 13$, RSA round-trip $M' = M$) via automated scripts (\texttt{tests/verify\_math.mjs}) and manual spreadsheet checks.
+  \item \textbf{Step 4 --- Look Back and Check:} Test every equation against textbook identities (e.g., uniform $\text{PCI} = 8.33$, exact line $y = 2x+5$, Venn sum $= 45$) via automated scripts (\texttt{tests/verify\_math.mjs}) and manual Excel checks.
 \end{enumerate}
 
 \begin{figure}[H]
   \centering
   \begin{tikzpicture}[node distance=1.1cm, >=stealth, thick]
-    \tikzstyle{box}=[rectangle, rounded corners=4pt, draw=navy, fill=softbg, text width=6.2cm, align=center, minimum height=0.85cm, font=\small]
+    \tikzstyle{box}=[rectangle, rounded corners=4pt, draw=navy, fill=softbg, text width=6.4cm, align=center, minimum height=0.85cm, font=\small]
     \node[box] (d1) {\textbf{1. Verified Jammu Data (1981--2025)}\\16,436 daily records $\rightarrow$ Validate (0 missing)};
     \node[box, below of=d1] (d2) {\textbf{2. Statistical \& Estimation Engine}\\Mean, SD, CV, PCI, IMD Anomalies, OLS \& Mann--Kendall};
-    \node[box, below of=d2] (d3) {\textbf{3. Logic, Scheduling \& Encryption (UFDDPC102)}\\Venn Sets, Switching Circuits, Graph Coloring, TSP, RSA};
+    \node[box, below of=d2] (d3) {\textbf{3. Set Overlap \& Seasonal Scheduling}\\3-Set Venn Partition + 12-Month Water/Drain Schedule};
     \node[box, below of=d3] (d4) {\textbf{4. Verification \& Decision Support}\\Automated Unit Tests + Transparent Water/Agri Planning};
     \draw[->, navy] (d1) -- (d2);
     \draw[->, navy] (d2) -- (d3);
     \draw[->, navy] (d3) -- (d4);
   \end{tikzpicture}
-  \caption{Project Execution Architecture Aligning Workflow and UFDDPC102}
+  \caption{Project Execution Architecture from Raw Rainfall Data to Decision Support}
 \end{figure}
 
 \section{Inductive vs.\ Deductive Reasoning \& Art of Estimation}
@@ -160,7 +160,7 @@ Following George Polya's problem-solving methodology prescribed in \textbf{UFDDP
     \text{Midrange Estimate} &= \frac{\min + \max}{2} = \frac{834.1 + 2126.7}{2} = 1,480.40\text{ mm}, \\
     \text{Relative Error} &= \frac{|1,480.40 - 1,280.44|}{1,280.44} \times 100 = 15.62\%.
   \end{align*}
-  Similarly, using the IMD $\pm 20\%$ normal band yields $[0.80\bar{x}, 1.20\bar{x}] = [1,024.35\text{ mm}, 1,536.53\text{ mm}]$. Estimating $2009$ annual rainfall from monsoon alone via the $60\%$ rule gives $480.4 / 0.60 = 800.67\text{ mm}$ ($4.01\%$ error vs.\ $834.1\text{ mm}$).
+  Using the IMD $\pm 20\%$ normal band yields $[0.80\bar{x}, 1.20\bar{x}] = [1,024.35\text{ mm}, 1,536.53\text{ mm}]$. Estimating $2009$ annual rainfall from monsoon alone via the $60\%$ rule gives $480.4 / 0.60 = 800.67\text{ mm}$ ($4.01\%$ error vs.\ $834.1\text{ mm}$).
 \end{itemize}
 
 % ============================================================================
@@ -316,12 +316,12 @@ For any observed year $x_{\text{obs}}$, percentage anomaly and standardized $z$-
 \end{table}
 
 % ============================================================================
-% CHAPTER 4: LOGIC, VENN DIAGRAMS & SWITCHING CIRCUITS (UNIT 2)
+% CHAPTER 4: RAINFALL SET OVERLAP & SEASONAL WATER SCHEDULING
 % ============================================================================
-\chapter{Set Theory, Venn Diagrams \& Switching Circuits}
+\chapter{Rainfall Set Overlap \& Seasonal Water Scheduling}
 
-\section{3-Set Venn Partition \& De Morgan's Law Proof}
-Let the Universal Set $U$ contain all $45$ years ($1981$--$2025$, $|U| = 45$). We define:
+\section{3-Set Venn Partition of Jammu Rainfall Years}
+Let the Universal Set $U$ contain all $45$ years ($1981$--$2025$, $|U| = 45$). To inspect how abnormal departures, recent decades, and low rainy-day counts overlap, we define:
 \begin{itemize}[leftmargin=1.5em]
   \item $A = \{\text{Non-Normal IMD Years where } |\text{Anomaly \%}| \ge 20\%\} \implies |A| = 15$,
   \item $B = \{\text{Recent Era Years where Year} \ge 2003\} \implies |B| = 23$,
@@ -341,7 +341,6 @@ Let the Universal Set $U$ contain all $45$ years ($1981$--$2025$, $|U| = 45$). W
     \node[navy, font=\small\bfseries] at (2.6,2.3) {$B$ ($|B|=23$)};
     \node[warnamber, font=\small\bfseries] at (2.5,-2.8) {$C$ ($|C|=22$)};
 
-    % Exact counts in each region
     \node[font=\bfseries] at (-1.9,0.9) {6};
     \node[font=\bfseries] at (1.9,0.9) {8};
     \node[font=\bfseries] at (0,-2.4) {4};
@@ -354,119 +353,14 @@ Let the Universal Set $U$ contain all $45$ years ($1981$--$2025$, $|U| = 45$). W
   \caption{Exact 3-Set Venn Partition of Jammu Rainfall Years ($6+8+4+0+3+9+6+9 = 45$)}
 \end{figure}
 
-\textbf{Verification of Set Identities:}
-\begin{align*}
-  \text{Inclusion--Exclusion: } |A \cup B| &= |A| + |B| - |A \cap B| = 15 + 23 - 6 = 32. \\
-  \text{De Morgan's Law: } |(A \cup B)'| &= |U| - |A \cup B| = 45 - 32 = 13, \\
-  |A' \cap B'| &= |\text{Normal years before } 2003| = 9 + 4 = 13 \\
-  &\implies (A \cup B)' = A' \cap B'.
-\end{align*}
+\textbf{Key Insights from the Venn Partition:}
+\begin{itemize}[leftmargin=1.5em]
+  \item $15$ out of $23$ years ($65.2\%$) in the recent era ($B$) experienced below-median rainy days ($|B \cap C| = 9 + 6 = 15$), visually highlighting fewer wet days in recent decades.
+  \item $6$ years fell into $A \cap B \cap C$ (simultaneously non-normal, recent, and low rainy days), while $9$ years before $2003$ remained stable outside all three risk sets.
+\end{itemize}
 
-\section{Boolean Switching Circuits \& Truth Table}
-Let Boolean propositions $P, Q, R \in \{0, 1\}$ denote:
-\begin{align*}
-  P &: \text{Anomaly} \le -20\% \text{ (Deficient)}, \qquad Q: \text{Anomaly} \ge +20\% \text{ (Excess)}, \\
-  R &: \text{Monsoon Share} \ge 65\%.
-\end{align*}
-The three decision-support alert switches are realized as series (\texttt{AND}, $\land$) and parallel (\texttt{OR}, $\lor$) electrical circuits:
-\begin{align*}
-  S_1 &= P \land \neg Q \text{ (Drought)}, \qquad S_2 = Q \lor (R \land \neg P) \text{ (Flood Watch)}, \\
-  S_3 &= \neg P \land \neg Q \text{ (Normal)}.
-\end{align*}
-
-\begin{figure}[H]
-  \centering
-  \begin{tikzpicture}[thick, font=\small]
-    \draw (0,0) -- (0,3.2);
-    \node at (-0.4,3.2) {$+$};
-    % Branch 1: S1 = P AND NOT Q
-    \draw (0,2.9) -- (1.4,2.9) node[midway,above] {$P$};
-    \draw[fill=white] (1.4,2.9) circle (2pt) (2.4,2.9) circle (2pt);
-    \draw (1.4,2.9) -- (2.3,3.15);
-    \draw (2.4,2.9) -- (3.8,2.9);
-    \draw[fill=white] (3.8,2.9) circle (2pt) (4.8,2.9) circle (2pt);
-    \draw (3.8,2.9) -- (4.7,3.15) node[midway,above] {$\neg Q$};
-    \draw (4.8,2.9) -- (6.8,2.9) node[right] {\textbf{Drought} ($S_1 = P \land \neg Q$)};
-
-    % Branch 2: S2 = Q OR (R AND NOT P)
-    \draw (0,1.55) -- (1.0,1.55);
-    \draw (1.0,1.1) -- (1.0,2.0);
-    % Upper parallel Q
-    \draw (1.0,2.0) -- (2.4,2.0);
-    \draw[fill=white] (2.4,2.0) circle (2pt) (3.4,2.0) circle (2pt);
-    \draw (2.4,2.0) -- (3.3,2.25) node[midway,above] {$Q$};
-    \draw (3.4,2.0) -- (5.2,2.0);
-    % Lower parallel R AND NOT P
-    \draw (1.0,1.1) -- (1.6,1.1);
-    \draw[fill=white] (1.6,1.1) circle (2pt) (2.5,1.1) circle (2pt);
-    \draw (1.6,1.1) -- (2.4,1.35) node[midway,above] {$R$};
-    \draw (2.5,1.1) -- (3.5,1.1);
-    \draw[fill=white] (3.5,1.1) circle (2pt) (4.4,1.1) circle (2pt);
-    \draw (3.5,1.1) -- (4.3,1.35) node[midway,above] {$\neg P$};
-    \draw (4.4,1.1) -- (5.2,1.1);
-    \draw (5.2,1.1) -- (5.2,2.0);
-    \draw (5.2,1.55) -- (6.8,1.55) node[right] {\textbf{Flood Watch} ($S_2 = Q \lor (R \land \neg P)$)};
-
-    % Branch 3: S3 = NOT P AND NOT Q
-    \draw (0,0.2) -- (1.4,0.2);
-    \draw[fill=white] (1.4,0.2) circle (2pt) (2.4,0.2) circle (2pt);
-    \draw (1.4,0.2) -- (2.3,0.45) node[midway,above] {$\neg P$};
-    \draw (2.4,0.2) -- (3.8,0.2);
-    \draw[fill=white] (3.8,0.2) circle (2pt) (4.8,0.2) circle (2pt);
-    \draw (3.8,0.2) -- (4.7,0.45) node[midway,above] {$\neg Q$};
-    \draw (4.8,0.2) -- (6.8,0.2) node[right] {\textbf{Normal} ($S_3 = \neg P \land \neg Q$)};
-  \end{tikzpicture}
-  \caption{Boolean Switching Circuit Representation of Rainfall Alert Decisions}
-\end{figure}
-
-\begin{table}[H]
-  \centering
-  \small
-  \caption{Complete 8-State Boolean Truth Table ($S_1 = P \land \neg Q$, $S_2 = Q \lor (R \land \neg P)$, $S_3 = \neg P \land \neg Q$)}
-  \begin{tabular}{@{}ccccccp{5.2cm}@{}}
-    \toprule
-    $P$ & $Q$ & $R$ & $S_1$ & $S_2$ & $S_3$ & \textbf{Interpretation} \\
-    \midrule
-    0 & 0 & 0 & 0 & 0 & 1 & Normal Baseline \\
-    0 & 0 & 1 & 0 & 1 & 1 & Normal Total + High Monsoon Concentration \\
-    0 & 1 & 0 & 0 & 1 & 0 & Excess / Flood Watch \\
-    0 & 1 & 1 & 0 & 1 & 0 & Excess + High Monsoon (e.g., 1988) \\
-    1 & 0 & 0 & 1 & 0 & 0 & Deficient / Drought (e.g., 2009) \\
-    1 & 0 & 1 & 1 & 0 & 0 & Deficient + Concentrated Monsoon \\
-    1 & 1 & 0 & 0 & 1 & 0 & Physically Impossible ($P \land Q$ mutually exclusive) \\
-    1 & 1 & 1 & 0 & 1 & 0 & Physically Impossible ($P \land Q$ mutually exclusive) \\
-    \bottomrule
-  \end{tabular}
-\end{table}
-
-% ============================================================================
-% CHAPTER 5: SCHEDULING & PATH FINDING (UNIT 3)
-% ============================================================================
-\chapter{Scheduling \& Travelling Salesman Path Finding}
-
-\section{Graph-Coloring Crew \& Maintenance Scheduling}
-Five municipal water-management tasks share crews or channel dependencies:
-$T_1$ (Pre-Monsoon Drain Desilting, Apr--May), $T_2$ (Canal Headworks Repair, Apr--May), $T_3$ (Monsoon Reservoir Capture, Jul--Aug), $T_4$ (Tawi Flood-Gate Monitoring, Jul--Aug), and $T_5$ (Rabi Irrigation Allocation, Oct--Dec).
-Their conflict edges form a 5-cycle $C_5$ ($T_1-T_2-T_3-T_4-T_5-T_1$), whose chromatic number is $\chi(C_5) = 3$. Greedy coloring assigns non-conflicting crews using exactly $3$ shift slots:
-\[
-  T_1, T_3 \rightarrow \text{Slot 1 (Primary)}, \qquad T_2, T_4 \rightarrow \text{Slot 2 (Secondary)}, \qquad T_5 \rightarrow \text{Slot 3 (Reserve)}.
-\]
-
-\begin{figure}[H]
-  \centering
-  \begin{tikzpicture}[thick, font=\small]
-    \node[circle, draw=navy, fill=navy!15, minimum size=0.9cm] (T1) at (0,2.2) {$T_1$ (S1)};
-    \node[circle, draw=tealaccent, fill=tealaccent!15, minimum size=0.9cm] (T2) at (2.1,0.7) {$T_2$ (S2)};
-    \node[circle, draw=navy, fill=navy!15, minimum size=0.9cm] (T3) at (1.3,-1.6) {$T_3$ (S1)};
-    \node[circle, draw=tealaccent, fill=tealaccent!15, minimum size=0.9cm] (T4) at (-1.3,-1.6) {$T_4$ (S2)};
-    \node[circle, draw=warnamber, fill=warnamber!15, minimum size=0.9cm] (T5) at (-2.1,0.7) {$T_5$ (S3)};
-    \draw (T1)--(T2)--(T3)--(T4)--(T5)--(T1);
-  \end{tikzpicture}
-  \caption{Task-Conflict Graph $C_5$ Colored with $\chi(C_5) = 3$ Crew Shifts}
-\end{figure}
-
-\section{12-Month Jammu Water \& Drainage Scheduling Matrix}
-Using the monthly means in Table 2.2, we derive an operational 12-month schedule for drainage, storage, and irrigation:
+\section{12-Month Jammu Water, Drainage \& Irrigation Schedule}
+Using Jammu's monthly climatology (Table 2.2), we translate rainfall timing into an operational 12-month schedule for municipal drainage, water harvesting, and agricultural irrigation:
 \begin{table}[H]
   \centering
   \caption{12-Month Water, Drainage, and Irrigation Schedule Derived from Monthly Rainfall}
@@ -485,104 +379,16 @@ Using the monthly means in Table 2.2, we derive an operational 12-month schedule
   \end{tabular}
 \end{table}
 
-\section{Travelling Salesman Problem (TSP) Inspection Tour}
-Consider an illustrative rain-gauge and drainage inspection loop starting and ending at \textbf{Jammu City (Tawi)} across five regional hubs using the symmetric distance matrix (km):
-
-\begin{table}[H]
-  \centering
-  \caption{Symmetric Road Distance Matrix (km) for 5 Jammu Inspection Hubs}
-  \begin{tabular}{@{}lrrrrr@{}}
-    \toprule
-    \textbf{Station} & \textbf{Jammu City} & \textbf{Nagrota} & \textbf{Samba} & \textbf{RS Pura} & \textbf{Akhnoor} \\
-    \midrule
-    1. Jammu City (Tawi) & 0 & 14 & 40 & 23 & 28 \\
-    2. Nagrota & 14 & 0 & 44 & 36 & 35 \\
-    3. Samba & 40 & 44 & 0 & 32 & 65 \\
-    4. RS Pura & 23 & 36 & 32 & 0 & 44 \\
-    5. Akhnoor & 28 & 35 & 65 & 44 & 0 \\
-    \bottomrule
-  \end{tabular}
-\end{table}
-
-Evaluating all $(5 - 1)! = 24$ Hamiltonian cycles yields:
-\begin{itemize}[leftmargin=1.5em]
-  \item \textbf{Exact Optimal Tour:} $\text{Jammu City} \xrightarrow{14} \text{Nagrota} \xrightarrow{44} \text{Samba} \xrightarrow{32} \text{RS Pura} \xrightarrow{44} \text{Akhnoor} \xrightarrow{28} \text{Jammu City} = \mathbf{162\text{ km}}$.
-  \item \textbf{Nearest-Neighbor Greedy Heuristic:} $\text{Jammu City} \xrightarrow{14} \text{Nagrota} \xrightarrow{35} \text{Akhnoor} \xrightarrow{44} \text{RS Pura} \xrightarrow{32} \text{Samba} \xrightarrow{40} \text{Jammu City} = \mathbf{165\text{ km}}$.
-\end{itemize}
-Thus, exact combinatorial evaluation saves $3\text{ km}$ per inspection cycle compared to greedy local selection.
-
-\begin{figure}[H]
-  \centering
-  \begin{tikzpicture}[thick, font=\small]
-    \node[circle, draw=navy, fill=navy, text=white] (J) at (0,0) {1};
-    \node[above left] at (J.north west) {Jammu City};
-    \node[circle, draw=navy, fill=slatetext, text=white] (N) at (1.6,1.6) {2};
-    \node[above] at (N.north) {Nagrota};
-    \node[circle, draw=navy, fill=slatetext, text=white] (S) at (3.8,-0.6) {3};
-    \node[right] at (S.east) {Samba};
-    \node[circle, draw=navy, fill=slatetext, text=white] (R) at (-0.4,-2.1) {4};
-    \node[below] at (R.south) {RS Pura};
-    \node[circle, draw=navy, fill=slatetext, text=white] (A) at (-2.4,0.8) {5};
-    \node[left] at (A.west) {Akhnoor};
-
-    \draw[dashed, gray!50] (J)--(S) (J)--(R) (N)--(R) (N)--(A) (S)--(A);
-    \draw[navy, ultra thick] (J)--(N) node[midway,left] {14};
-    \draw[navy, ultra thick] (N)--(S) node[midway,above right] {44};
-    \draw[navy, ultra thick] (S)--(R) node[midway,below right] {32};
-    \draw[navy, ultra thick] (R)--(A) node[midway,below left] {44};
-    \draw[navy, ultra thick] (A)--(J) node[midway,above] {28};
-  \end{tikzpicture}
-  \caption{Optimal Exact TSP Tour ($162\text{ km}$) Across 5 Jammu Stations}
-\end{figure}
-
 % ============================================================================
-% CHAPTER 6: BASES, MODULAR ARITHMETIC & RSA ENCRYPTION (UNIT 4)
-% ============================================================================
-\chapter{Number Systems, Modular Arithmetic \& RSA Encryption}
-
-\section{Base-2, Base-8, and Base-16 Conversions}
-Taking Jammu's approximate historical annual mean $1280_{10}$:
-\begin{align*}
-  1280_{10} &= 1\cdot 2^{10} + 1\cdot 2^{8} = (10100000000)_2 \\
-  1280_{10} &= 2\cdot 8^{3} + 4\cdot 8^{2} = (2400)_8 \\
-  1280_{10} &= 5\cdot 16^{2} + 0\cdot 16^{1} + 0\cdot 16^{0} = (500)_{16}.
-\end{align*}
-
-\section{Cyclic Modular Arithmetic (\texorpdfstring{$\bmod 12$}{mod 12})}
-Monthly planning cycles across year boundaries obey modular addition:
-\[
-  M_{\text{target}} = ((M_{\text{start}} - 1 + k) \bmod 12) + 1.
-\]
-For example, starting in Post-Monsoon October ($M_{\text{start}} = 10$) and advancing $k = 4$ months gives $((10 - 1 + 4) \bmod 12) + 1 = (13 \bmod 12) + 1 = 2$ (February).
-
-\section{RSA Alert Code Encryption}
-To demonstrate how prime numbers secure transmitted rainfall alert integers (such as $M = 1420\text{ mm}$), choose distinct primes $p = 61$ and $q = 53$:
-\begin{enumerate}[leftmargin=1.5em]
-  \item \textbf{Modulus \& Euler's Totient:}
-  \[
-    n = p \cdot q = 61 \times 53 = 3,233, \qquad \phi(n) = (p - 1)(q - 1) = 60 \times 52 = 3,120.
-  \]
-  \item \textbf{Public \& Private Keys:} Choose $e = 17$ ($\gcd(17, 3120) = 1$). Using the Extended Euclidean Algorithm, the modular inverse is $d = 2,753$, verified by:
-  \[
-    17 \times 2,753 = 46,801 = 15 \times 3,120 + 1 \equiv 1 \pmod{3,120}.
-  \]
-  \item \textbf{Encryption \& Decryption of $M = 1420$:}
-  \begin{align*}
-    \text{Encrypt: } C &\equiv M^e \pmod n = 1420^{17} \bmod 3233 = \mathbf{1762}, \\
-    \text{Decrypt: } M' &\equiv C^d \pmod n = 1762^{2753} \bmod 3233 = \mathbf{1420} = M.
-  \end{align*}
-\end{enumerate}
-
-% ============================================================================
-% CHAPTER 7: VERIFICATION, PRACTICAL IMPACT & CONCLUSIONS
+% CHAPTER 5: VERIFICATION, PRACTICAL IMPACT & CONCLUSIONS
 % ============================================================================
 \chapter{Verification, Practical Implications \& Conclusions}
 
 \section{Automated Mathematical Verification}
-All functions in \texttt{js/math\_engine.js} and \texttt{js/ufddpc102\_math.js} were validated using \texttt{tests/verify\_math.mjs}:
+All computational functions across \texttt{js/math\_engine.js}, \texttt{js/decision\_support.js}, and \texttt{js/ufddpc102\_math.js} were validated using \texttt{tests/verify\_math.mjs}:
 \begin{itemize}[leftmargin=1.5em]
   \item Exact textbook checks on mean, median, variance ($4.5714$ for $[2,4,4,4,5,5,7,9]$), uniform $\text{PCI} = 8.33$, linear fit $y = 2x + 5$ ($p = 0$), and all 7 IMD thresholds.
-  \item Exact set partition check ($|U| = 45$), De Morgan's Law ($13 = 13$), 8-row truth table, 1988 switching logic, TSP optimality ($162 \le 165\text{ km}$), base conversions, $\bmod 12$ wrap-around, and RSA decryption round-trip ($M' = 1420$).
+  \item Full-dataset checks on all $45$ Jammu years ($1981$--$2025$), estimation error calculations, 3-set Venn region sums ($|U| = 45$), and 12-month scheduling outputs.
 \end{itemize}
 
 \section{Practical Conclusions for Jammu}
@@ -600,7 +406,6 @@ All functions in \texttt{js/math\_engine.js} and \texttt{js/ufddpc102\_math.js} 
   \bibitem{blitzer} Blitzer, R. (2022). \textit{Thinking Mathematically} (8th Ed.). Pearson.
   \bibitem{bagai} Bagai, S., Habib, A., \& Venkataraman, G. (2017). \textit{A Bridge to Mathematics}. Sage Publications India Pvt Ltd.
   \bibitem{tannenbaum} Tannenbaum, P. (2021). \textit{Excursions in Modern Mathematics} (10th Ed.). Pearson.
-  \bibitem{smith} Smith, M. D. (2018). \textit{Understanding Mathematics in the Digital Age}. Winchelsea Press.
   \bibitem{openmeteo} Open-Meteo Historical Weather API (ERA5 Reanalysis). Daily precipitation data ($1981$--$2025$) for Jammu ($32.7266^\circ\text{N}, 74.8570^\circ\text{E}$). \url{https://open-meteo.com/en/docs/historical-weather-api}
   \bibitem{imd} India Meteorological Department (IMD). Standard rainfall departure classification, seasonal divisions, and rainy-day criteria ($\ge 2.5\text{ mm}$). \url{https://mausam.imd.gov.in}
   \bibitem{oliver} Oliver, J. E. (1980). Monthly precipitation distribution: a comparative index. \textit{The Professional Geographer}, 32(3), 300--309.

@@ -1,5 +1,5 @@
 /**
- * Application Controller for Jammu Rainfall Mathematical Framework (UFDDPC102)
+ * Application Controller for Jammu Rainfall Mathematical Framework
  */
 (function () {
   "use strict";
@@ -74,9 +74,6 @@
     `;
   }
 
-  // =========================================================================
-  // TAB 1: WORKED FORMULAS, ESTIMATION & REASONING
-  // =========================================================================
   function renderWorkedMathTab() {
     const recs = activeDataset.annual;
     const year = Number($("math-year-select").value) || recs[recs.length - 1].year;
@@ -108,7 +105,7 @@
         <div class="worked-res">[${est.normalBand.low} mm, ${est.normalBand.high} mm]</div>
       </div>
       <div class="worked-card">
-        <div class="worked-title">3. Quick Monsoon Rule-of-Thumb Estimate (${est.selectedYear})</div>
+        <div class="worked-title">3. Monsoon Rule-of-Thumb Estimate (${est.selectedYear})</div>
         <div class="worked-eq">Estimated Annual ≈ Monsoon(JJAS) / 0.60</div>
         <div class="worked-sub">${est.selectedMonsoon} / 0.60 = ${est.ruleOfThumbAnnualEst} mm vs. Actual ${est.selectedAnnual} mm</div>
         <div class="worked-res">Relative Error = ${est.thumbErrorPct}%</div>
@@ -117,7 +114,7 @@
 
     $("reasoning-panel").innerHTML = `
       <div class="qa-box" style="margin-bottom:12px;">
-        <h4>Inductive Reasoning (Specific Observations → General Rule)</h4>
+        <h4>Inductive Reasoning (Observations → General Rule)</h4>
         <p>By examining <strong>${worked.n} individual years (${recs[0].year}–${recs[recs.length - 1].year})</strong>, we induce a general pattern for Jammu: annual rainfall exhibits a CV of <strong>${worked.cv}%</strong>, Monsoon accounts for ~<strong>61.57%</strong>, and linear/Mann–Kendall slopes indicate a downward tendency of <strong>${worked.regression.slope} mm/yr</strong>.</p>
       </div>
       <div class="qa-box">
@@ -129,246 +126,7 @@
     `;
   }
 
-  // =========================================================================
-  // TAB 2: VENN DIAGRAMS, LOGIC & SWITCHING CIRCUITS
-  // =========================================================================
-  function renderLogicVennTab() {
-    const recs = activeDataset.annual;
-    const venn = M102.computeVennAnalysis(recs);
-    C.renderVennDiagramSVG($("venn-svg-container"), venn);
-
-    $("venn-definitions").innerHTML = `
-      <div class="formula-box" style="margin-bottom:0;">
-        <strong>Set A:</strong> ${venn.definitions.A} → |A| = ${venn.counts.A}<br>
-        <strong>Set B:</strong> ${venn.definitions.B} → |B| = ${venn.counts.B}<br>
-        <strong>Set C:</strong> ${venn.definitions.C} → |C| = ${venn.counts.C}
-      </div>
-    `;
-
-    $("venn-proof-panel").innerHTML = `
-      <div class="worked-card">
-        <div class="worked-title">Inclusion–Exclusion Principle Verification (Sets A &amp; B)</div>
-        <div class="worked-eq">|A ∪ B| = |A| + |B| − |A ∩ B|</div>
-        <div class="worked-sub">${venn.counts.unionAB} = ${venn.counts.A} + ${venn.counts.B} − ${venn.counts.interAB}</div>
-        <div class="worked-res">Verified: ${venn.counts.A + venn.counts.B - venn.counts.interAB === venn.counts.unionAB ? "Exact Match" : "Check"}</div>
-      </div>
-      <div class="worked-card">
-        <div class="worked-title">De Morgan's Law Proof: (A ∪ B)′ = A′ ∩ B′</div>
-        <div class="worked-eq">|(A ∪ B)′| = |U| − |A ∪ B| = ${venn.totalU} − ${venn.counts.unionAB} = ${venn.deMorganCheck.lhs}</div>
-        <div class="worked-sub">|A′ ∩ B′| (Normal years before ${venn.cutoffYear}) = ${venn.deMorganCheck.rhs}</div>
-        <div class="worked-res">De Morgan's Identity Holds: ${venn.deMorganCheck.holds ? "TRUE (LHS = RHS)" : "FALSE"}</div>
-      </div>
-      ${venn.syllogisms
-        .map(
-          (s) => `
-        <div class="qa-box" style="margin-bottom:10px;">
-          <h4>Formal Syllogistic Argument</h4>
-          <p>${s.premise1}<br>${s.premise2}<br><strong>${s.conclusion}</strong></p>
-        </div>`
-        )
-        .join("")}
-    `;
-
-    renderSwitchingCircuitAndTruthTable();
-  }
-
-  function renderSwitchingCircuitAndTruthTable() {
-    const recs = activeDataset.annual;
-    const meanAnnual = M.mean(recs.map((r) => r.annualMm));
-    const selYear = Number($("logic-year-select").value) || recs[recs.length - 1].year;
-    const yearRec = recs.find((r) => r.year === selYear) || recs[recs.length - 1];
-    const state = M102.evaluateSwitchingLogic(yearRec, meanAnnual);
-
-    const chip = (name, val) =>
-      `<span class="chip ${val ? "chip-on" : "chip-off"}">${name} = ${val ? "1 (TRUE)" : "0 (FALSE)"}</span>`;
-
-    $("logic-input-chips").innerHTML = `
-      ${chip("P (Deficient)", state.inputs.P)}
-      ${chip("Q (Excess)", state.inputs.Q)}
-      ${chip("R (Monsoon≥65%)", state.inputs.R)}
-      <span class="chip chip-off">Anomaly: ${state.anomalyPct >= 0 ? "+" : ""}${state.anomalyPct}%</span>
-    `;
-
-    C.renderSwitchingCircuitSVG($("circuit-svg-container"), state);
-
-    const rows = M102.generateLogicTruthTable();
-    const pInt = state.inputs.P ? 1 : 0;
-    const qInt = state.inputs.Q ? 1 : 0;
-    const rInt = state.inputs.R ? 1 : 0;
-
-    $("truth-table-body").innerHTML = rows
-      .map((row) => {
-        const isMatch = row.P === pInt && row.Q === qInt && row.R === rInt;
-        const statusText = !row.feasibleInReality
-          ? "Impossible (P & Q mutually exclusive)"
-          : row.droughtSwitch
-          ? "Drought Conservation Active"
-          : row.floodWatchSwitch
-          ? "Flood / Monsoon Watch Active"
-          : "Normal Operations";
-        return `
-          <tr class="${isMatch ? "truth-active" : ""}">
-            <td>${row.P}</td>
-            <td>${row.Q}</td>
-            <td>${row.R}</td>
-            <td>${row.droughtSwitch}</td>
-            <td>${row.floodWatchSwitch}</td>
-            <td>${row.normalSwitch}</td>
-            <td>${isMatch ? `→ ${statusText} (${state.year})` : statusText}</td>
-          </tr>
-        `;
-      })
-      .join("");
-  }
-
-  // =========================================================================
-  // TAB 3: SCHEDULING & PATH FINDING (TSP)
-  // =========================================================================
-  function renderSchedulingAndTSPTab() {
-    const recs = activeDataset.annual;
-    const sched = M102.buildWaterSchedulingModel(recs);
-
-    $("scheduling-coloring-panel").innerHTML = `
-      <p style="font-size:0.88rem;color:var(--muted);margin-top:0;">
-        Tasks that compete for the same municipal engineering crew or canal window form conflict edges in a graph.
-        Greedy Graph Coloring assigns non-conflicting shifts using <strong>χ(G) ≤ ${sched.minSlotsRequired} shift slots</strong>:
-      </p>
-      <table>
-        <thead><tr><th>ID</th><th>Operation Task</th><th>Season Window</th><th>Conflicts With</th><th>Assigned Shift</th></tr></thead>
-        <tbody>
-          ${sched.coloredTasks
-            .map(
-              (t) => `
-            <tr>
-              <td><strong>${t.id}</strong></td>
-              <td>${t.name}</td>
-              <td>${t.window}</td>
-              <td>${t.conflicts.join(", ")}</td>
-              <td><span class="chip chip-on">${t.assignedSlotLabel}</span></td>
-            </tr>`
-            )
-            .join("")}
-        </tbody>
-      </table>
-    `;
-
-    $("schedule-month-table").innerHTML = sched.monthlyPlan
-      .map(
-        (m) => `
-      <tr>
-        <td><strong>${m.monthName}</strong></td>
-        <td class="num">${m.meanMm.toFixed(1)}</td>
-        <td class="num">${m.cvPct.toFixed(1)}%</td>
-        <td><span style="color:${m.slotColor};font-weight:700">${m.phase}</span></td>
-        <td>${m.drainMaint}</td>
-        <td>${m.harvesting}</td>
-        <td>${m.irrigation}</td>
-      </tr>`
-      )
-      .join("");
-
-    renderTSPView();
-  }
-
-  function renderTSPView() {
-    const startIdx = Number($("tsp-start-select").value) || 0;
-    const algo = $("tsp-algo-select").value;
-    const tsp = M102.solveJammuInspectionTSP(startIdx);
-    const chosen = algo === "nn" ? tsp.nearestNeighbor : tsp.optimal;
-    const color = algo === "nn" ? "#d97706" : "#1d4ed8";
-
-    C.renderTSPGraphSVG($("tsp-svg-container"), tsp, chosen.tourIndices, color);
-
-    $("tsp-summary-panel").innerHTML = `
-      <div class="worked-card" style="margin-bottom:0;">
-        <div class="worked-title">Evaluated ${tsp.totalPermutationsChecked} Hamiltonian Cycles ((5−1)! = 24)</div>
-        <div class="worked-sub"><strong>Exact Optimal Tour:</strong> ${tsp.optimal.tourNames.join(" → ")} = <strong>${tsp.optimal.distanceKm} km</strong></div>
-        <div class="worked-sub"><strong>Nearest-Neighbor Heuristic:</strong> ${tsp.nearestNeighbor.tourNames.join(" → ")} = <strong>${tsp.nearestNeighbor.distanceKm} km</strong></div>
-        <div class="worked-res">Heuristic Gap = +${tsp.heuristicGapKm} km</div>
-      </div>
-    `;
-
-    $("tsp-matrix-head").innerHTML = `
-      <tr><th>Station</th>${tsp.stations.map((s) => `<th class="num">${s.name}</th>`).join("")}</tr>
-    `;
-    $("tsp-matrix-body").innerHTML = tsp.stations
-      .map(
-        (s, i) => `
-      <tr>
-        <td><strong>${s.name}</strong></td>
-        ${tsp.matrix[i].map((d) => `<td class="num">${d === 0 ? "—" : d + " km"}</td>`).join("")}
-      </tr>`
-      )
-      .join("");
-  }
-
-  // =========================================================================
-  // TAB 4: NUMBER SYSTEMS, MODULAR ARITHMETIC & RSA
-  // =========================================================================
-  function renderBasesTab() {
-    const val = Number($("base-int-input").value);
-    const n = Number.isFinite(val) && val >= 0 ? Math.floor(val) : 0;
-
-    const bases = [2, 8, 16].map((b) => M102.convertBaseWithSteps(n, b));
-    const names = { 2: "Binary (Base 2)", 8: "Octal (Base 8)", 16: "Hexadecimal (Base 16)" };
-
-    $("base-conversion-results").innerHTML = bases
-      .map(
-        (res) => `
-      <div class="worked-card">
-        <div class="worked-title">${names[res.base]}: (${res.decimal})₁₀ = (${res.result})${res.base}</div>
-        <div class="worked-eq">Positional Check: ${res.expansion}</div>
-        <div class="worked-sub">Division remainders (bottom → top): ${res.steps.map((s) => `${s.dividend}÷${s.divisor}=${s.quotient} R ${s.remainder}`).join(" | ")}</div>
-      </div>`
-      )
-      .join("");
-  }
-
-  function renderModMonth() {
-    const start = Number($("mod-start-month").value) || 1;
-    const k = Number($("mod-offset-input").value) || 0;
-    const res = M102.modularMonthOffset(start, k);
-    $("mod-month-result").innerHTML = `
-      <div class="worked-card" style="margin-bottom:0;">
-        <div class="worked-title">Cyclic Month Calculation (mod 12)</div>
-        <div class="worked-eq">${res.equation}</div>
-        <div class="worked-res">${res.startName} + (${res.offsetMonths} months) → ${res.targetName}</div>
-      </div>
-    `;
-  }
-
-  function renderRSAPanel() {
-    const p = Number($("rsa-p-input").value);
-    const q = Number($("rsa-q-input").value);
-    const msg = Number($("rsa-m-input").value);
-    try {
-      const r = M102.rsaDemo(msg, p, q);
-      $("rsa-proof-panel").innerHTML = `
-        <div class="worked-card">
-          <div class="worked-title">Step 1: Modulus &amp; Euler's Totient Function</div>
-          <div class="worked-eq">n = p × q = ${r.p} × ${r.q} = ${r.n}; &nbsp;&nbsp; φ(n) = (p − 1)(q − 1) = ${r.p - 1} × ${r.q - 1} = ${r.phi}</div>
-        </div>
-        <div class="worked-card">
-          <div class="worked-title">Step 2: Public Key (e, n) &amp; Private Key (d, n)</div>
-          <div class="worked-eq">Public Exponent e = ${r.e} (gcd(${r.e}, ${r.phi}) = 1) &nbsp;|&nbsp; Private Exponent d = e⁻¹ mod φ(n) = ${r.d}</div>
-          <div class="worked-sub">Verification: (e × d) mod φ(n) = (${r.e} × ${r.d}) mod ${r.phi} = ${r.edModPhi}</div>
-        </div>
-        <div class="worked-card" style="margin-bottom:0;">
-          <div class="worked-title">Step 3: Encrypt &amp; Decrypt Alert Code M = ${r.message}</div>
-          <div class="worked-eq">Encrypt: C = Mᵉ mod n = ${r.message}^${r.e} mod ${r.n} = <strong>${r.cipher}</strong></div>
-          <div class="worked-eq">Decrypt: M′ = Cᵈ mod n = ${r.cipher}^${r.d} mod ${r.n} = <strong>${r.decrypted}</strong></div>
-          <div class="worked-res">RSA Round-Trip Verified: ${r.verified ? "SUCCESS (M′ = M)" : "FAILED"}</div>
-        </div>
-      `;
-    } catch (err) {
-      $("rsa-proof-panel").innerHTML = `<div class="worked-card" style="border-left-color:#dc2626;color:#dc2626;"><strong>Input Error:</strong> ${err.message}</div>`;
-    }
-  }
-
-  // =========================================================================
-  // TAB 5 & TAB 6: STATISTICAL TRENDS, EXPLORER, WHAT CHANGED, CHECKER & CSV
-  // =========================================================================
-  function renderTrendsOverview() {
+  function renderTrendsAndVennTab() {
     const recs = activeDataset.annual;
     const exec = DS.generateExecutiveFindings(recs);
     const full = exec.full;
@@ -382,9 +140,35 @@
     C.renderMonthlyChart($("chart-overview-monthly"), M.monthlyClimatology(recs));
     C.renderSeasonalBreakdown($("chart-overview-seasonal"), recs);
     C.renderDecadeChart($("chart-overview-decades"), exec.decades);
+
+    const venn = M102.computeVennAnalysis(recs);
+    C.renderVennDiagramSVG($("venn-svg-container"), venn);
+
+    $("venn-definitions").innerHTML = `
+      <div class="formula-box" style="margin-bottom:0;">
+        <strong>Set A:</strong> ${venn.definitions.A} → |A| = ${venn.counts.A}<br>
+        <strong>Set B:</strong> ${venn.definitions.B} → |B| = ${venn.counts.B}<br>
+        <strong>Set C:</strong> ${venn.definitions.C} → |C| = ${venn.counts.C}
+      </div>
+    `;
+
+    $("venn-insight-panel").innerHTML = `
+      <div class="qa-box" style="margin-bottom:12px;">
+        <h4>Recent Drying &amp; Fewer Rainy Days (B ∩ C)</h4>
+        <p><strong>${venn.counts.BC_notA + venn.counts.ABC} out of ${venn.counts.B} years</strong> in the recent era (${venn.cutoffYear}–${recs[recs.length - 1].year}) experienced below-median rainy days (&lt; ${venn.medianRainy} days/yr).</p>
+      </div>
+      <div class="qa-box" style="margin-bottom:12px;">
+        <h4>Abnormal Departures in Recent vs. Earlier Years (A ∩ B)</h4>
+        <p>Out of <strong>${venn.counts.A} non-normal years</strong> (≥ ±20% departure), <strong>${venn.counts.interAB}</strong> occurred in ${venn.cutoffYear}–${recs[recs.length - 1].year} and <strong>${venn.counts.A - venn.counts.interAB}</strong> occurred earlier.</p>
+      </div>
+      <div class="qa-box">
+        <h4>Stable Baseline Years Outside All Risk Sets</h4>
+        <p><strong>${venn.counts.outside} years</strong> were simultaneously Normal in total rainfall, occurred before ${venn.cutoffYear}, and had at least the median number of rainy days.</p>
+      </div>
+    `;
   }
 
-  function renderExplorer() {
+  function renderExplorerAndScheduleTab() {
     const recs = activeDataset.annual;
     const selectedYear = Number($("exp-year").value);
     const selectedScope = $("exp-scope").value;
@@ -449,6 +233,22 @@
           </tr>
         `;
       })
+      .join("");
+
+    const sched = M102.buildWaterSchedulingModel(recs);
+    $("schedule-month-table").innerHTML = sched.monthlyPlan
+      .map(
+        (m) => `
+      <tr>
+        <td><strong>${m.monthName}</strong></td>
+        <td class="num">${m.meanMm.toFixed(1)}</td>
+        <td class="num">${m.cvPct.toFixed(1)}%</td>
+        <td><span style="color:${m.slotColor};font-weight:700">${m.phase}</span></td>
+        <td>${m.drainMaint}</td>
+        <td>${m.harvesting}</td>
+        <td>${m.irrigation}</td>
+      </tr>`
+      )
       .join("");
   }
 
@@ -554,9 +354,6 @@
     $("math-year-select").innerHTML = revYearOpts;
     $("math-year-select").value = years.includes(2009) ? "2009" : String(maxY);
 
-    $("logic-year-select").innerHTML = revYearOpts;
-    $("logic-year-select").value = years.includes(1988) ? "1988" : String(maxY);
-
     $("exp-year").innerHTML = revYearOpts;
     $("exp-year").value = String(maxY);
 
@@ -573,13 +370,6 @@
     makeOpts($("cmp-a-end"), years[Math.max(0, midIdx - 1)]);
     makeOpts($("cmp-b-start"), years[midIdx]);
     makeOpts($("cmp-b-end"), maxY);
-
-    $("tsp-start-select").innerHTML = M102.solveJammuInspectionTSP(0).stations
-      .map((s) => `<option value="${s.id}">${s.name}</option>`)
-      .join("");
-
-    $("mod-start-month").innerHTML = M.MONTH_NAMES.map((name, i) => `<option value="${i + 1}">${i + 1}. ${name}</option>`).join("");
-    $("mod-start-month").value = "6";
 
     $("chk-target").innerHTML = `
       <option value="annualMm">Annual Total (12 Months)</option>
@@ -626,13 +416,8 @@
     populateSelectors();
     renderKPIs();
     renderWorkedMathTab();
-    renderLogicVennTab();
-    renderSchedulingAndTSPTab();
-    renderBasesTab();
-    renderModMonth();
-    renderRSAPanel();
-    renderTrendsOverview();
-    renderExplorer();
+    renderTrendsAndVennTab();
+    renderExplorerAndScheduleTab();
     renderComparison();
     runObservationCheck();
   }
@@ -655,16 +440,9 @@
       renderWorkedMathTab();
     });
 
-    $("logic-year-select").addEventListener("change", renderSwitchingCircuitAndTruthTable);
-    $("tsp-start-select").addEventListener("change", renderTSPView);
-    $("tsp-algo-select").addEventListener("change", renderTSPView);
-    $("btn-convert-bases").addEventListener("click", renderBasesTab);
-    $("btn-calc-mod").addEventListener("click", renderModMonth);
-    $("btn-run-rsa").addEventListener("click", renderRSAPanel);
-
-    $("exp-year").addEventListener("change", renderExplorer);
-    $("exp-scope").addEventListener("change", renderExplorer);
-    $("exp-month").addEventListener("change", renderExplorer);
+    $("exp-year").addEventListener("change", renderExplorerAndScheduleTab);
+    $("exp-scope").addEventListener("change", renderExplorerAndScheduleTab);
+    $("exp-month").addEventListener("change", renderExplorerAndScheduleTab);
 
     ["cmp-a-start", "cmp-a-end", "cmp-b-start", "cmp-b-end", "cmp-metric"].forEach((id) => {
       $(id).addEventListener("change", renderComparison);

@@ -1,5 +1,5 @@
 /**
- * Automated verification test suite for math_engine.js and decision_support.js
+ * Automated verification test suite for math_engine.js, decision_support.js, and ufddpc102_math.js
  * Also prints verified Jammu (1981-2025) findings summary.
  */
 import assert from "node:assert/strict";
@@ -57,7 +57,15 @@ assert.equal(dataset.annual.length, 45);
 const exec = DS.generateExecutiveFindings(dataset.annual);
 const full = exec.full;
 
-// 3. UFDDPC102 (Mathematics Without Phobia) Verification Tests
+// 3. Rainfall Estimation, Worked Formulas, Venn Overlap & Scheduling Verification
+const est = M102.estimationAnalysis(dataset.annual, 2009);
+assert.equal(est.exactMean, full.mean);
+assert.ok(est.midrangeErrorPct > 0);
+
+const worked2009 = M102.workedFormulasForYear(dataset.annual, 2009);
+assert.equal(worked2009.steps.length, 7);
+assert.equal(worked2009.imd.code, "D");
+
 const venn = M102.computeVennAnalysis(dataset.annual);
 const vennSum =
   venn.counts.onlyA +
@@ -69,41 +77,11 @@ const vennSum =
   venn.counts.ABC +
   venn.counts.outside;
 assert.equal(vennSum, 45);
-assert.equal(venn.deMorganCheck.holds, true);
-
-const truth = M102.generateLogicTruthTable();
-assert.equal(truth.length, 8);
-
-const sw1988 = M102.evaluateSwitchingLogic(
-  dataset.annual.find((r) => r.year === 1988),
-  full.mean
-);
-assert.equal(sw1988.outputs.floodWatchSwitch, true);
-assert.equal(sw1988.outputs.droughtSwitch, false);
 
 const sched = M102.buildWaterSchedulingModel(dataset.annual);
 assert.equal(sched.monthlyPlan.length, 12);
-assert.ok(sched.minSlotsRequired >= 2);
 
-const tsp = M102.solveJammuInspectionTSP(0);
-assert.equal(tsp.totalPermutationsChecked, 24);
-assert.ok(tsp.optimal.distanceKm <= tsp.nearestNeighbor.distanceKm);
-
-assert.equal(M102.convertBaseWithSteps(1280, 2).result, "10100000000");
-assert.equal(M102.convertBaseWithSteps(1280, 8).result, "2400");
-assert.equal(M102.convertBaseWithSteps(1280, 16).result, "500");
-
-assert.equal(M102.modularMonthOffset(10, 4).targetMonth, 2); // Oct + 4 = Feb
-
-const rsa = M102.rsaDemo(1420, 61, 53);
-assert.equal(rsa.verified, true);
-assert.equal(rsa.edModPhi, 1);
-
-console.log("=== ALL UNIT TESTS (CORE + UFDDPC102) PASSED ===");
-console.log("\n=== UFDDPC102 SUMMARY ===");
-console.log(`Venn Counts: |A|=${venn.counts.A}, |B|=${venn.counts.B}, |C|=${venn.counts.C}, DeMorgan=${venn.deMorganCheck.lhs}==${venn.deMorganCheck.rhs}`);
-console.log(`TSP Optimal Tour: ${tsp.optimal.tourNames.join(" -> ")} (${tsp.optimal.distanceKm} km) vs NN (${tsp.nearestNeighbor.distanceKm} km)`);
-console.log(`RSA Demo (p=61, q=53, n=${rsa.n}): M=1420 -> C=${rsa.cipher} -> M'=${rsa.decrypted}`);
+console.log("=== ALL UNIT TESTS PASSED ===");
 console.log("\n=== VERIFIED JAMMU RAINFALL FINDINGS (1981-2025) ===");
 console.log(`Years: ${full.startYear}-${full.endYear} (${full.count} years)`);
 console.log(`Mean Annual: ${full.mean} mm | Median: ${full.median} mm`);
@@ -117,11 +95,4 @@ console.log(`Avg Rainy Days (>=2.5mm): ${full.avgRainyDays} days/yr`);
 console.log(`OLS Trend: ${full.regression.slope} mm/yr, R^2=${full.regression.rSquared}, p=${full.regression.pValue}`);
 console.log(`Mann-Kendall: S=${full.mannKendall.S}, z=${full.mannKendall.z}, p=${full.mannKendall.pValue}, Sen's Slope=${full.mannKendall.senSlope} mm/yr`);
 console.log(`IMD Counts:`, full.imdCounts);
-console.log("\nDecade Breakdown:");
-for (const d of exec.decades) {
-  console.log(`  ${d.decadeLabel} (${d.yearsCount}y): Mean=${d.mean} mm, SD=${d.sd} mm, CV=${d.cv}%, Monsoon=${d.monsoonSharePct}%`);
-}
-console.log("\nPeriod Comparison (Half 1 vs Half 2):");
-for (const r of exec.halfComparison.rows) {
-  console.log(`  ${r.metric}: ${r.valA} -> ${r.valB} (${r.pctChange}%)`);
-}
+console.log(`Venn Counts: |A|=${venn.counts.A}, |B|=${venn.counts.B}, |C|=${venn.counts.C}, |A ∩ B|=${venn.counts.interAB}`);
