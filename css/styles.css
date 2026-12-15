@@ -262,12 +262,11 @@ body {
 .qa-box {
   background: var(--surface-alt);
   border: 1px solid var(--border);
-  border-left: 4px solid var(--primary);
   border-radius: 10px;
   padding: 14px 16px;
 }
 
-.qa-box h4 {
+.qa-box h3 {
   margin: 0 0 6px;
   font-size: 0.95rem;
   color: var(--primary);
@@ -490,7 +489,6 @@ td.num, th.num {
 .worked-card {
   background: #f8fafc;
   border: 1px solid var(--border);
-  border-left: 4px solid var(--primary);
   border-radius: 10px;
   padding: 14px 16px;
   margin-bottom: 12px;
@@ -537,12 +535,11 @@ td.num, th.num {
 .polya-step {
   background: var(--surface-alt);
   border: 1px solid var(--border);
-  border-top: 4px solid #0f766e;
   border-radius: 10px;
   padding: 14px;
 }
 
-.polya-step h4 {
+.polya-step h3 {
   margin: 0 0 6px;
   font-size: 0.92rem;
   color: #0f766e;

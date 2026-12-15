@@ -114,11 +114,11 @@
 
     $("reasoning-panel").innerHTML = `
       <div class="qa-box" style="margin-bottom:12px;">
-        <h4>Inductive Reasoning (Observations → General Rule)</h4>
+        <h3>Inductive Reasoning (Observations → General Rule)</h3>
         <p>By examining <strong>${worked.n} individual years (${recs[0].year}–${recs[recs.length - 1].year})</strong>, we induce a general pattern for Jammu: annual rainfall exhibits a CV of <strong>${worked.cv}%</strong>, Monsoon accounts for ~<strong>61.57%</strong>, and linear/Mann–Kendall slopes indicate a downward tendency of <strong>${worked.regression.slope} mm/yr</strong>.</p>
       </div>
       <div class="qa-box">
-        <h4>Deductive Reasoning (General IMD Law → Specific Year Proof)</h4>
+        <h3>Deductive Reasoning (General IMD Law → Specific Year Proof)</h3>
         <p><strong>Rule:</strong> If Anomaly % ≤ −20%, the year is Deficient; if ≥ +20%, Excess.<br>
         <strong>Case (${worked.year}):</strong> Observed = <strong>${worked.yearTotal} mm</strong>, Anomaly = <strong>${worked.anomalyPct >= 0 ? "+" : ""}${worked.anomalyPct}%</strong>.<br>
         <strong>Deduction:</strong> Therefore, ${worked.year} is strictly deduced as <strong>${worked.imd.label} (${worked.imd.code})</strong>.</p>
@@ -132,7 +132,7 @@
     const full = exec.full;
 
     $("overview-qa").innerHTML = exec.questions
-      .map((q) => `<div class="qa-box"><h4>${q.question}</h4><p>${q.answer}</p></div>`)
+      .map((q) => `<div class="qa-box"><h3>${q.question}</h3><p>${q.answer}</p></div>`)
       .join("");
 
     C.renderTrendChart($("chart-overview-trend"), full, "mm");
@@ -154,15 +154,15 @@
 
     $("venn-insight-panel").innerHTML = `
       <div class="qa-box" style="margin-bottom:12px;">
-        <h4>Recent Drying &amp; Fewer Rainy Days (B ∩ C)</h4>
+        <h3>Recent Drying &amp; Fewer Rainy Days (B ∩ C)</h3>
         <p><strong>${venn.counts.BC_notA + venn.counts.ABC} out of ${venn.counts.B} years</strong> in the recent era (${venn.cutoffYear}–${recs[recs.length - 1].year}) experienced below-median rainy days (&lt; ${venn.medianRainy} days/yr).</p>
       </div>
       <div class="qa-box" style="margin-bottom:12px;">
-        <h4>Abnormal Departures in Recent vs. Earlier Years (A ∩ B)</h4>
+        <h3>Abnormal Departures in Recent vs. Earlier Years (A ∩ B)</h3>
         <p>Out of <strong>${venn.counts.A} non-normal years</strong> (≥ ±20% departure), <strong>${venn.counts.interAB}</strong> occurred in ${venn.cutoffYear}–${recs[recs.length - 1].year} and <strong>${venn.counts.A - venn.counts.interAB}</strong> occurred earlier.</p>
       </div>
       <div class="qa-box">
-        <h4>Stable Baseline Years Outside All Risk Sets</h4>
+        <h3>Stable Baseline Years Outside All Risk Sets</h3>
         <p><strong>${venn.counts.outside} years</strong> were simultaneously Normal in total rainfall, occurred before ${venn.cutoffYear}, and had at least the median number of rainy days.</p>
       </div>
     `;
@@ -295,8 +295,8 @@
     const sumA = DS.evaluatePeriodSummary(cmp.statsA, cmp.labelA);
     const sumB = DS.evaluatePeriodSummary(cmp.statsB, cmp.labelB);
     $("cmp-findings").innerHTML = `
-      <div class="qa-box"><h4>Period A: ${cmp.labelA}</h4><ul class="action-list">${sumA.findings.map((f) => `<li>${f}</li>`).join("")}</ul></div>
-      <div class="qa-box"><h4>Period B: ${cmp.labelB}</h4><ul class="action-list">${sumB.findings.map((f) => `<li>${f}</li>`).join("")}</ul></div>
+      <div class="qa-box"><h3>Period A: ${cmp.labelA}</h3><ul class="action-list">${sumA.findings.map((f) => `<li>${f}</li>`).join("")}</ul></div>
+      <div class="qa-box"><h3>Period B: ${cmp.labelB}</h3><ul class="action-list">${sumB.findings.map((f) => `<li>${f}</li>`).join("")}</ul></div>
     `;
     C.renderTrendChart($("chart-cmp-a"), cmp.statsA, "mm");
     C.renderTrendChart($("chart-cmp-b"), cmp.statsB, "mm");
